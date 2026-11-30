@@ -8048,7 +8048,7 @@
           "channels": [
             "Golf Channel"
           ],
-          "note": "Continued early morning broadcast"
+          "note": "Early morning coverage from Albany"
         },
         {
           "name": "Round 3",
@@ -8057,7 +8057,7 @@
           "channels": [
             "Golf Channel"
           ],
-          "note": "Weekend action begins"
+          "note": "Early morning coverage from Albany"
         },
         {
           "name": "Final Round",
@@ -8065,12 +8065,12 @@
           "time_mt": "8:00 AM MT",
           "channels": [
             "CBS",
-            "Peacock"
+            "Paramount+"
           ],
-          "note": "Championship conclusion with expanded coverage"
+          "note": "CBS primetime coverage available via Paramount+ streaming"
         }
       ],
-      "watch_note": "The Hero World Challenge is best watched on Golf Channel for all four rounds, with the final round also available on CBS and Peacock."
+      "watch_note": "The Hero World Challenge final round airs on CBS Sunday morning with streaming available on Paramount+; earlier rounds are covered on Golf Channel."
     }
   },
   {
@@ -8115,20 +8115,20 @@
             "FS2",
             "Samsung TV Plus"
           ],
-          "note": "Live coverage of first superbike race"
+          "note": "Live coverage of first Superbike race"
         },
         {
           "name": "Superbike Race 2",
           "day": "Sunday",
-          "time_mt": "12:00 PM MT",
+          "time_mt": "11:00 AM MT",
           "channels": [
             "FS2",
             "Samsung TV Plus"
           ],
-          "note": "Live coverage of second superbike race"
+          "note": "Live coverage of second Superbike race"
         }
       ],
-      "watch_note": "MotoAmerica Superbike races at Ridge Motorsports Park are broadcast live on FS2 and free on Samsung TV Plus in the United States."
+      "watch_note": "MotoAmerica Superbike races are broadcast live on FS2 and available free on Samsung TV Plus in the United States."
     }
   },
   {
@@ -8170,7 +8170,7 @@
           "channels": [
             "UFC Fight Pass"
           ],
-          "note": "UFC Fight Pass subscribers only"
+          "note": "Earliest fights on UFC Fight Pass"
         },
         {
           "name": "Prelims",
@@ -8179,7 +8179,7 @@
           "channels": [
             "ESPN+"
           ],
-          "note": "ESPN+ subscription required"
+          "note": "Preliminary card on ESPN+"
         },
         {
           "name": "Main Card",
@@ -8188,10 +8188,10 @@
           "channels": [
             "Paramount+"
           ],
-          "note": "Paramount+ subscription required"
+          "note": "Main card featuring Adesanya vs. Magomedov"
         }
       ],
-      "watch_note": "UFC Fight Night: Adesanya vs. Magomedov streams exclusively on Paramount+ for the main card in the US, with prelims available on ESPN+."
+      "watch_note": "UFC Fight Night: Adesanya vs. Magomedov can be watched on Paramount+ for the main card starting at 1:00 PM MT on Saturday, December 5th, 2026."
     }
   },
   {
@@ -10311,39 +10311,6 @@
     ]
   },
   {
-    "id": "mgp-argentina-gp-2027",
-    "sport": "moto",
-    "entityType": "championship",
-    "series": "MotoGP World Championship",
-    "icon": "🏍️",
-    "title": "Argentina Grand Prix",
-    "date": "2027-03-21",
-    "dateStart": "2027-03-19",
-    "dateEnd": "2027-03-21",
-    "location": "Autódromo José María Alfonsín, Termas de Río Hondo, Argentina",
-    "status": "scheduled",
-    "classes": [
-      "MotoGP (Sprint + Race)",
-      "Moto2",
-      "Moto3",
-      "MotoE"
-    ],
-    "points": [
-      {
-        "h": "High altitude chaos awaits riders",
-        "b": "San Juan sits at 650 meters elevation, creating thinner air that reduces aerodynamic grip and forces teams into aggressive setup compromises. <strong>Braking zones become treacherous</strong> as bikes struggle for mechanical grip on what's already a technically demanding circuit."
-      },
-      {
-        "h": "Factory strategy splits on tire selection",
-        "b": "The abrasive asphalt and extreme temperature swings between day and night sessions at Villicum have historically punished tire choices—expect manufacturers to diverge sharply on compound strategies. <strong>Conservative teams risk losing pace while aggressive choices gamble on catastrophic wear mid-race.</strong>"
-      },
-      {
-        "h": "South American crowd fuels unpredictable outcomes",
-        "b": "Argentina's passionate fanbase and the circuit's unique characteristics have historically produced shock results that defy championship standings and pre-race expectations. <strong>Underdog performances thrive here</strong> more than at any European venue, making it impossible to predict grid position from recent form alone."
-      }
-    ]
-  },
-  {
     "id": "ufc-bjj-4",
     "sport": "bjj",
     "entityType": "championship",
@@ -10448,7 +10415,7 @@
     "date": "2027-03-27",
     "dateStart": "2027-03-26",
     "dateEnd": "2027-03-27",
-    "location": "Donington Park, Leicestershire, United Kingdom",
+    "location": "Donington Park, Derby, United Kingdom",
     "status": "scheduled",
     "classes": [
       "Superbike",
@@ -10664,38 +10631,6 @@
     ]
   },
   {
-    "id": "mgp-usa-gp-2027",
-    "sport": "moto",
-    "entityType": "championship",
-    "series": "MotoGP World Championship",
-    "icon": "🏍️",
-    "title": "United States Grand Prix",
-    "date": "2027-04-04",
-    "dateStart": "2027-04-02",
-    "dateEnd": "2027-04-04",
-    "location": "Circuit of The Americas, Austin, Texas, United States",
-    "status": "scheduled",
-    "classes": [
-      "MotoGP (Sprint + Race)",
-      "Moto2",
-      "Moto3"
-    ],
-    "points": [
-      {
-        "h": "Austin's High-Speed Heat Challenge",
-        "b": "The Circuit of The Americas' 3.4-mile layout with its signature Turn 1 uphill section demands aggressive braking and acceleration, but April's Texas heat will make tire management <strong>a critical variable that could shuffle the grid midway through the race</strong>. Riders accustomed to cooler European circuits may struggle with front-end grip on the back stretch where speeds exceed 200 mph."
-      },
-      {
-        "h": "Factory Support Advantage Amplified",
-        "b": "By April 2027, factory teams will have accumulated significant data from early-season rounds, giving manufacturers like Ducati and KTM <strong>a substantial development advantage in engine performance and aerodynamic setup</strong>. Independent riders without factory backing face an uphill battle on a track where raw horsepower on the straights often decides podium positions."
-      },
-      {
-        "h": "American Contingent Seeks Redemption",
-        "b": "The MotoGP paddock has produced limited American talent in recent years, making home-track success increasingly rare and valuable for any U.S.-based competitor in the field. <strong>A strong American result in Austin would carry outsized significance for growing the sport domestically</strong> and reigniting fan interest in a market MotoGP desperately wants to penetrate."
-      }
-    ]
-  },
-  {
     "id": "mgp-americas-gp-2027",
     "sport": "moto",
     "entityType": "championship",
@@ -10725,6 +10660,72 @@
       {
         "h": "Factory Yamaha's Texas Redemption Arc",
         "b": "After years of struggles, Yamaha has finally developed a competitive package, and the Americas circuit's fast, flowing corners perfectly suit their bike's newfound cornering prowess. <strong>This could be the first genuine challenge to Ducati's dominance</strong> we've seen all season on a track where raw speed and stability matter most."
+      }
+    ]
+  },
+  {
+    "id": "mgp-brazilian-gp-2027",
+    "sport": "moto",
+    "entityType": "championship",
+    "series": "MotoGP World Championship",
+    "icon": "🏍️",
+    "title": "Brazilian Grand Prix",
+    "date": "2027-04-04",
+    "dateStart": "2027-04-02",
+    "dateEnd": "2027-04-04",
+    "location": "Autódromo José Carlos Pace, São Paulo, Brazil",
+    "status": "scheduled",
+    "classes": [
+      "MotoGP (Sprint + Race)",
+      "Moto2",
+      "Moto3",
+      "MotoE"
+    ],
+    "points": [
+      {
+        "h": "Humidity Tests Tire Strategy Severely",
+        "b": "São Paulo's tropical climate in April means riders face unpredictable moisture levels that could shred tire compounds unpredictably throughout the race. <strong>Teams that nail their wet-weather setup Friday will have a massive advantage</strong> since track conditions could swing from damp to soaked within laps."
+      },
+      {
+        "h": "Interlagos Demands Aggressive Corner Speed",
+        "b": "This tight, technical circuit rewards riders who can maintain throttle control through rapid-fire chicanes and slow-speed corners that separate pretenders from elite racers. <strong>Braking stability into Turn 1 and corner exit acceleration</strong> will be the differentiator between podium finishers and mid-field runners."
+      },
+      {
+        "h": "Engine Reliability Becomes Knockout Factor",
+        "b": "The relentless downshifting required through Interlagos' dense corner sequence puts extreme stress on engine braking systems and transmission durability that manufacturers have been pushing to the limit. <strong>A single mechanical failure here costs more points than anywhere else</strong> on the calendar due to the brutal technical demands."
+      }
+    ]
+  },
+  {
+    "id": "mgp-argentina-gp-2027",
+    "sport": "moto",
+    "entityType": "championship",
+    "series": "MotoGP World Championship",
+    "icon": "🏍️",
+    "title": "Argentina Grand Prix",
+    "date": "2027-04-11",
+    "dateStart": "2027-04-09",
+    "dateEnd": "2027-04-11",
+    "location": "Autódromo Termas de Río Hondo, Santiago del Estero, Argentina",
+    "status": "scheduled",
+    "classes": [
+      "MotoGP (Sprint + Race)",
+      "Moto2",
+      "Moto3",
+      "MotoE"
+    ],
+    "points": [
+      {
+        "h": "High altitude chaos awaits riders",
+        "b": "San Juan sits at 650 meters elevation, creating thinner air that reduces aerodynamic grip and forces teams into aggressive setup compromises. <strong>Braking zones become treacherous</strong> as bikes struggle for mechanical grip on what's already a technically demanding circuit."
+      },
+      {
+        "h": "Factory strategy splits on tire selection",
+        "b": "The abrasive asphalt and extreme temperature swings between day and night sessions at Villicum have historically punished tire choices—expect manufacturers to diverge sharply on compound strategies. <strong>Conservative teams risk losing pace while aggressive choices gamble on catastrophic wear mid-race.</strong>"
+      },
+      {
+        "h": "South American crowd fuels unpredictable outcomes",
+        "b": "Argentina's passionate fanbase and the circuit's unique characteristics have historically produced shock results that defy championship standings and pre-race expectations. <strong>Underdog performances thrive here</strong> more than at any European venue, making it impossible to predict grid position from recent form alone."
       }
     ]
   },
@@ -11048,6 +11049,38 @@
       {
         "h": "Spring Weather Could Split the Field",
         "b": "Late April at Oulton Park typically brings unpredictable conditions—threatening rain, variable track temperatures, and patchy grip—which will <strong>expose which teams have done proper simulation work and developed robust setups</strong> versus those relying on carry-over data from 2026. Smart team strategists will have contingency aerodynamic packages ready."
+      }
+    ]
+  },
+  {
+    "id": "mgp-usa-gp-2027",
+    "sport": "moto",
+    "entityType": "championship",
+    "series": "MotoGP World Championship",
+    "icon": "🏍️",
+    "title": "United States Grand Prix",
+    "date": "2027-04-25",
+    "dateStart": "2027-04-23",
+    "dateEnd": "2027-04-25",
+    "location": "Circuit of the Americas, Austin, Texas, United States",
+    "status": "scheduled",
+    "classes": [
+      "MotoGP (Sprint + Race)",
+      "Moto2",
+      "Moto3"
+    ],
+    "points": [
+      {
+        "h": "Austin's High-Speed Heat Challenge",
+        "b": "The Circuit of The Americas' 3.4-mile layout with its signature Turn 1 uphill section demands aggressive braking and acceleration, but April's Texas heat will make tire management <strong>a critical variable that could shuffle the grid midway through the race</strong>. Riders accustomed to cooler European circuits may struggle with front-end grip on the back stretch where speeds exceed 200 mph."
+      },
+      {
+        "h": "Factory Support Advantage Amplified",
+        "b": "By April 2027, factory teams will have accumulated significant data from early-season rounds, giving manufacturers like Ducati and KTM <strong>a substantial development advantage in engine performance and aerodynamic setup</strong>. Independent riders without factory backing face an uphill battle on a track where raw horsepower on the straights often decides podium positions."
+      },
+      {
+        "h": "American Contingent Seeks Redemption",
+        "b": "The MotoGP paddock has produced limited American talent in recent years, making home-track success increasingly rare and valuable for any U.S.-based competitor in the field. <strong>A strong American result in Austin would carry outsized significance for growing the sport domestically</strong> and reigniting fan interest in a market MotoGP desperately wants to penetrate."
       }
     ]
   },
@@ -11499,6 +11532,39 @@
     ]
   },
   {
+    "id": "ufc-bjj-6",
+    "sport": "bjj",
+    "entityType": "championship",
+    "series": "UFC BJJ",
+    "icon": "🥋",
+    "title": "UFC BJJ 6",
+    "date": "2027-05-15",
+    "dateStart": "2027-05-15",
+    "dateEnd": "2027-05-15",
+    "location": "Las Vegas, Nevada, USA",
+    "status": "scheduled",
+    "classes": [
+      "Bantamweight",
+      "Lightweight",
+      "Middleweight",
+      "Featherweight"
+    ],
+    "points": [
+      {
+        "h": "Vegas stages pure grappling showcase",
+        "b": "UFC BJJ 6 brings submission-only competition to the entertainment capital, marking a significant commitment to <strong>legitimizing Brazilian Jiu-Jitsu as a mainstream combat sport</strong> rather than just an MMA prerequisite. This Vegas staging signals the organization's confidence in drawing dedicated BJJ audiences beyond traditional fight fans."
+      },
+      {
+        "h": "Elite submission specialists converge February",
+        "b": "The 2027 edition will attract top-tier grapplers seeking <strong>credibility outside the octagon</strong>, creating matchups between athletes who've perfected leg lock systems, berimbolo techniques, and pressure-based passing that rarely see full expression in mixed rules. Expect technical chess matches that reward pure positional mastery."
+      },
+      {
+        "h": "Fractured grappling landscape finds rival",
+        "b": "With multiple BJJ competition circuits competing for legitimacy, <strong>UFC's continued investment in dedicated BJJ events</strong> positions them as a serious alternative to traditional IBJJF competitions for athletes seeking unified rules and premium exposure. This directly challenges whether traditional tournament formats or UFC's model better serves the sport's growth."
+      }
+    ]
+  },
+  {
     "id": "wsbk-aragon-round-2027",
     "sport": "moto",
     "entityType": "championship",
@@ -11508,7 +11574,7 @@
     "date": "2027-05-23",
     "dateStart": "2027-05-21",
     "dateEnd": "2027-05-23",
-    "location": "MotorLand Aragon, Alcaniz, Spain",
+    "location": "MotorLand Aragon, Alcañiz, Spain",
     "status": "scheduled",
     "classes": [
       "WorldSBK",
@@ -11563,67 +11629,34 @@
     ]
   },
   {
-    "id": "ufc-bjj-6",
-    "sport": "bjj",
-    "entityType": "championship",
-    "series": "UFC BJJ",
-    "icon": "🥋",
-    "title": "UFC BJJ 6",
-    "date": "2027-05-22",
-    "dateStart": "2027-05-22",
-    "dateEnd": "2027-05-22",
-    "location": "Las Vegas, Nevada, USA",
-    "status": "scheduled",
-    "classes": [
-      "Bantamweight",
-      "Lightweight",
-      "Middleweight",
-      "Featherweight"
-    ],
-    "points": [
-      {
-        "h": "Vegas stages pure grappling showcase",
-        "b": "UFC BJJ 6 brings submission-only competition to the entertainment capital, marking a significant commitment to <strong>legitimizing Brazilian Jiu-Jitsu as a mainstream combat sport</strong> rather than just an MMA prerequisite. This Vegas staging signals the organization's confidence in drawing dedicated BJJ audiences beyond traditional fight fans."
-      },
-      {
-        "h": "Elite submission specialists converge February",
-        "b": "The 2027 edition will attract top-tier grapplers seeking <strong>credibility outside the octagon</strong>, creating matchups between athletes who've perfected leg lock systems, berimbolo techniques, and pressure-based passing that rarely see full expression in mixed rules. Expect technical chess matches that reward pure positional mastery."
-      },
-      {
-        "h": "Fractured grappling landscape finds rival",
-        "b": "With multiple BJJ competition circuits competing for legitimacy, <strong>UFC's continued investment in dedicated BJJ events</strong> positions them as a serious alternative to traditional IBJJF competitions for athletes seeking unified rules and premium exposure. This directly challenges whether traditional tournament formats or UFC's model better serves the sport's growth."
-      }
-    ]
-  },
-  {
-    "id": "mgp-catalonia-gp-2027",
+    "id": "bsb-r2-donington-2027",
     "sport": "moto",
     "entityType": "championship",
-    "series": "MotoGP World Championship",
+    "series": "British Superbike Championship (BSB)",
     "icon": "🏍️",
-    "title": "Catalan Grand Prix",
-    "date": "2027-05-30",
-    "dateStart": "2027-05-28",
-    "dateEnd": "2027-05-30",
-    "location": "Circuit de Barcelona-Catalunya, Barcelona, Spain",
+    "title": "Round 2 - Donington Park",
+    "date": "2027-05-23",
+    "dateStart": "2027-05-21",
+    "dateEnd": "2027-05-23",
+    "location": "Donington Park, Derby, United Kingdom",
     "status": "scheduled",
     "classes": [
-      "MotoGP (Sprint + Race)",
-      "Moto2",
-      "Moto3"
+      "Superbike",
+      "Supersport",
+      "Superstock"
     ],
     "points": [
       {
-        "h": "Barcelona's high-speed corner test",
-        "b": "The Catalan circuit's rapid Turn 1 complex and Turn 5 chicane will punish any setup imbalance, making <strong>front-end confidence</strong> absolutely critical for qualifying performance. Riders struggling with understeer here have historically lost tenths that compound through the entire lap."
+        "h": "Donington's high-speed demands favor factory support",
+        "b": "The Leicestershire circuit's fast, flowing layout punishes rider errors and bike setup inconsistencies, meaning <strong>riders with factory-backed teams and their engineers' telemetry data hold a significant advantage</strong> in extracting that final tenth from the motorcycle."
       },
       {
-        "h": "Tire degradation in Mediterranean heat",
-        "b": "May's warming Barcelona conditions typically see aggressive tire wear across the race distance, forcing teams to <strong>balance qualifying pace against race durability</strong> in their tire selections. This year's compound choices could swing the win between early-race attackers and strategic conservators."
+        "h": "Weather conditions could shuffle the grid",
+        "b": "May at Donington is notoriously unpredictable, and <strong>wet-weather specialists often leap several positions in Round 2</strong>, as track conditions frequently transition between dry and damp during practice and race day, favoring adaptable riders over one-dimensional racers."
       },
       {
-        "h": "Honda and Ducati's straight-line showdown",
-        "b": "The 1.2km main straight remains a testing ground where Ducati's raw power advantage clashes with Honda's cornering prowess, making <strong>DRS deployment strategy and slipstream positioning</strong> decisive factors for overtaking opportunities throughout the 25-lap distance."
+        "h": "Championship momentum swings after Round 1",
+        "b": "Early-season reliability and consistency matter enormously in the BSB standings, and <strong>riders who scored podiums at Snetterton will face pressure to prove it wasn't a fluke</strong> before the season narrative hardens around the genuine title contenders."
       }
     ]
   }
