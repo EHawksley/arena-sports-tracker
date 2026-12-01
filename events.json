@@ -7806,71 +7806,6 @@
     }
   },
   {
-    "id": "mgp-valencia-gp-2026",
-    "sport": "moto",
-    "entityType": "championship",
-    "series": "MotoGP World Championship",
-    "icon": "🏍️",
-    "title": "Valencia Grand Prix",
-    "date": "2026-11-29",
-    "dateStart": "2026-11-27",
-    "dateEnd": "2026-11-29",
-    "location": "Circuit Ricardo Tormo, Valencia, Spain",
-    "status": "scheduled",
-    "classes": [
-      "MotoGP (Sprint + Race)",
-      "Moto2",
-      "Moto3",
-      "MotoE"
-    ],
-    "points": [
-      {
-        "h": "Title Fight Comes Down to Valencia",
-        "b": "The Circuit Ricardo Tormo's tight corners and long straights will expose any bike setup weaknesses in the championship finale, making <strong>tire management in the final laps</strong> the deciding factor between champions."
-      },
-      {
-        "h": "Weather Could Shake Up Grid Order",
-        "b": "Valencia's November timing brings unpredictable autumn conditions that historically favor riders with superior wet-weather racecraft, potentially allowing <strong>underdogs to exploit championship contenders' dry-setup disadvantages</strong>."
-      },
-      {
-        "h": "Home Track Advantage Fuels Spanish Hopes",
-        "b": "With passionate local support at stake, any Spanish riders in contention will have <strong>massive mental and emotional leverage</strong> that could translate to aggressive, calculated risk-taking in wheel-to-wheel battles."
-      }
-    ],
-    "watch": {
-      "sessions": [
-        {
-          "name": "MotoGP Practice & Qualifying",
-          "day": "Friday",
-          "time_mt": "5:55 AM MT",
-          "channels": [
-            "FS2"
-          ],
-          "note": "FP1, FP2, and Q1/Q2 qualifying sessions"
-        },
-        {
-          "name": "MotoGP Sprint Race",
-          "day": "Saturday",
-          "time_mt": "7:00 AM MT",
-          "channels": [
-            "FS1"
-          ],
-          "note": "12-lap sprint race"
-        },
-        {
-          "name": "MotoGP Main Race",
-          "day": "Sunday",
-          "time_mt": "7:00 AM MT",
-          "channels": [
-            "FS1"
-          ],
-          "note": "Full-distance Grand Prix race"
-        }
-      ],
-      "watch_note": "MotoGP's Valencia Grand Prix finale is broadcast live on FS1 in the US, with early morning start times in Mountain Time due to the European circuit location."
-    }
-  },
-  {
     "id": "mgp-valencian-gp-2026",
     "sport": "moto",
     "entityType": "championship",
@@ -8037,40 +7972,126 @@
           "day": "Thursday",
           "time_mt": "7:00 AM MT",
           "channels": [
-            "Golf Channel"
+            "Golf Channel",
+            "Peacock"
           ],
-          "note": "Early morning coverage from Albany"
+          "note": "Early coverage of opening round"
         },
         {
           "name": "Round 2",
           "day": "Friday",
           "time_mt": "7:00 AM MT",
           "channels": [
-            "Golf Channel"
+            "Golf Channel",
+            "Peacock"
           ],
-          "note": "Early morning coverage from Albany"
+          "note": "Second round coverage"
         },
         {
           "name": "Round 3",
           "day": "Saturday",
           "time_mt": "7:00 AM MT",
           "channels": [
-            "Golf Channel"
+            "Golf Channel",
+            "Peacock"
           ],
-          "note": "Early morning coverage from Albany"
+          "note": "Third round coverage"
         },
         {
           "name": "Final Round",
           "day": "Sunday",
-          "time_mt": "8:00 AM MT",
+          "time_mt": "7:00 AM MT",
           "channels": [
             "CBS",
-            "Paramount+"
+            "Peacock"
           ],
-          "note": "CBS primetime coverage available via Paramount+ streaming"
+          "note": "Championship round with primetime replay on Golf Channel"
         }
       ],
-      "watch_note": "The Hero World Challenge final round airs on CBS Sunday morning with streaming available on Paramount+; earlier rounds are covered on Golf Channel."
+      "watch_note": "The Hero World Challenge is best watched on CBS for Sunday's finale or Golf Channel/Peacock for all four rounds with early morning tee times from the Bahamas."
+    }
+  },
+  {
+    "id": "mgp-valencia-gp-2026",
+    "sport": "moto",
+    "entityType": "championship",
+    "series": "MotoGP World Championship",
+    "icon": "🏍️",
+    "title": "Valencia Grand Prix",
+    "date": "2026-12-06",
+    "dateStart": "2026-12-04",
+    "dateEnd": "2026-12-06",
+    "location": "Circuit Ricardo Tormo, Valencia, Spain",
+    "status": "scheduled",
+    "classes": [
+      "MotoGP (Sprint + Race)",
+      "Moto2",
+      "Moto3",
+      "MotoE"
+    ],
+    "points": [
+      {
+        "h": "Title Fight Comes Down to Valencia",
+        "b": "The Circuit Ricardo Tormo's tight corners and long straights will expose any bike setup weaknesses in the championship finale, making <strong>tire management in the final laps</strong> the deciding factor between champions."
+      },
+      {
+        "h": "Weather Could Shake Up Grid Order",
+        "b": "Valencia's November timing brings unpredictable autumn conditions that historically favor riders with superior wet-weather racecraft, potentially allowing <strong>underdogs to exploit championship contenders' dry-setup disadvantages</strong>."
+      },
+      {
+        "h": "Home Track Advantage Fuels Spanish Hopes",
+        "b": "With passionate local support at stake, any Spanish riders in contention will have <strong>massive mental and emotional leverage</strong> that could translate to aggressive, calculated risk-taking in wheel-to-wheel battles."
+      }
+    ],
+    "watch": {
+      "sessions": [
+        {
+          "name": "MotoGP Practice 1",
+          "day": "Friday",
+          "time_mt": "5:55 AM MT",
+          "channels": [
+            "FS2"
+          ],
+          "note": "Opening practice session"
+        },
+        {
+          "name": "MotoGP Practice 2",
+          "day": "Friday",
+          "time_mt": "10:10 AM MT",
+          "channels": [
+            "FS2"
+          ],
+          "note": "Second practice session"
+        },
+        {
+          "name": "MotoGP Qualifying",
+          "day": "Saturday",
+          "time_mt": "5:55 AM MT",
+          "channels": [
+            "FS2"
+          ],
+          "note": "Grid determination for Sunday race"
+        },
+        {
+          "name": "MotoGP Sprint Race",
+          "day": "Saturday",
+          "time_mt": "9:00 AM MT",
+          "channels": [
+            "FS1"
+          ],
+          "note": "Short race format"
+        },
+        {
+          "name": "MotoGP Main Race",
+          "day": "Sunday",
+          "time_mt": "8:00 AM MT",
+          "channels": [
+            "FS1"
+          ],
+          "note": "Season finale - full race distance"
+        }
+      ],
+      "watch_note": "MotoGP's Valencia Grand Prix finale is broadcast live on FS1 and FS2 in the US, with early morning start times on Mountain Time due to the European location."
     }
   },
   {
@@ -8128,7 +8149,7 @@
           "note": "Live coverage of second Superbike race"
         }
       ],
-      "watch_note": "MotoAmerica Superbike races are broadcast live on FS2 and available free on Samsung TV Plus in the United States."
+      "watch_note": "MotoAmerica Superbike races are broadcast on FS2 and available free on Samsung TV Plus in the US."
     }
   },
   {
@@ -8166,7 +8187,7 @@
         {
           "name": "Early Prelims",
           "day": "Saturday",
-          "time_mt": "9:00 AM MT",
+          "time_mt": "10:00 AM MT",
           "channels": [
             "UFC Fight Pass"
           ],
@@ -8175,23 +8196,23 @@
         {
           "name": "Prelims",
           "day": "Saturday",
-          "time_mt": "11:00 AM MT",
+          "time_mt": "12:00 PM MT",
           "channels": [
             "ESPN+"
           ],
-          "note": "Preliminary card on ESPN+"
+          "note": "Preliminary card before main event"
         },
         {
           "name": "Main Card",
           "day": "Saturday",
-          "time_mt": "1:00 PM MT",
+          "time_mt": "2:00 PM MT",
           "channels": [
             "Paramount+"
           ],
           "note": "Main card featuring Adesanya vs. Magomedov"
         }
       ],
-      "watch_note": "UFC Fight Night: Adesanya vs. Magomedov can be watched on Paramount+ for the main card starting at 1:00 PM MT on Saturday, December 5th, 2026."
+      "watch_note": "UFC Fight Night: Adesanya vs. Magomedov is best watched on Paramount+ for the main card starting at 2:00 PM MT on Saturday, December 5th."
     }
   },
   {
@@ -8259,71 +8280,6 @@
         "b": "Georgia's December conditions bring unpredictable track temperatures that will make tire selection a critical variable on Atlanta's smooth asphalt surface. <strong>Teams gambling on soft compounds for qualifying could face dangerous mid-race degradation</strong> if temperatures fluctuate, making strategy the ultimate X-factor in Sunday's decision."
       }
     ]
-  },
-  {
-    "id": "ufc-bjj-1",
-    "sport": "bjj",
-    "entityType": "championship",
-    "series": "UFC BJJ",
-    "icon": "🥋",
-    "title": "UFC BJJ 1",
-    "date": "2026-12-12",
-    "dateStart": "2026-12-12",
-    "dateEnd": "2026-12-12",
-    "location": "Las Vegas, Nevada, USA",
-    "status": "scheduled",
-    "classes": [
-      "Bantamweight",
-      "Lightweight",
-      "Middleweight",
-      "Featherweight"
-    ],
-    "points": [
-      {
-        "h": "UFC's Bold BJJ Expansion Move",
-        "b": "By launching a dedicated BJJ series in Las Vegas, the UFC is directly challenging IBJJF's monopoly on elite grappling competition. <strong>This signals a major shift toward legitimizing submission-only formats</strong> at the highest promotional level, potentially reshaping how combat sports organizations value pure Brazilian Jiu-Jitsu."
-      },
-      {
-        "h": "Vegas Venue Attracts Elite Grapplers",
-        "b": "Las Vegas's infrastructure and global reputation make it the ideal launchpad for UFC BJJ's inaugural event, likely drawing top competitors from both traditional BJJ and MMA backgrounds. <strong>The prestige of a Sin City debut</strong> will be crucial in establishing legitimacy and drawing international talent that might otherwise compete exclusively in IBJJF tournaments."
-      },
-      {
-        "h": "Bridging MMA and Pure Grappling Worlds",
-        "b": "UFC BJJ 1 represents an unprecedented opportunity to cross-pollinate audiences between MMA fans and the niche but passionate BJJ community. <strong>Prize money and UFC promotion leverage</strong> could elevate submission grappling's mainstream visibility in a way traditional BJJ promotions haven't achieved, potentially creating a new revenue stream for elite competitors."
-      }
-    ],
-    "watch": {
-      "sessions": [
-        {
-          "name": "Early Prelims",
-          "day": "Saturday",
-          "time_mt": "2:00 PM MT",
-          "channels": [
-            "UFC Fight Pass"
-          ],
-          "note": "Early preliminary matches"
-        },
-        {
-          "name": "Prelims",
-          "day": "Saturday",
-          "time_mt": "4:00 PM MT",
-          "channels": [
-            "ESPN+"
-          ],
-          "note": "Preliminary card"
-        },
-        {
-          "name": "Main Card",
-          "day": "Saturday",
-          "time_mt": "6:00 PM MT",
-          "channels": [
-            "Paramount+"
-          ],
-          "note": "Main card featuring top BJJ matchups"
-        }
-      ],
-      "watch_note": "The main card streams on Paramount+ at 6:00 PM MT, with prelims available on ESPN+ and early fights on UFC Fight Pass."
-    }
   },
   {
     "id": "ufc-335",
@@ -8444,6 +8400,71 @@
     ]
   },
   {
+    "id": "ufc-bjj-1",
+    "sport": "bjj",
+    "entityType": "championship",
+    "series": "UFC BJJ",
+    "icon": "🥋",
+    "title": "UFC BJJ 1",
+    "date": "2027-01-16",
+    "dateStart": "2027-01-16",
+    "dateEnd": "2027-01-16",
+    "location": "Las Vegas, Nevada, USA",
+    "status": "scheduled",
+    "classes": [
+      "Bantamweight",
+      "Lightweight",
+      "Middleweight",
+      "Featherweight"
+    ],
+    "points": [
+      {
+        "h": "UFC's Bold BJJ Expansion Move",
+        "b": "By launching a dedicated BJJ series in Las Vegas, the UFC is directly challenging IBJJF's monopoly on elite grappling competition. <strong>This signals a major shift toward legitimizing submission-only formats</strong> at the highest promotional level, potentially reshaping how combat sports organizations value pure Brazilian Jiu-Jitsu."
+      },
+      {
+        "h": "Vegas Venue Attracts Elite Grapplers",
+        "b": "Las Vegas's infrastructure and global reputation make it the ideal launchpad for UFC BJJ's inaugural event, likely drawing top competitors from both traditional BJJ and MMA backgrounds. <strong>The prestige of a Sin City debut</strong> will be crucial in establishing legitimacy and drawing international talent that might otherwise compete exclusively in IBJJF tournaments."
+      },
+      {
+        "h": "Bridging MMA and Pure Grappling Worlds",
+        "b": "UFC BJJ 1 represents an unprecedented opportunity to cross-pollinate audiences between MMA fans and the niche but passionate BJJ community. <strong>Prize money and UFC promotion leverage</strong> could elevate submission grappling's mainstream visibility in a way traditional BJJ promotions haven't achieved, potentially creating a new revenue stream for elite competitors."
+      }
+    ],
+    "watch": {
+      "sessions": [
+        {
+          "name": "Early Prelims",
+          "day": "Saturday",
+          "time_mt": "2:00 PM MT",
+          "channels": [
+            "UFC Fight Pass"
+          ],
+          "note": "Early preliminary matches"
+        },
+        {
+          "name": "Prelims",
+          "day": "Saturday",
+          "time_mt": "4:00 PM MT",
+          "channels": [
+            "ESPN+"
+          ],
+          "note": "Preliminary card"
+        },
+        {
+          "name": "Main Card",
+          "day": "Saturday",
+          "time_mt": "6:00 PM MT",
+          "channels": [
+            "Paramount+"
+          ],
+          "note": "Main card featuring top BJJ matchups"
+        }
+      ],
+      "watch_note": "The main card streams on Paramount+ at 6:00 PM MT, with prelims available on ESPN+ and early fights on UFC Fight Pass."
+    }
+  },
+  {
     "id": "ufc-fight-night-rodriguez-garcia-2027",
     "sport": "ufc",
     "entityType": "championship",
@@ -8470,39 +8491,6 @@
       {
         "h": "Dallas crowd will fuel intensity",
         "b": "The home-state advantage for one of these fighters could prove decisive in a closely-scored affair. <strong>UFC Fight Night events in Texas typically see explosive finishes</strong>, so expect both men to leave everything in the octagon."
-      }
-    ]
-  },
-  {
-    "id": "ufc-bjj-2",
-    "sport": "bjj",
-    "entityType": "championship",
-    "series": "UFC BJJ",
-    "icon": "🥋",
-    "title": "UFC BJJ 2",
-    "date": "2027-01-16",
-    "dateStart": "2027-01-16",
-    "dateEnd": "2027-01-16",
-    "location": "Las Vegas, Nevada, USA",
-    "status": "scheduled",
-    "classes": [
-      "Bantamweight",
-      "Lightweight",
-      "Middleweight",
-      "Featherweight"
-    ],
-    "points": [
-      {
-        "h": "Las Vegas legitimizes pure grappling",
-        "b": "By hosting UFC BJJ 2 in Sin City, the UFC is signaling that <strong>submission-only competition deserves arena-scale production</strong>, elevating Brazilian Jiu-Jitsu from niche mat rooms to mainstream fight venues. This strategic positioning could reshape how combat sports audiences perceive pure grappling's entertainment value."
-      },
-      {
-        "h": "Sequel momentum tests sustainable interest",
-        "b": "The inaugural UFC BJJ event's success now faces the critical test of whether <strong>repeat viewership and ticket sales validate the format</strong>, or if the novelty factor was the primary draw. A strong showing here determines if this becomes a permanent UFC franchise or a one-off experiment."
-      },
-      {
-        "h": "International talent convergence heats competition",
-        "b": "Las Vegas in 2026 will attract elite grapplers from Europe, Asia, and South America seeking the prestige and exposure that <strong>UFC branding brings to submission grappling</strong>, creating a genuinely world-class competitor pool that transcends traditional BJJ circuit limitations."
       }
     ]
   },
@@ -9506,12 +9494,12 @@
     ]
   },
   {
-    "id": "ufc-bjj-3",
+    "id": "ufc-bjj-2",
     "sport": "bjj",
     "entityType": "championship",
     "series": "UFC BJJ",
     "icon": "🥋",
-    "title": "UFC BJJ 3",
+    "title": "UFC BJJ 2",
     "date": "2027-02-20",
     "dateStart": "2027-02-20",
     "dateEnd": "2027-02-20",
@@ -9525,16 +9513,16 @@
     ],
     "points": [
       {
-        "h": "Vegas spotlight on pure grappling",
-        "b": "UFC BJJ 3 brings submission-only action to Sin City's premier combat venue, marking the third installment of a series designed to showcase <strong>technical Brazilian Jiu-Jitsu without MMA's striking component</strong>. This dedicated format continues gaining mainstream traction as fans and fighters embrace the strategic depth of pure grappling."
+        "h": "Las Vegas legitimizes pure grappling",
+        "b": "By hosting UFC BJJ 2 in Sin City, the UFC is signaling that <strong>submission-only competition deserves arena-scale production</strong>, elevating Brazilian Jiu-Jitsu from niche mat rooms to mainstream fight venues. This strategic positioning could reshape how combat sports audiences perceive pure grappling's entertainment value."
       },
       {
-        "h": "Elite roster testing submission hierarchy",
-        "b": "The January 2027 card will feature competitors operating under <strong>submission-only rulesets that reward positional dominance and finishing techniques</strong> over points, creating pressure situations where even world-class grapplers face different strategic calculations than traditional BJJ tournaments. Expect explosive pace and higher finishing rates throughout the event."
+        "h": "Sequel momentum tests sustainable interest",
+        "b": "The inaugural UFC BJJ event's success now faces the critical test of whether <strong>repeat viewership and ticket sales validate the format</strong>, or if the novelty factor was the primary draw. A strong showing here determines if this becomes a permanent UFC franchise or a one-off experiment."
       },
       {
-        "h": "Building UFC's grappling brand momentum",
-        "b": "UFC BJJ's Las Vegas placement signals <strong>the organization's investment in standalone grappling events as a distinct product category</strong>, separate from their mixed martial arts operations. This positioning could reshape how combat sports fans consume technical grappling content and establish a new revenue stream for the promotion."
+        "h": "International talent convergence heats competition",
+        "b": "Las Vegas in 2026 will attract elite grapplers from Europe, Asia, and South America seeking the prestige and exposure that <strong>UFC branding brings to submission grappling</strong>, creating a genuinely world-class competitor pool that transcends traditional BJJ circuit limitations."
       }
     ]
   },
@@ -9641,7 +9629,7 @@
     "date": "2027-02-28",
     "dateStart": "2027-02-26",
     "dateEnd": "2027-02-28",
-    "location": "Losail International Circuit, Doha, Qatar",
+    "location": "Lusail International Circuit, Doha, Qatar",
     "status": "scheduled",
     "classes": [
       "MotoGP (Sprint + Race)",
@@ -9963,7 +9951,7 @@
     "date": "2027-03-13",
     "dateStart": "2027-03-11",
     "dateEnd": "2027-03-13",
-    "location": "Daytona International Speedway, Daytona Beach, Florida, USA",
+    "location": "Daytona International Speedway, Daytona Beach, FL, USA",
     "status": "scheduled",
     "classes": [
       "Supersport",
@@ -10311,6 +10299,39 @@
     ]
   },
   {
+    "id": "mgp-argentina-gp-2027",
+    "sport": "moto",
+    "entityType": "championship",
+    "series": "MotoGP World Championship",
+    "icon": "🏍️",
+    "title": "Argentina Grand Prix",
+    "date": "2027-03-21",
+    "dateStart": "2027-03-19",
+    "dateEnd": "2027-03-21",
+    "location": "Autódromo Termas de Río Hondo, Santiago del Estero, Argentina",
+    "status": "scheduled",
+    "classes": [
+      "MotoGP (Sprint + Race)",
+      "Moto2",
+      "Moto3",
+      "MotoE"
+    ],
+    "points": [
+      {
+        "h": "High altitude chaos awaits riders",
+        "b": "San Juan sits at 650 meters elevation, creating thinner air that reduces aerodynamic grip and forces teams into aggressive setup compromises. <strong>Braking zones become treacherous</strong> as bikes struggle for mechanical grip on what's already a technically demanding circuit."
+      },
+      {
+        "h": "Factory strategy splits on tire selection",
+        "b": "The abrasive asphalt and extreme temperature swings between day and night sessions at Villicum have historically punished tire choices—expect manufacturers to diverge sharply on compound strategies. <strong>Conservative teams risk losing pace while aggressive choices gamble on catastrophic wear mid-race.</strong>"
+      },
+      {
+        "h": "South American crowd fuels unpredictable outcomes",
+        "b": "Argentina's passionate fanbase and the circuit's unique characteristics have historically produced shock results that defy championship standings and pre-race expectations. <strong>Underdog performances thrive here</strong> more than at any European venue, making it impossible to predict grid position from recent form alone."
+      }
+    ]
+  },
+  {
     "id": "ufc-bjj-4",
     "sport": "bjj",
     "entityType": "championship",
@@ -10640,7 +10661,7 @@
     "date": "2027-04-04",
     "dateStart": "2027-04-02",
     "dateEnd": "2027-04-04",
-    "location": "Circuit of the Americas, Austin, USA",
+    "location": "Circuit of The Americas, Austin, USA",
     "status": "scheduled",
     "classes": [
       "MotoGP (Sprint + Race)",
@@ -10697,39 +10718,6 @@
     ]
   },
   {
-    "id": "mgp-argentina-gp-2027",
-    "sport": "moto",
-    "entityType": "championship",
-    "series": "MotoGP World Championship",
-    "icon": "🏍️",
-    "title": "Argentina Grand Prix",
-    "date": "2027-04-11",
-    "dateStart": "2027-04-09",
-    "dateEnd": "2027-04-11",
-    "location": "Autódromo Termas de Río Hondo, Santiago del Estero, Argentina",
-    "status": "scheduled",
-    "classes": [
-      "MotoGP (Sprint + Race)",
-      "Moto2",
-      "Moto3",
-      "MotoE"
-    ],
-    "points": [
-      {
-        "h": "High altitude chaos awaits riders",
-        "b": "San Juan sits at 650 meters elevation, creating thinner air that reduces aerodynamic grip and forces teams into aggressive setup compromises. <strong>Braking zones become treacherous</strong> as bikes struggle for mechanical grip on what's already a technically demanding circuit."
-      },
-      {
-        "h": "Factory strategy splits on tire selection",
-        "b": "The abrasive asphalt and extreme temperature swings between day and night sessions at Villicum have historically punished tire choices—expect manufacturers to diverge sharply on compound strategies. <strong>Conservative teams risk losing pace while aggressive choices gamble on catastrophic wear mid-race.</strong>"
-      },
-      {
-        "h": "South American crowd fuels unpredictable outcomes",
-        "b": "Argentina's passionate fanbase and the circuit's unique characteristics have historically produced shock results that defy championship standings and pre-race expectations. <strong>Underdog performances thrive here</strong> more than at any European venue, making it impossible to predict grid position from recent form alone."
-      }
-    ]
-  },
-  {
     "id": "pga-masters-tournament-2027",
     "sport": "golf",
     "entityType": "championship",
@@ -10761,6 +10749,39 @@
     ]
   },
   {
+    "id": "ufc-bjj-3",
+    "sport": "bjj",
+    "entityType": "championship",
+    "series": "UFC BJJ",
+    "icon": "🥋",
+    "title": "UFC BJJ 3",
+    "date": "2027-04-10",
+    "dateStart": "2027-04-10",
+    "dateEnd": "2027-04-10",
+    "location": "Las Vegas, Nevada, USA",
+    "status": "scheduled",
+    "classes": [
+      "Bantamweight",
+      "Lightweight",
+      "Middleweight",
+      "Featherweight"
+    ],
+    "points": [
+      {
+        "h": "Vegas spotlight on pure grappling",
+        "b": "UFC BJJ 3 brings submission-only action to Sin City's premier combat venue, marking the third installment of a series designed to showcase <strong>technical Brazilian Jiu-Jitsu without MMA's striking component</strong>. This dedicated format continues gaining mainstream traction as fans and fighters embrace the strategic depth of pure grappling."
+      },
+      {
+        "h": "Elite roster testing submission hierarchy",
+        "b": "The January 2027 card will feature competitors operating under <strong>submission-only rulesets that reward positional dominance and finishing techniques</strong> over points, creating pressure situations where even world-class grapplers face different strategic calculations than traditional BJJ tournaments. Expect explosive pace and higher finishing rates throughout the event."
+      },
+      {
+        "h": "Building UFC's grappling brand momentum",
+        "b": "UFC BJJ's Las Vegas placement signals <strong>the organization's investment in standalone grappling events as a distinct product category</strong>, separate from their mixed martial arts operations. This positioning could reshape how combat sports fans consume technical grappling content and establish a new revenue stream for the promotion."
+      }
+    ]
+  },
+  {
     "id": "motoamerica-superbike-road-atlanta-2027",
     "sport": "moto",
     "entityType": "championship",
@@ -10770,7 +10791,7 @@
     "date": "2027-04-18",
     "dateStart": "2027-04-16",
     "dateEnd": "2027-04-18",
-    "location": "Michelin Raceway Road Atlanta, Braselton, Georgia, USA",
+    "location": "Michelin Raceway Road Atlanta, Braselton, GA, USA",
     "status": "scheduled",
     "classes": [
       "Superbike",
@@ -11149,6 +11170,38 @@
     ]
   },
   {
+    "id": "mgp-jerez-gp-2027",
+    "sport": "moto",
+    "entityType": "championship",
+    "series": "MotoGP World Championship",
+    "icon": "🏍️",
+    "title": "Jerez Grand Prix",
+    "date": "2027-04-25",
+    "dateStart": "2027-04-23",
+    "dateEnd": "2027-04-25",
+    "location": "Circuito de Jerez, Jerez de la Frontera, Spain",
+    "status": "scheduled",
+    "classes": [
+      "MotoGP (Sprint + Race)",
+      "Moto2",
+      "Moto3"
+    ],
+    "points": [
+      {
+        "h": "Spanish home advantage cuts deep",
+        "b": "Jerez is effectively a home Grand Prix for several European riders, but more importantly, <strong>the high-speed, flowing nature of this circuit rewards aggressive throttle control and bike stability</strong>—traits that could favor certain manufacturer philosophies over others heading into the season."
+      },
+      {
+        "h": "Early season championship momentum shifts",
+        "b": "By late April, the 2027 title picture should be crystallizing after three rounds, making Jerez a crucial <strong>momentum-building opportunity for teams to test setup variations and confirm their competitive window</strong> before the European calendar intensifies."
+      },
+      {
+        "h": "Tire strategy variance most critical here",
+        "b": "The Jerez circuit's unique combination of <strong>abrasive asphalt and extreme lean angles demands precision tire selection</strong>, meaning teams with better read-and-react capability to track conditions could gain unexpected advantages over those relying on pre-event data."
+      }
+    ]
+  },
+  {
     "id": "pga-houston-open-2027",
     "sport": "golf",
     "entityType": "championship",
@@ -11180,38 +11233,6 @@
     ]
   },
   {
-    "id": "mgp-jerez-gp-2027",
-    "sport": "moto",
-    "entityType": "championship",
-    "series": "MotoGP World Championship",
-    "icon": "🏍️",
-    "title": "Jerez Grand Prix",
-    "date": "2027-05-02",
-    "dateStart": "2027-04-30",
-    "dateEnd": "2027-05-02",
-    "location": "Circuito de Jerez-Ángel Nieto, Jerez, Spain",
-    "status": "scheduled",
-    "classes": [
-      "MotoGP (Sprint + Race)",
-      "Moto2",
-      "Moto3"
-    ],
-    "points": [
-      {
-        "h": "Spanish home advantage cuts deep",
-        "b": "Jerez is effectively a home Grand Prix for several European riders, but more importantly, <strong>the high-speed, flowing nature of this circuit rewards aggressive throttle control and bike stability</strong>—traits that could favor certain manufacturer philosophies over others heading into the season."
-      },
-      {
-        "h": "Early season championship momentum shifts",
-        "b": "By late April, the 2027 title picture should be crystallizing after three rounds, making Jerez a crucial <strong>momentum-building opportunity for teams to test setup variations and confirm their competitive window</strong> before the European calendar intensifies."
-      },
-      {
-        "h": "Tire strategy variance most critical here",
-        "b": "The Jerez circuit's unique combination of <strong>abrasive asphalt and extreme lean angles demands precision tire selection</strong>, meaning teams with better read-and-react capability to track conditions could gain unexpected advantages over those relying on pre-event data."
-      }
-    ]
-  },
-  {
     "id": "pga-cadillac-championship-2027",
     "sport": "golf",
     "entityType": "championship",
@@ -11239,6 +11260,38 @@
       {
         "h": "Doral's Tropical Conditioning Tests",
         "b": "<strong>Thick rough and firm greens in May's heat make Doral unforgiving for any mental lapses</strong>. The course will play significantly longer than its yardage suggests, neutralizing bombers and rewarding experienced tour veterans who've learned Doral's specific demands."
+      }
+    ]
+  },
+  {
+    "id": "mgp-france-gp-2027",
+    "sport": "moto",
+    "entityType": "championship",
+    "series": "MotoGP World Championship",
+    "icon": "🏍️",
+    "title": "French Grand Prix",
+    "date": "2027-05-02",
+    "dateStart": "2027-04-30",
+    "dateEnd": "2027-05-02",
+    "location": "Le Mans Bugatti Circuit, Le Mans, France",
+    "status": "scheduled",
+    "classes": [
+      "MotoGP (Sprint + Race)",
+      "Moto2",
+      "Moto3"
+    ],
+    "points": [
+      {
+        "h": "Le Mans' High-Speed Demand",
+        "b": "Circuit Bugatti's long straights and minimal technical corners will expose which manufacturers have solved their top-speed deficit this season. <strong>Aerodynamic efficiency becomes the deciding factor</strong> where raw corner speed matters less than maintaining momentum through the Mulsanne-style sections."
+      },
+      {
+        "h": "Tire Management Over Five Miles",
+        "b": "The French Grand Prix's extended layout pushes tire degradation harder than typical MotoGP venues, forcing riders to balance aggression with conservation across 25 laps. <strong>Teams that nail the tire strategy window</strong> will have a significant advantage over those gambling on one-stop strategies."
+      },
+      {
+        "h": "French Rider Redemption Narrative",
+        "b": "Racing at home in Le Mans carries immense pressure and motivation for French competitors seeking a career-defining result on their national circuit. <strong>Emotional investment often translates to risk-taking that reshapes championship standings</strong> in unexpected ways during home races."
       }
     ]
   },
@@ -11281,7 +11334,7 @@
     "series": "British Superbike Championship (BSB)",
     "icon": "🏍️",
     "title": "British Superbike Championship Round 1 - Oulton Park",
-    "date": "2027-05-03",
+    "date": "2027-05-02",
     "dateStart": "2027-05-01",
     "dateEnd": "2027-05-03",
     "location": "Oulton Park, Cheshire, United Kingdom",
@@ -11436,38 +11489,6 @@
     ]
   },
   {
-    "id": "mgp-france-gp-2027",
-    "sport": "moto",
-    "entityType": "championship",
-    "series": "MotoGP World Championship",
-    "icon": "🏍️",
-    "title": "French Grand Prix",
-    "date": "2027-05-16",
-    "dateStart": "2027-05-14",
-    "dateEnd": "2027-05-16",
-    "location": "Circuit Bugatti, Le Mans, France",
-    "status": "scheduled",
-    "classes": [
-      "MotoGP (Sprint + Race)",
-      "Moto2",
-      "Moto3"
-    ],
-    "points": [
-      {
-        "h": "Le Mans' High-Speed Demand",
-        "b": "Circuit Bugatti's long straights and minimal technical corners will expose which manufacturers have solved their top-speed deficit this season. <strong>Aerodynamic efficiency becomes the deciding factor</strong> where raw corner speed matters less than maintaining momentum through the Mulsanne-style sections."
-      },
-      {
-        "h": "Tire Management Over Five Miles",
-        "b": "The French Grand Prix's extended layout pushes tire degradation harder than typical MotoGP venues, forcing riders to balance aggression with conservation across 25 laps. <strong>Teams that nail the tire strategy window</strong> will have a significant advantage over those gambling on one-stop strategies."
-      },
-      {
-        "h": "French Rider Redemption Narrative",
-        "b": "Racing at home in Le Mans carries immense pressure and motivation for French competitors seeking a career-defining result on their national circuit. <strong>Emotional investment often translates to risk-taking that reshapes championship standings</strong> in unexpected ways during home races."
-      }
-    ]
-  },
-  {
     "id": "pga-pga-championship-2027",
     "sport": "golf",
     "entityType": "championship",
@@ -11508,7 +11529,7 @@
     "date": "2027-05-16",
     "dateStart": "2027-05-14",
     "dateEnd": "2027-05-16",
-    "location": "Autodromo Enrico di Tosa, Imola, Italy",
+    "location": "Autodromo Nazionale di Mugello, Florence, Italy",
     "status": "scheduled",
     "classes": [
       "MotoGP (Sprint + Race)",
@@ -11635,10 +11656,10 @@
     "series": "British Superbike Championship (BSB)",
     "icon": "🏍️",
     "title": "Round 2 - Donington Park",
-    "date": "2027-05-23",
+    "date": "2027-05-22",
     "dateStart": "2027-05-21",
     "dateEnd": "2027-05-23",
-    "location": "Donington Park, Derby, United Kingdom",
+    "location": "Donington Park, Leicestershire, United Kingdom",
     "status": "scheduled",
     "classes": [
       "Superbike",
@@ -11657,6 +11678,72 @@
       {
         "h": "Championship momentum swings after Round 1",
         "b": "Early-season reliability and consistency matter enormously in the BSB standings, and <strong>riders who scored podiums at Snetterton will face pressure to prove it wasn't a fluke</strong> before the season narrative hardens around the genuine title contenders."
+      }
+    ]
+  },
+  {
+    "id": "mgp-catalonia-gp-2027",
+    "sport": "moto",
+    "entityType": "championship",
+    "series": "MotoGP World Championship",
+    "icon": "🏍️",
+    "title": "Catalan Grand Prix",
+    "date": "2027-05-23",
+    "dateStart": "2027-05-21",
+    "dateEnd": "2027-05-23",
+    "location": "Circuit de Barcelona-Catalunya, Barcelona, Spain",
+    "status": "scheduled",
+    "classes": [
+      "MotoGP (Sprint + Race)",
+      "Moto2",
+      "Moto3",
+      "MotoE"
+    ],
+    "points": [
+      {
+        "h": "Barcelona's high-speed corner test",
+        "b": "The Catalan circuit's technical Turn 1 and demanding Turn 5 complex will expose any setup weaknesses, making <strong>tire management and chassis balance</strong> critical differentiators in the fight for pole position and race pace."
+      },
+      {
+        "h": "European momentum shifts title narrative",
+        "b": "With the championship entering its European leg, teams with strong aerodynamic packages will gain ground, potentially <strong>reshaping the battle between factory teams</strong> who've dominated the early-season Pacific races."
+      },
+      {
+        "h": "Home crowd pressure on Spanish riders",
+        "b": "Local riders face unique mental pressure at Barcelona, where every qualifying tenth and race incident will be magnified by passionate Spanish fans, making <strong>mental composure as crucial as pure speed</strong> over the weekend."
+      }
+    ]
+  },
+  {
+    "id": "mgp-netherlands-gp-2027",
+    "sport": "moto",
+    "entityType": "championship",
+    "series": "MotoGP World Championship",
+    "icon": "🏍️",
+    "title": "Dutch Grand Prix",
+    "date": "2027-06-01",
+    "dateStart": "2027-05-30",
+    "dateEnd": "2027-06-01",
+    "location": "Circuit Assen, Assen, Netherlands",
+    "status": "scheduled",
+    "classes": [
+      "MotoGP (Sprint + Race)",
+      "Moto2",
+      "Moto3",
+      "MotoE"
+    ],
+    "points": [
+      {
+        "h": "Assen's Left-Hander Lottery",
+        "b": "The TT Circuit's relentless sequence of fast, sweeping corners rewards aggressive riders but punishes mistakes with brutal consequences. <strong>Tire management through the high-speed transitions will determine podium finishes</strong> more than raw horsepower in 2027."
+      },
+      {
+        "h": "Dutch Weather Wildcard Factor",
+        "b": "June at Assen historically brings unpredictable conditions that can shift from bone-dry to soaking wet within hours, fundamentally changing setup strategies. <strong>Teams nailing wet-weather tire preparation will gain a critical advantage</strong> that dry-track specialists cannot afford to ignore."
+      },
+      {
+        "h": "Home Advantage Intensity Rises",
+        "b": "Local Dutch riders face immense pressure from passionate orange-clad fans whose expectations can either elevate performance or create suffocating mental burden. <strong>Psychological resilience in front of 70,000 countrymen will separate championship contenders from those who crumble under hometown scrutiny</strong>."
       }
     ]
   }
