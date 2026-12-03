@@ -7974,7 +7974,7 @@
           "channels": [
             "Golf Channel"
           ],
-          "note": "Early morning coverage from the Bahamas"
+          "note": "Early coverage of opening round"
         },
         {
           "name": "Round 2",
@@ -7983,29 +7983,30 @@
           "channels": [
             "Golf Channel"
           ],
-          "note": "Early morning coverage from the Bahamas"
+          "note": "Second round coverage"
         },
         {
           "name": "Round 3",
           "day": "Saturday",
           "time_mt": "7:00 AM MT",
           "channels": [
-            "Golf Channel"
+            "Golf Channel",
+            "Peacock"
           ],
-          "note": "Early morning coverage from the Bahamas"
+          "note": "Third round with streaming option"
         },
         {
           "name": "Final Round",
           "day": "Sunday",
-          "time_mt": "7:00 AM MT",
+          "time_mt": "8:00 AM MT",
           "channels": [
-            "Golf Channel",
+            "CBS",
             "Peacock"
           ],
-          "note": "Early morning coverage from the Bahamas"
+          "note": "Championship round conclusion"
         }
       ],
-      "watch_note": "The Hero World Challenge broadcasts on Golf Channel early mornings MT, with final round coverage also available on Peacock."
+      "watch_note": "The Hero World Challenge broadcasts primarily on Golf Channel for early rounds, with the final round moving to CBS on Sunday morning for US viewers."
     }
   },
   {
@@ -8043,57 +8044,34 @@
     "watch": {
       "sessions": [
         {
-          "name": "MotoGP Practice 1",
+          "name": "MotoGP Practice & Qualifying",
           "day": "Friday",
-          "time_mt": "12:55 AM MT",
+          "time_mt": "12:00 AM MT",
           "channels": [
-            "FS2",
-            "Fox Sports app"
+            "FS2"
           ],
-          "note": "Early morning session"
+          "note": "Practice sessions and qualifying rounds"
         },
         {
-          "name": "MotoGP Practice 2",
-          "day": "Friday",
-          "time_mt": "5:10 AM MT",
-          "channels": [
-            "FS2",
-            "Fox Sports app"
-          ],
-          "note": "Morning session"
-        },
-        {
-          "name": "MotoGP Qualifying 1",
+          "name": "MotoGP Sprint Race",
           "day": "Saturday",
-          "time_mt": "12:50 AM MT",
+          "time_mt": "7:00 AM MT",
           "channels": [
-            "FS2",
-            "Fox Sports app"
+            "FS2"
           ],
-          "note": "Early morning qualifying"
+          "note": "Sprint race format"
         },
         {
-          "name": "MotoGP Qualifying 2",
-          "day": "Saturday",
-          "time_mt": "5:15 AM MT",
-          "channels": [
-            "FS2",
-            "Fox Sports app"
-          ],
-          "note": "Morning qualifying session"
-        },
-        {
-          "name": "MotoGP Race",
+          "name": "MotoGP Main Race",
           "day": "Sunday",
-          "time_mt": "5:00 AM MT",
+          "time_mt": "7:00 AM MT",
           "channels": [
-            "FS1",
-            "Fox Sports app"
+            "FS1"
           ],
-          "note": "Main race event"
+          "note": "Season finale at Circuit Ricardo Tormo"
         }
       ],
-      "watch_note": "Stream the Valencia Grand Prix live on FS1 or Fox Sports app early Sunday morning in Mountain Time."
+      "watch_note": "MotoGP's season finale in Valencia is best watched on FS1 or FS2 with a cable subscription, with early morning start times to accommodate the Spanish timezone."
     }
   },
   {
@@ -8143,7 +8121,7 @@
         {
           "name": "Superbike Race 2",
           "day": "Sunday",
-          "time_mt": "11:30 AM MT",
+          "time_mt": "12:00 PM MT",
           "channels": [
             "FS2",
             "Samsung TV Plus"
@@ -8151,7 +8129,7 @@
           "note": "Live coverage of second Superbike race"
         }
       ],
-      "watch_note": "MotoAmerica Superbike races are available on FS2 and free via Samsung TV Plus in the US."
+      "watch_note": "MotoAmerica Superbike races at Ridge Motorsports Park are available free on Samsung TV Plus or on FS2 cable channel."
     }
   },
   {
@@ -8211,10 +8189,10 @@
           "channels": [
             "Paramount+"
           ],
-          "note": "Adesanya vs. Magomedov headliner"
+          "note": "Main card featuring Adesanya vs. Magomedov"
         }
       ],
-      "watch_note": "UFC Fight Night is best watched on Paramount+ for the main card in the United States, with prelims available on ESPN+."
+      "watch_note": "Stream the main card on Paramount+ starting at 1:00 PM MT on Saturday, December 5th, with preliminary fights available on ESPN+ earlier in the day."
     }
   },
   {
@@ -8258,7 +8236,7 @@
             "Peacock",
             "beIN Sports"
           ],
-          "note": "Live coverage of first World Superbike race"
+          "note": "Live coverage of first race of Valencia Test"
         },
         {
           "name": "WorldSBK Race 2",
@@ -8268,10 +8246,10 @@
             "Peacock",
             "beIN Sports"
           ],
-          "note": "Live coverage of second World Superbike race"
+          "note": "Live coverage of second race of Valencia Test"
         }
       ],
-      "watch_note": "Stream both WorldSBK races live on Peacock or beIN Sports with early morning start times in Mountain Time."
+      "watch_note": "Peacock offers the most accessible streaming for US viewers, though beIN Sports is also available for cable subscribers."
     }
   },
   {
@@ -9466,7 +9444,7 @@
     "date": "2027-02-21",
     "dateStart": "2027-02-19",
     "dateEnd": "2027-02-21",
-    "location": "Phillip Island Gran Prix Circuit, Phillip Island, Australia",
+    "location": "Phillip Island Gran Prix Circuit, Victoria, Australia",
     "status": "scheduled",
     "classes": [
       "WorldSBK",
@@ -9873,38 +9851,6 @@
     ]
   },
   {
-    "id": "mgp-australia-gp-2027",
-    "sport": "moto",
-    "entityType": "championship",
-    "series": "MotoGP World Championship",
-    "icon": "🏍️",
-    "title": "Australian Grand Prix",
-    "date": "2027-03-07",
-    "dateStart": "2027-03-05",
-    "dateEnd": "2027-03-07",
-    "location": "Phillip Island Grand Prix Circuit, Phillip Island, Australia",
-    "status": "scheduled",
-    "classes": [
-      "MotoGP (Sprint + Race)",
-      "Moto2",
-      "Moto3"
-    ],
-    "points": [
-      {
-        "h": "Phillip Island's brutal wind test",
-        "b": "The notoriously gusty conditions at this seaside circuit will expose any setup weaknesses, making <strong>tire management and front-end stability</strong> the defining factors in who adapts fastest over the weekend."
-      },
-      {
-        "h": "Sprint race chaos amplified",
-        "b": "With MotoGP's sprint format now a permanent fixture, Phillip Island's demanding braking zones and high-speed corners create <strong>increased contact risk and strategic tire gambles</strong> that could shuffle the championship standings before Sunday's main event."
-      },
-      {
-        "h": "Early season championship momentum",
-        "b": "As only the third round of 2027, whoever tames Phillip Island's technical challenges will carry <strong>psychological confidence and data advantage</strong> into the flyaway races, potentially establishing a title narrative that's difficult to overturn."
-      }
-    ]
-  },
-  {
     "id": "motoamerica-daytona-200-2027",
     "sport": "moto",
     "entityType": "championship",
@@ -9947,7 +9893,7 @@
     "date": "2027-03-13",
     "dateStart": "2027-03-11",
     "dateEnd": "2027-03-13",
-    "location": "Daytona International Speedway, Daytona Beach, FL, USA",
+    "location": "Daytona International Speedway, Daytona Beach, Florida, USA",
     "status": "scheduled",
     "classes": [
       "Supersport",
@@ -10029,6 +9975,38 @@
       {
         "h": "Rory and Scottie's Head-to-Head Showdown",
         "b": "When the world's top two players collide in match play—where head games matter as much as ball-striking—<strong>mental toughness becomes the ultimate separator</strong>. Expect fireworks if they meet deep in the bracket, as neither player backs down from direct competition."
+      }
+    ]
+  },
+  {
+    "id": "mgp-australia-gp-2027",
+    "sport": "moto",
+    "entityType": "championship",
+    "series": "MotoGP World Championship",
+    "icon": "🏍️",
+    "title": "Australian Grand Prix",
+    "date": "2027-03-14",
+    "dateStart": "2027-03-12",
+    "dateEnd": "2027-03-14",
+    "location": "Phillip Island Grand Prix Circuit, Phillip Island, Australia",
+    "status": "scheduled",
+    "classes": [
+      "MotoGP (Sprint + Race)",
+      "Moto2",
+      "Moto3"
+    ],
+    "points": [
+      {
+        "h": "Phillip Island's brutal wind test",
+        "b": "The notoriously gusty conditions at this seaside circuit will expose any setup weaknesses, making <strong>tire management and front-end stability</strong> the defining factors in who adapts fastest over the weekend."
+      },
+      {
+        "h": "Sprint race chaos amplified",
+        "b": "With MotoGP's sprint format now a permanent fixture, Phillip Island's demanding braking zones and high-speed corners create <strong>increased contact risk and strategic tire gambles</strong> that could shuffle the championship standings before Sunday's main event."
+      },
+      {
+        "h": "Early season championship momentum",
+        "b": "As only the third round of 2027, whoever tames Phillip Island's technical challenges will carry <strong>psychological confidence and data advantage</strong> into the flyaway races, potentially establishing a title narrative that's difficult to overturn."
       }
     ]
   },
@@ -10655,7 +10633,7 @@
     "date": "2027-04-04",
     "dateStart": "2027-04-02",
     "dateEnd": "2027-04-04",
-    "location": "Circuit of The Americas, Austin, USA",
+    "location": "Circuit of the Americas, Austin, USA",
     "status": "scheduled",
     "classes": [
       "MotoGP (Sprint + Race)",
@@ -10752,7 +10730,7 @@
     "date": "2027-04-18",
     "dateStart": "2027-04-16",
     "dateEnd": "2027-04-18",
-    "location": "Autódromo José María Bustamante, Termas de Río Hondo, Argentina",
+    "location": "Autódromo Termas de Río Hondo, Santiago del Estero, Argentina",
     "status": "scheduled",
     "classes": [
       "MotoGP (Sprint + Race)",
@@ -10785,7 +10763,7 @@
     "date": "2027-04-18",
     "dateStart": "2027-04-16",
     "dateEnd": "2027-04-18",
-    "location": "Michelin Raceway Road Atlanta, Braselton, GA, USA",
+    "location": "Michelin Raceway Road Atlanta, Braselton, Georgia, USA",
     "status": "scheduled",
     "classes": [
       "Superbike",
@@ -11194,39 +11172,6 @@
     ]
   },
   {
-    "id": "mgp-spanish-gp-2027",
-    "sport": "moto",
-    "entityType": "championship",
-    "series": "MotoGP World Championship",
-    "icon": "🏍️",
-    "title": "Spanish Grand Prix",
-    "date": "2027-05-02",
-    "dateStart": "2027-04-30",
-    "dateEnd": "2027-05-02",
-    "location": "Circuit de Barcelona-Catalunya, Barcelona, Spain",
-    "status": "scheduled",
-    "classes": [
-      "MotoGP (Sprint + Race)",
-      "Moto2",
-      "Moto3",
-      "MotoE"
-    ],
-    "points": [
-      {
-        "h": "Barcelona's High-Speed Cornering Test",
-        "b": "The tight, flowing corners at Circuit de Barcelona-Catalunya demand <strong>precision throttle control and trail braking</strong> that separates elite riders from the field. Expect the championship contenders to gain crucial tenths through Turn 1-5, where small mistakes compound into massive time losses."
-      },
-      {
-        "h": "Tire Strategy in Spring Heat",
-        "b": "May racing at Barcelona typically brings <strong>warm track temperatures that challenge tire degradation management</strong> over the full race distance. Teams will gamble on tire allocation, with some opting for softer compounds early to build a gap, while others play the long game for the final laps."
-      },
-      {
-        "h": "European Swing Momentum Builder",
-        "b": "<strong>Barcelona kicks off the European portion of the calendar</strong>, making this weekend's result a critical springboard for teams heading into summer races where European-based riders traditionally gain track advantage. Winning here establishes rhythm and confidence heading into back-to-back continental events."
-      }
-    ]
-  },
-  {
     "id": "pga-cadillac-championship-2027",
     "sport": "golf",
     "entityType": "championship",
@@ -11286,6 +11231,38 @@
       {
         "h": "French Rider Redemption Narrative",
         "b": "Racing at home in Le Mans carries immense pressure and motivation for French competitors seeking a career-defining result on their national circuit. <strong>Emotional investment often translates to risk-taking that reshapes championship standings</strong> in unexpected ways during home races."
+      }
+    ]
+  },
+  {
+    "id": "mgp-portuguese-gp-2027",
+    "sport": "moto",
+    "entityType": "championship",
+    "series": "MotoGP World Championship",
+    "icon": "🏍️",
+    "title": "Portuguese Grand Prix",
+    "date": "2027-05-02",
+    "dateStart": "2027-04-30",
+    "dateEnd": "2027-05-02",
+    "location": "Autódromo Internacional do Algarve, Portimão, Portugal",
+    "status": "scheduled",
+    "classes": [
+      "MotoGP (Sprint + Race)",
+      "Moto2",
+      "Moto3"
+    ],
+    "points": [
+      {
+        "h": "Portimão's High-Speed Demand",
+        "b": "The Algarve circuit's relentless elevation changes and 1.4G corner forces punish tire degradation unlike any other track on the calendar. <strong>Bike setup and fuel strategy become make-or-break factors</strong> here, where aggressive front-end riders often struggle with rear grip in the final laps."
+      },
+      {
+        "h": "Portuguese Weather Wildcard Factor",
+        "b": "May conditions at Portimão are notoriously unpredictable, with sudden Atlantic wind shifts capable of transforming dry sessions into wet conditions within laps. <strong>Teams that master wet-weather tire temperatures</strong> could secure unexpected grid positions or race-day advantages over traditionally favored competitors."
+      },
+      {
+        "h": "Late-Braking Overtake Theater",
+        "b": "Turn 1 and the technical Turn 6 complex create genuine passing opportunities that separate skilled riders from the rest of the field. <strong>Riders who nail trail-braking precision</strong> will dictate the race narrative, making this event a showcase for genuine wet-weather and pressure-handling talent."
       }
     ]
   },
@@ -11386,6 +11363,39 @@
     ]
   },
   {
+    "id": "mgp-spanish-gp-2027",
+    "sport": "moto",
+    "entityType": "championship",
+    "series": "MotoGP World Championship",
+    "icon": "🏍️",
+    "title": "Spanish Grand Prix",
+    "date": "2027-05-09",
+    "dateStart": "2027-05-07",
+    "dateEnd": "2027-05-09",
+    "location": "Circuit de Barcelona-Catalunya, Barcelona, Spain",
+    "status": "scheduled",
+    "classes": [
+      "MotoGP (Sprint + Race)",
+      "Moto2",
+      "Moto3",
+      "MotoE"
+    ],
+    "points": [
+      {
+        "h": "Barcelona's High-Speed Cornering Test",
+        "b": "The tight, flowing corners at Circuit de Barcelona-Catalunya demand <strong>precision throttle control and trail braking</strong> that separates elite riders from the field. Expect the championship contenders to gain crucial tenths through Turn 1-5, where small mistakes compound into massive time losses."
+      },
+      {
+        "h": "Tire Strategy in Spring Heat",
+        "b": "May racing at Barcelona typically brings <strong>warm track temperatures that challenge tire degradation management</strong> over the full race distance. Teams will gamble on tire allocation, with some opting for softer compounds early to build a gap, while others play the long game for the final laps."
+      },
+      {
+        "h": "European Swing Momentum Builder",
+        "b": "<strong>Barcelona kicks off the European portion of the calendar</strong>, making this weekend's result a critical springboard for teams heading into summer races where European-based riders traditionally gain track advantage. Winning here establishes rhythm and confidence heading into back-to-back continental events."
+      }
+    ]
+  },
+  {
     "id": "pga-truist-championship-2027",
     "sport": "golf",
     "entityType": "championship",
@@ -11413,39 +11423,6 @@
       {
         "h": "FedEx Cup Race Starting to Tighten",
         "b": "<strong>Points distribution becomes increasingly critical</strong> as players jockey for position before the summer stretch, with a top-10 finish at Quail Hollow potentially worth more strategically than grinding out a 15th place finish at a more forgiving venue. Teams and coaches are using this event as a crucial barometer for playoff seeding strategy."
-      }
-    ]
-  },
-  {
-    "id": "mgp-french-gp-2027",
-    "sport": "moto",
-    "entityType": "championship",
-    "series": "MotoGP World Championship",
-    "icon": "🏍️",
-    "title": "French Grand Prix",
-    "date": "2027-05-16",
-    "dateStart": "2027-05-14",
-    "dateEnd": "2027-05-16",
-    "location": "Circuit Bugatti, Le Mans, France",
-    "status": "scheduled",
-    "classes": [
-      "MotoGP (Sprint + Race)",
-      "Moto2",
-      "Moto3",
-      "MotoE"
-    ],
-    "points": [
-      {
-        "h": "Le Mans' High-Speed Layout Challenge",
-        "b": "The Bugatti Circuit's ultra-long straights and 300+ km/h top speeds will separate engine performance from bike handling, making <strong>aerodynamic efficiency and engine power</strong> the deciding factors in qualifying and race pace."
-      },
-      {
-        "h": "Tire Degradation Over Distance",
-        "b": "With Le Mans' abrasive asphalt and demanding braking zones, riders must manage <strong>front tire wear during the opening laps</strong> while preserving rear grip for the crucial final stint where overtaking becomes nearly impossible on this narrow circuit."
-      },
-      {
-        "h": "Drafting Tactics on Mulsanne",
-        "b": "The iconic Mulsanne straight offers unprecedented slipstreaming opportunities in MotoGP, meaning <strong>qualifying position and mental racing strategy</strong> become as critical as raw speed, potentially allowing mid-grid riders to gain positions through intelligent tow management."
       }
     ]
   },
@@ -11576,6 +11553,39 @@
       {
         "h": "Fractured grappling landscape finds rival",
         "b": "With multiple BJJ competition circuits competing for legitimacy, <strong>UFC's continued investment in dedicated BJJ events</strong> positions them as a serious alternative to traditional IBJJF competitions for athletes seeking unified rules and premium exposure. This directly challenges whether traditional tournament formats or UFC's model better serves the sport's growth."
+      }
+    ]
+  },
+  {
+    "id": "mgp-french-gp-2027",
+    "sport": "moto",
+    "entityType": "championship",
+    "series": "MotoGP World Championship",
+    "icon": "🏍️",
+    "title": "French Grand Prix",
+    "date": "2027-05-23",
+    "dateStart": "2027-05-21",
+    "dateEnd": "2027-05-23",
+    "location": "Circuit Bugatti, Le Mans, France",
+    "status": "scheduled",
+    "classes": [
+      "MotoGP (Sprint + Race)",
+      "Moto2",
+      "Moto3",
+      "MotoE"
+    ],
+    "points": [
+      {
+        "h": "Le Mans' High-Speed Layout Challenge",
+        "b": "The Bugatti Circuit's ultra-long straights and 300+ km/h top speeds will separate engine performance from bike handling, making <strong>aerodynamic efficiency and engine power</strong> the deciding factors in qualifying and race pace."
+      },
+      {
+        "h": "Tire Degradation Over Distance",
+        "b": "With Le Mans' abrasive asphalt and demanding braking zones, riders must manage <strong>front tire wear during the opening laps</strong> while preserving rear grip for the crucial final stint where overtaking becomes nearly impossible on this narrow circuit."
+      },
+      {
+        "h": "Drafting Tactics on Mulsanne",
+        "b": "The iconic Mulsanne straight offers unprecedented slipstreaming opportunities in MotoGP, meaning <strong>qualifying position and mental racing strategy</strong> become as critical as raw speed, potentially allowing mid-grid riders to gain positions through intelligent tow management."
       }
     ]
   },
@@ -11749,7 +11759,7 @@
     "date": "2027-05-30",
     "dateStart": "2027-05-28",
     "dateEnd": "2027-05-30",
-    "location": "Autodromo Nazionale di Monza, Monza, Italy",
+    "location": "Autodromo Enzo e Dino Ferrari, Imola, Italy",
     "status": "scheduled",
     "classes": [
       "MotoGP (Sprint + Race)",
@@ -11833,6 +11843,105 @@
       {
         "h": "Home Advantage Intensity Rises",
         "b": "Local Dutch riders face immense pressure from passionate orange-clad fans whose expectations can either elevate performance or create suffocating mental burden. <strong>Psychological resilience in front of 70,000 countrymen will separate championship contenders from those who crumble under hometown scrutiny</strong>."
+      }
+    ]
+  },
+  {
+    "id": "mgp-british-gp-2027",
+    "sport": "moto",
+    "entityType": "championship",
+    "series": "MotoGP World Championship",
+    "icon": "🏍️",
+    "title": "British Grand Prix",
+    "date": "2027-06-06",
+    "dateStart": "2027-06-04",
+    "dateEnd": "2027-06-06",
+    "location": "Silverstone Circuit, Silverstone, United Kingdom",
+    "status": "scheduled",
+    "classes": [
+      "MotoGP (Sprint + Race)",
+      "Moto2",
+      "Moto3"
+    ],
+    "points": [
+      {
+        "h": "Silverstone's High-Speed Challenge",
+        "b": "The British Grand Prix at Silverstone is <strong>the fastest circuit on the MotoGP calendar</strong>, where top speed and aerodynamic efficiency become critical factors that separate champions from the field. Expect aggressive slipstreaming battles on the straights and riders pushing the absolute limits of braking performance into corners like Copse and Stowe."
+      },
+      {
+        "h": "Weather as the Great Equalizer",
+        "b": "British summer conditions are notoriously unpredictable, and <strong>rain could completely shake up the championship standings</strong> by neutralizing the advantages of grid-dominant teams and offering opportunities for bold tactical calls on tire strategy. Teams must prepare for every scenario from bone-dry asphalt to full wet conditions within a single weekend."
+      },
+      {
+        "h": "Home Advantage Psychological Edge",
+        "b": "<strong>British riders and their local supporters create an electric atmosphere</strong> that can either elevate homegrown talent or add crushing pressure to perform in front of a passionate crowd. The energy at Silverstone's grandstands often translates to aggressive riding and risk-taking that makes for compelling racing dynamics."
+      }
+    ]
+  },
+  {
+    "id": "wsbk-czech-gp-2027",
+    "sport": "moto",
+    "entityType": "championship",
+    "series": "World Superbike Championship (WSBK)",
+    "icon": "🏍️",
+    "title": "Czech Round - Most",
+    "date": "2027-06-06",
+    "dateStart": "2027-06-04",
+    "dateEnd": "2027-06-06",
+    "location": "Autodrom Most, Most, Czech Republic",
+    "status": "scheduled",
+    "classes": [
+      "WorldSBK",
+      "WorldSSP",
+      "WorldSSP300"
+    ],
+    "points": [
+      {
+        "h": "Most's High-Speed Demanding Layout",
+        "b": "The Czech circuit's long straights and technical corners create a unique battleground where <strong>tire management and engine performance</strong> become critical differentiators, favoring bikes with superior acceleration and stability over pure cornering prowess."
+      },
+      {
+        "h": "Eastern European Crowd Energy Factor",
+        "b": "The passionate Czech fanbase transforms Autodrom Most into an intimidating venue where <strong>home-circuit advantage can shift momentum</strong>, particularly for Ducati and BMW teams who've historically performed well in front of enthusiastic Eastern European crowds."
+      },
+      {
+        "h": "Mid-Season Championship Momentum Builder",
+        "b": "At the halfway point of the WSBK calendar, the Most round serves as a <strong>crucial proving ground for championship contenders</strong>, where consistency over raw pace often determines who maintains championship momentum heading into the summer stretch."
+      }
+    ]
+  },
+  {
+    "id": "motoamerica-superbike-road-america-2027",
+    "sport": "moto",
+    "entityType": "championship",
+    "series": "MotoAmerica Superbike Championship",
+    "icon": "🏍️",
+    "title": "MotoAmerica Superbikes at Road America",
+    "date": "2027-06-06",
+    "dateStart": "2027-06-04",
+    "dateEnd": "2027-06-06",
+    "location": "Road America, Elkhart Lake, Wisconsin, USA",
+    "status": "scheduled",
+    "classes": [
+      "Superbike",
+      "Superbike Cup",
+      "Supersport",
+      "Twins Cup",
+      "King of the Baggers",
+      "Build.Train.Race."
+    ],
+    "points": [
+      {
+        "h": "Road America's High-Speed Challenge",
+        "b": "The 4.048-mile circuit demands sustained throttle commitment and precision braking, where <strong>tire management over 25+ laps becomes the defining factor</strong> rather than raw horsepower. Riders who nail the technical Carousel and maintain momentum through Turn 5 will gain crucial advantages that compound throughout the race."
+      },
+      {
+        "h": "Weather Variability in June",
+        "b": "Wisconsin's unpredictable early summer conditions mean teams must prepare for rapid transitions between wet and dry setups, and <strong>pit strategy decisions could swing results more than on-track performance</strong>. The crew chiefs who anticipate weather windows and execute flawless tire changes will give their riders an invisible edge."
+      },
+      {
+        "h": "Championship Momentum Battles Intensify",
+        "b": "By June, the title contenders will have established patterns, but Road America's unique layout often produces unexpected winners since it doesn't favor any single riding style. <strong>This is where mid-field challengers exploit the favorites' setup compromises</strong> and vault themselves back into championship contention."
       }
     ]
   }
