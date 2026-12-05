@@ -8201,13 +8201,13 @@
           "note": "Earliest fights on UFC Fight Pass"
         },
         {
-          "name": "Prelims",
+          "name": "Preliminary Card",
           "day": "Saturday",
           "time_mt": "11:00 AM MT",
           "channels": [
             "ESPN+"
           ],
-          "note": "Preliminary card before main event"
+          "note": "Prelim fights before main card"
         },
         {
           "name": "Main Card",
@@ -8219,7 +8219,7 @@
           "note": "Adesanya vs. Magomedov headliner"
         }
       ],
-      "watch_note": "UFC Fight Night: Adesanya vs. Magomedov is best watched on Paramount+ for the main card in the United States on Saturday afternoon."
+      "watch_note": "The main card featuring Adesanya vs. Magomedov is exclusively on Paramount+ starting at 1:00 PM MT on Saturday."
     }
   },
   {
@@ -8279,10 +8279,10 @@
           "channels": [
             "Paramount+"
           ],
-          "note": "Main card featuring Adesanya vs. Kopylov"
+          "note": "Adesanya vs. Kopylov main event"
         }
       ],
-      "watch_note": "The best way to watch in the US is via Paramount+ for the main card, with prelims available on ESPN+."
+      "watch_note": "Stream the main card on Paramount+ starting at 1:00 PM MT on Saturday, December 5th, with prelims available on ESPN+ earlier in the day."
     }
   },
   {
@@ -8321,25 +8321,25 @@
         {
           "name": "WorldSBK Race 1",
           "day": "Wednesday",
-          "time_mt": "6:00 AM MT",
+          "time_mt": "5:00 AM MT",
           "channels": [
             "Peacock",
             "beIN Sports"
           ],
-          "note": "Live coverage of the opening race of the Valencia Test"
+          "note": "Live from Circuit Ricardo Tormo"
         },
         {
           "name": "WorldSBK Race 2",
           "day": "Thursday",
-          "time_mt": "6:00 AM MT",
+          "time_mt": "5:00 AM MT",
           "channels": [
             "Peacock",
             "beIN Sports"
           ],
-          "note": "Final race of the Valencia Test"
+          "note": "Final test session of the season"
         }
       ],
-      "watch_note": "Stream the Valencia Test on Peacock or beIN Sports, with races starting at 6:00 AM MT on both Wednesday and Thursday."
+      "watch_note": "Peacock offers the most accessible streaming option for WSBK in the US, with beIN Sports also carrying the Valencia Test live."
     }
   },
   {
@@ -8388,37 +8388,17 @@
           "note": "Live coverage of first Superbike race"
         },
         {
-          "name": "Supersport Race 1",
-          "day": "Saturday",
-          "time_mt": "1:30 PM MT",
-          "channels": [
-            "FS1",
-            "Samsung TV Plus"
-          ],
-          "note": "Support class race"
-        },
-        {
           "name": "Superbike Race 2",
           "day": "Sunday",
-          "time_mt": "11:00 AM MT",
+          "time_mt": "11:30 AM MT",
           "channels": [
             "FS1",
             "Samsung TV Plus"
           ],
           "note": "Live coverage of second Superbike race"
-        },
-        {
-          "name": "Supersport Race 2",
-          "day": "Sunday",
-          "time_mt": "12:30 PM MT",
-          "channels": [
-            "FS1",
-            "Samsung TV Plus"
-          ],
-          "note": "Support class race finale"
         }
       ],
-      "watch_note": "MotoAmerica Superbike Championship races are broadcast live on FS1 and free on Samsung TV Plus in the US, making it accessible to all fans."
+      "watch_note": "MotoAmerica Superbike races are best watched on FS1 or free with Samsung TV Plus in the US."
     }
   },
   {
@@ -8447,7 +8427,39 @@
         "h": "Veteran killers meet hungry rising prospects",
         "b": "UFC 335 traditionally balances seasoned contenders protecting their ranking with emerging talent looking to <strong>break into the title picture</strong> with statement wins. This clash of philosophies creates unpredictable matchups where experience meets explosive hunger."
       }
-    ]
+    ],
+    "watch": {
+      "sessions": [
+        {
+          "name": "Early Prelims",
+          "day": "Saturday",
+          "time_mt": "6:00 PM MT",
+          "channels": [
+            "UFC Fight Pass"
+          ],
+          "note": "Early preliminary fights"
+        },
+        {
+          "name": "Prelims",
+          "day": "Saturday",
+          "time_mt": "7:00 PM MT",
+          "channels": [
+            "ESPN+"
+          ],
+          "note": "Preliminary card"
+        },
+        {
+          "name": "Main Card",
+          "day": "Saturday",
+          "time_mt": "9:00 PM MT",
+          "channels": [
+            "Paramount+"
+          ],
+          "note": "Main event card"
+        }
+      ],
+      "watch_note": "UFC 335 is best watched via Paramount+ for the main card with ESPN+ access for prelims."
+    }
   },
   {
     "id": "ufc-335-oliveira-vs-lopes-2026",
@@ -8477,7 +8489,39 @@
         "h": "Lightweight Division's Critical Juncture",
         "b": "This main event serves as the final proving ground for which contender truly deserves next in line for Makhachev's throne. <strong>The winner essentially secures a title shot within the next 12 months</strong>, making every exchange critically important for the division's future trajectory."
       }
-    ]
+    ],
+    "watch": {
+      "sessions": [
+        {
+          "name": "Early Prelims",
+          "day": "Saturday",
+          "time_mt": "6:00 PM MT",
+          "channels": [
+            "UFC Fight Pass"
+          ],
+          "note": "Early prelims available on UFC Fight Pass"
+        },
+        {
+          "name": "Prelims",
+          "day": "Saturday",
+          "time_mt": "7:00 PM MT",
+          "channels": [
+            "ESPN+"
+          ],
+          "note": "Preliminary fights on ESPN+"
+        },
+        {
+          "name": "Main Card",
+          "day": "Saturday",
+          "time_mt": "9:00 PM MT",
+          "channels": [
+            "Paramount+"
+          ],
+          "note": "Main card requires Paramount+ subscription"
+        }
+      ],
+      "watch_note": "UFC 335 is best watched on Paramount+ for the main card, with prelims available on ESPN+ and early prelims on UFC Fight Pass."
+    }
   },
   {
     "id": "pga-sentry-tournament-of-champions-2027",
@@ -8506,6 +8550,37 @@
       {
         "h": "Limited Field Intensifies Elite Competition",
         "b": "Only 34 of the world's top players qualify for this exclusive event, meaning <strong>there's nowhere to hide in the field</strong>—every competitor earned their spot through 2024 performance, creating a pressure-cooker environment where consistency and mental toughness separate champions from contenders."
+      }
+    ]
+  },
+  {
+    "id": "pga-rsm-classic-2027",
+    "sport": "golf",
+    "entityType": "championship",
+    "series": "PGA Tour / FedEx Cup",
+    "icon": "⛳",
+    "title": "The RSM Classic",
+    "date": "2027-01-10",
+    "dateStart": "2027-01-07",
+    "dateEnd": "2027-01-10",
+    "location": "Sea Island Golf Club - Seaside Course, Sea Island, Georgia, USA",
+    "status": "scheduled",
+    "classes": [
+      "Stroke Play",
+      "FedEx Cup Points"
+    ],
+    "points": [
+      {
+        "h": "Sea Island's Bermuda Grass Demands",
+        "b": "The Seaside Course's dense Bermuda turf creates <strong>lightning-fast greens in January</strong> that punish imprecise approach shots, making this one of the Tour's most technical putting tests when conditions firm up in the new year."
+      },
+      {
+        "h": "FedEx Cup Points Hunt Begins",
+        "b": "As the kickoff event for the 2026-27 season, the RSM Classic offers <strong>the first meaningful FedEx Cup positioning</strong> of the wraparound calendar, making it crucial for players targeting playoff seeding despite the condensed field."
+      },
+      {
+        "h": "Par-5 Conversion Separates Winners",
+        "b": "Sea Island's three accessible par-5s (averaging 543 yards) become the <strong>scoring opportunities that determine contention</strong>, as elite ball-strikers can birdie all three while mid-tier competitors struggle to reach in regulation on this narrow, water-lined layout."
       }
     ]
   },
@@ -8540,6 +8615,23 @@
     ]
   },
   {
+    "id": "pga-austin-championship-2027",
+    "sport": "golf",
+    "entityType": "championship",
+    "series": "PGA Tour / FedEx Cup",
+    "icon": "⛳",
+    "title": "Austin Championship",
+    "date": "2027-01-17",
+    "dateStart": "2027-01-14",
+    "dateEnd": "2027-01-17",
+    "location": "Fazio Canyons Golf Course at Omni Barton Creek Resort & Spa, Austin, Texas, USA",
+    "status": "scheduled",
+    "classes": [
+      "Stroke Play",
+      "FedEx Cup Points"
+    ]
+  },
+  {
     "id": "ufc-bjj-1",
     "sport": "bjj",
     "entityType": "championship",
@@ -8549,7 +8641,7 @@
     "date": "2027-01-16",
     "dateStart": "2027-01-16",
     "dateEnd": "2027-01-16",
-    "location": "Las Vegas, Nevada, USA",
+    "location": "Las Vegas, Nevada, United States",
     "status": "scheduled",
     "classes": [
       "Bantamweight",
@@ -8948,6 +9040,23 @@
     ]
   },
   {
+    "id": "pga-world-wide-technology-championship-2027",
+    "sport": "golf",
+    "entityType": "championship",
+    "series": "PGA Tour / FedEx Cup",
+    "icon": "⛳",
+    "title": "World Wide Technology Championship",
+    "date": "2027-01-31",
+    "dateStart": "2027-01-28",
+    "dateEnd": "2027-01-31",
+    "location": "El Cardonal at Diamante, Cabo San Lucas, Mexico",
+    "status": "scheduled",
+    "classes": [
+      "Stroke Play",
+      "FedEx Cup Points"
+    ]
+  },
+  {
     "id": "ufc-336",
     "sport": "ufc",
     "entityType": "championship",
@@ -9067,6 +9176,23 @@
         "h": "Recent Winners Avoid Repeat Success",
         "b": "The Phoenix Open has shown a trend of denying back-to-back champions in recent years, suggesting the course setup and field dynamics reset dramatically year to year. <strong>Defending advantages matter far less here than in other PGA Tour events</strong>, making this one of the most wide-open fields relative to the previous winner's credentials."
       }
+    ]
+  },
+  {
+    "id": "pga-vidantaworld-mexico-open-2027",
+    "sport": "golf",
+    "entityType": "championship",
+    "series": "PGA Tour / FedEx Cup",
+    "icon": "⛳",
+    "title": "VidantaWorld Mexico Open",
+    "date": "2027-02-07",
+    "dateStart": "2027-02-04",
+    "dateEnd": "2027-02-07",
+    "location": "VidantaWorld, Vallarta, Mexico",
+    "status": "scheduled",
+    "classes": [
+      "Stroke Play",
+      "FedEx Cup Points"
     ]
   },
   {
@@ -9504,6 +9630,23 @@
     ]
   },
   {
+    "id": "pga-butterfield-bermuda-championship-2027",
+    "sport": "golf",
+    "entityType": "championship",
+    "series": "PGA Tour / FedEx Cup",
+    "icon": "⛳",
+    "title": "Butterfield Bermuda Championship",
+    "date": "2027-02-21",
+    "dateStart": "2027-02-18",
+    "dateEnd": "2027-02-21",
+    "location": "Port Royal Golf Club, Southampton, Bermuda",
+    "status": "scheduled",
+    "classes": [
+      "Stroke Play",
+      "FedEx Cup Points"
+    ]
+  },
+  {
     "id": "mgp-sepang-gp-2027",
     "sport": "moto",
     "entityType": "championship",
@@ -9630,39 +9773,6 @@
       {
         "h": "Superbike's Balance of Performance Debate",
         "b": "With WSBK's controversial BoP adjustments entering 2027, Phillip Island's high-speed corners will immediately expose whether <strong>the weight and power handicaps actually level the playing field</strong> or simply shuffle which manufacturer complains loudest."
-      }
-    ]
-  },
-  {
-    "id": "ufc-bjj-2",
-    "sport": "bjj",
-    "entityType": "championship",
-    "series": "UFC BJJ",
-    "icon": "🥋",
-    "title": "UFC BJJ 2",
-    "date": "2027-02-20",
-    "dateStart": "2027-02-20",
-    "dateEnd": "2027-02-20",
-    "location": "Las Vegas, Nevada, USA",
-    "status": "scheduled",
-    "classes": [
-      "Bantamweight",
-      "Lightweight",
-      "Middleweight",
-      "Featherweight"
-    ],
-    "points": [
-      {
-        "h": "Las Vegas legitimizes pure grappling",
-        "b": "By hosting UFC BJJ 2 in Sin City, the UFC is signaling that <strong>submission-only competition deserves arena-scale production</strong>, elevating Brazilian Jiu-Jitsu from niche mat rooms to mainstream fight venues. This strategic positioning could reshape how combat sports audiences perceive pure grappling's entertainment value."
-      },
-      {
-        "h": "Sequel momentum tests sustainable interest",
-        "b": "The inaugural UFC BJJ event's success now faces the critical test of whether <strong>repeat viewership and ticket sales validate the format</strong>, or if the novelty factor was the primary draw. A strong showing here determines if this becomes a permanent UFC franchise or a one-off experiment."
-      },
-      {
-        "h": "International talent convergence heats competition",
-        "b": "Las Vegas in 2026 will attract elite grapplers from Europe, Asia, and South America seeking the prestige and exposure that <strong>UFC branding brings to submission grappling</strong>, creating a genuinely world-class competitor pool that transcends traditional BJJ circuit limitations."
       }
     ]
   },
@@ -9851,6 +9961,23 @@
         "h": "Weather Window Creates Spring Advantage",
         "b": "Orlando's transitional March conditions mean <strong>afternoon thunderstorms could dramatically reshape tournament narratives</strong>, favoring early starters and penalizing late groups with potentially softer greens. Players with recent experience in unpredictable spring weather will have a tactical edge."
       }
+    ]
+  },
+  {
+    "id": "pga-baycurrent-classics-2027",
+    "sport": "golf",
+    "entityType": "championship",
+    "series": "PGA Tour / FedEx Cup",
+    "icon": "⛳",
+    "title": "Baycurrent Classics",
+    "date": "2027-03-07",
+    "dateStart": "2027-03-04",
+    "dateEnd": "2027-03-07",
+    "location": "Yokohama Country Club West Course, Yokohama, Japan",
+    "status": "scheduled",
+    "classes": [
+      "Stroke Play",
+      "FedEx Cup Points"
     ]
   },
   {
@@ -10094,7 +10221,7 @@
     "date": "2027-03-13",
     "dateStart": "2027-03-11",
     "dateEnd": "2027-03-13",
-    "location": "Daytona International Speedway, Daytona Beach, Florida, USA",
+    "location": "Daytona International Speedway, Daytona Beach, FL, USA",
     "status": "scheduled",
     "classes": [
       "Supersport",
@@ -10277,34 +10404,20 @@
     ]
   },
   {
-    "id": "pga-valspar-championship-2027",
+    "id": "pga-bank-of-utah-championship-2027",
     "sport": "golf",
     "entityType": "championship",
     "series": "PGA Tour / FedEx Cup",
     "icon": "⛳",
-    "title": "Valspar Championship",
-    "date": "2027-03-22",
-    "dateStart": "2027-03-19",
-    "dateEnd": "2027-03-22",
-    "location": "Palm Harbour, Florida",
+    "title": "Bank of Utah Championship",
+    "date": "2027-03-21",
+    "dateStart": "2027-03-18",
+    "dateEnd": "2027-03-21",
+    "location": "Black Desert Golf Course, Ivins, Utah, USA",
     "status": "scheduled",
     "classes": [
       "Stroke Play",
       "FedEx Cup Points"
-    ],
-    "points": [
-      {
-        "h": "Copperleaf's Demanding Rough Tests Accuracy",
-        "b": "This Tampa layout punishes wayward shots with <strong>thick, unforgiving rough that requires pinpoint iron play</strong>, meaning long hitters without precision won't find success despite the course's relatively modest 7,100-yard setup."
-      },
-      {
-        "h": "Early Season Form Matters Most",
-        "b": "As a mid-March event in the FedEx Cup race, <strong>players who've maintained winter momentum from Hawaii and Mexico events will carry significant confidence</strong>, while those struggling early face pressure before the Masters approaches."
-      },
-      {
-        "h": "Greens Demand Surgical Short Game",
-        "b": "Copperleaf's bentgrass putting surfaces are notoriously quick and severely sloped, meaning <strong>scrambling ability and lag-putting precision will separate contenders from the field</strong> more than raw driving distance."
-      }
     ]
   },
   {
@@ -10506,16 +10619,16 @@
     ]
   },
   {
-    "id": "ufc-bjj-3",
+    "id": "ufc-bjj-2",
     "sport": "bjj",
     "entityType": "championship",
     "series": "UFC BJJ",
     "icon": "🥋",
-    "title": "UFC BJJ 3",
+    "title": "UFC BJJ 2",
     "date": "2027-03-20",
     "dateStart": "2027-03-20",
     "dateEnd": "2027-03-20",
-    "location": "Las Vegas, Nevada, USA",
+    "location": "Las Vegas, Nevada, United States",
     "status": "scheduled",
     "classes": [
       "Bantamweight",
@@ -10525,16 +10638,16 @@
     ],
     "points": [
       {
-        "h": "Vegas spotlight on pure grappling",
-        "b": "UFC BJJ 3 brings submission-only action to Sin City's premier combat venue, marking the third installment of a series designed to showcase <strong>technical Brazilian Jiu-Jitsu without MMA's striking component</strong>. This dedicated format continues gaining mainstream traction as fans and fighters embrace the strategic depth of pure grappling."
+        "h": "Las Vegas legitimizes pure grappling",
+        "b": "By hosting UFC BJJ 2 in Sin City, the UFC is signaling that <strong>submission-only competition deserves arena-scale production</strong>, elevating Brazilian Jiu-Jitsu from niche mat rooms to mainstream fight venues. This strategic positioning could reshape how combat sports audiences perceive pure grappling's entertainment value."
       },
       {
-        "h": "Elite roster testing submission hierarchy",
-        "b": "The January 2027 card will feature competitors operating under <strong>submission-only rulesets that reward positional dominance and finishing techniques</strong> over points, creating pressure situations where even world-class grapplers face different strategic calculations than traditional BJJ tournaments. Expect explosive pace and higher finishing rates throughout the event."
+        "h": "Sequel momentum tests sustainable interest",
+        "b": "The inaugural UFC BJJ event's success now faces the critical test of whether <strong>repeat viewership and ticket sales validate the format</strong>, or if the novelty factor was the primary draw. A strong showing here determines if this becomes a permanent UFC franchise or a one-off experiment."
       },
       {
-        "h": "Building UFC's grappling brand momentum",
-        "b": "UFC BJJ's Las Vegas placement signals <strong>the organization's investment in standalone grappling events as a distinct product category</strong>, separate from their mixed martial arts operations. This positioning could reshape how combat sports fans consume technical grappling content and establish a new revenue stream for the promotion."
+        "h": "International talent convergence heats competition",
+        "b": "Las Vegas in 2026 will attract elite grapplers from Europe, Asia, and South America seeking the prestige and exposure that <strong>UFC branding brings to submission grappling</strong>, creating a genuinely world-class competitor pool that transcends traditional BJJ circuit limitations."
       }
     ]
   },
@@ -10566,37 +10679,6 @@
       {
         "h": "Short Game Edge Wins Match Play",
         "b": "Austin Country Club's small, firm greens demand exceptional chipping and putting touch, playing directly into the hands of craftsmen over bombers in this format. <strong>The player who gets up-and-down most consistently will advance deepest</strong>, as missed birdie opportunities are far more costly in match play than stroke play."
-      }
-    ]
-  },
-  {
-    "id": "pga-texas-childrens-houston-open-2027",
-    "sport": "golf",
-    "entityType": "championship",
-    "series": "PGA Tour / FedEx Cup",
-    "icon": "⛳",
-    "title": "Texas Children's Houston Open",
-    "date": "2027-03-29",
-    "dateStart": "2027-03-26",
-    "dateEnd": "2027-03-29",
-    "location": "Memorial Park Golf Course, Houston, Texas",
-    "status": "scheduled",
-    "classes": [
-      "Stroke Play",
-      "FedEx Cup Points"
-    ],
-    "points": [
-      {
-        "h": "Memorial Park's Demanding Rough Tests Accuracy",
-        "b": "The recently renovated layout at Memorial Park features thick, punishing rough that will <strong>penalize errant tee shots heavily</strong>, making this week more about precision than distance off the tee."
-      },
-      {
-        "h": "Early Season Form Matters Most Here",
-        "b": "Playing in late March means <strong>winter prep and early tournament rhythm take precedence over past-season performance</strong>, giving hot starters a significant advantage over players still shaking off rust."
-      },
-      {
-        "h": "Houston's Climate Plays Underrated Role",
-        "b": "The humid Texas spring air will <strong>compress distance and potentially shift ball flight patterns</strong>, favoring players who've practiced in similar conditions and those with excellent short-game control around the greens."
       }
     ]
   },
@@ -10702,10 +10784,10 @@
     "series": "PGA Tour / FedEx Cup",
     "icon": "⛳",
     "title": "Valero Texas Open",
-    "date": "2027-04-05",
-    "dateStart": "2027-04-02",
-    "dateEnd": "2027-04-05",
-    "location": "Oaks Course, San Antonio, Texas",
+    "date": "2027-04-04",
+    "dateStart": "2027-04-01",
+    "dateEnd": "2027-04-04",
+    "location": "Oaks Course, San Antonio, Texas, USA",
     "status": "scheduled",
     "classes": [
       "Stroke Play",
@@ -10859,16 +10941,16 @@
     ]
   },
   {
-    "id": "mgp-argentina-gp-2027",
+    "id": "mgp-qatar-gp-2027",
     "sport": "moto",
     "entityType": "championship",
     "series": "MotoGP World Championship",
     "icon": "🏍️",
-    "title": "Argentina Grand Prix",
+    "title": "Qatar Grand Prix",
     "date": "2027-04-04",
     "dateStart": "2027-04-02",
     "dateEnd": "2027-04-04",
-    "location": "Autódromo Termas de Río Hondo, Santiago del Estero, Argentina",
+    "location": "Lusail International Circuit, Lusail, Qatar",
     "status": "scheduled",
     "classes": [
       "MotoGP (Sprint + Race)",
@@ -10878,16 +10960,47 @@
     ],
     "points": [
       {
-        "h": "High altitude chaos awaits riders",
-        "b": "San Juan sits at 650 meters elevation, creating thinner air that reduces aerodynamic grip and forces teams into aggressive setup compromises. <strong>Braking zones become treacherous</strong> as bikes struggle for mechanical grip on what's already a technically demanding circuit."
+        "h": "Lusail's High-Speed Demands Intensify",
+        "b": "The 5.4km circuit's flowing corners and 350km/h straights will expose any setup imbalances, making <strong>tire management and aerodynamic efficiency</strong> the decisive factors over raw horsepower in 2027's competitive field."
       },
       {
-        "h": "Factory strategy splits on tire selection",
-        "b": "The abrasive asphalt and extreme temperature swings between day and night sessions at Villicum have historically punished tire choices—expect manufacturers to diverge sharply on compound strategies. <strong>Conservative teams risk losing pace while aggressive choices gamble on catastrophic wear mid-race.</strong>"
+        "h": "Night Racing Under Floodlights Returns",
+        "b": "Qatar's evening start time creates unique thermal challenges where <strong>tire temperature fluctuations between warm-up laps and race conditions</strong> will catch unprepared teams off-guard, rewarding those with superior data analysis."
       },
       {
-        "h": "South American crowd fuels unpredictable outcomes",
-        "b": "Argentina's passionate fanbase and the circuit's unique characteristics have historically produced shock results that defy championship standings and pre-race expectations. <strong>Underdog performances thrive here</strong> more than at any European venue, making it impossible to predict grid position from recent form alone."
+        "h": "Early Season Title Momentum Crucial",
+        "b": "As the second round of the championship, Lusail provides the first real gauge of winter development programs, with <strong>early points establishing psychological advantage</strong> for teams heading into the European leg of the season."
+      }
+    ]
+  },
+  {
+    "id": "pga-texas-childrens-houston-open-2027",
+    "sport": "golf",
+    "entityType": "championship",
+    "series": "PGA Tour / FedEx Cup",
+    "icon": "⛳",
+    "title": "Texas Children's Houston Open",
+    "date": "2027-04-11",
+    "dateStart": "2027-04-08",
+    "dateEnd": "2027-04-11",
+    "location": "Memorial Park Golf Course, Houston, Texas, USA",
+    "status": "scheduled",
+    "classes": [
+      "Stroke Play",
+      "FedEx Cup Points"
+    ],
+    "points": [
+      {
+        "h": "Memorial Park's Demanding Rough Tests Accuracy",
+        "b": "The recently renovated layout at Memorial Park features thick, punishing rough that will <strong>penalize errant tee shots heavily</strong>, making this week more about precision than distance off the tee."
+      },
+      {
+        "h": "Early Season Form Matters Most Here",
+        "b": "Playing in late March means <strong>winter prep and early tournament rhythm take precedence over past-season performance</strong>, giving hot starters a significant advantage over players still shaking off rust."
+      },
+      {
+        "h": "Houston's Climate Plays Underrated Role",
+        "b": "The humid Texas spring air will <strong>compress distance and potentially shift ball flight patterns</strong>, favoring players who've practiced in similar conditions and those with excellent short-game control around the greens."
       }
     ]
   },
@@ -10898,10 +11011,10 @@
     "series": "PGA Tour / FedEx Cup",
     "icon": "⛳",
     "title": "Masters Tournament",
-    "date": "2027-04-12",
-    "dateStart": "2027-04-09",
-    "dateEnd": "2027-04-12",
-    "location": "Augusta National Golf Club, Augusta, Georgia",
+    "date": "2027-04-11",
+    "dateStart": "2027-04-08",
+    "dateEnd": "2027-04-11",
+    "location": "Augusta National Golf Club, Augusta, Georgia, USA",
     "status": "scheduled",
     "classes": [
       "Stroke Play",
@@ -10923,6 +11036,68 @@
     ]
   },
   {
+    "id": "pga-valspar-championship-2027",
+    "sport": "golf",
+    "entityType": "championship",
+    "series": "PGA Tour / FedEx Cup",
+    "icon": "⛳",
+    "title": "Valspar Championship",
+    "date": "2027-04-18",
+    "dateStart": "2027-04-15",
+    "dateEnd": "2027-04-18",
+    "location": "Innisbrook Resort, Palm Harbor, Florida, USA",
+    "status": "scheduled",
+    "classes": [
+      "Stroke Play",
+      "FedEx Cup Points"
+    ],
+    "points": [
+      {
+        "h": "Copperleaf's Demanding Rough Tests Accuracy",
+        "b": "This Tampa layout punishes wayward shots with <strong>thick, unforgiving rough that requires pinpoint iron play</strong>, meaning long hitters without precision won't find success despite the course's relatively modest 7,100-yard setup."
+      },
+      {
+        "h": "Early Season Form Matters Most",
+        "b": "As a mid-March event in the FedEx Cup race, <strong>players who've maintained winter momentum from Hawaii and Mexico events will carry significant confidence</strong>, while those struggling early face pressure before the Masters approaches."
+      },
+      {
+        "h": "Greens Demand Surgical Short Game",
+        "b": "Copperleaf's bentgrass putting surfaces are notoriously quick and severely sloped, meaning <strong>scrambling ability and lag-putting precision will separate contenders from the field</strong> more than raw driving distance."
+      }
+    ]
+  },
+  {
+    "id": "pga-rbc-heritage-2027",
+    "sport": "golf",
+    "entityType": "championship",
+    "series": "PGA Tour / FedEx Cup",
+    "icon": "⛳",
+    "title": "RBC Heritage",
+    "date": "2027-04-18",
+    "dateStart": "2027-04-15",
+    "dateEnd": "2027-04-18",
+    "location": "Harbour Town Golf Links, Hilton Head Island, South Carolina, USA",
+    "status": "scheduled",
+    "classes": [
+      "Stroke Play",
+      "FedEx Cup Points"
+    ],
+    "points": [
+      {
+        "h": "Harbour Town's Narrow Fairways Punish",
+        "b": "This iconic layout demands precision over power, making it a <strong>complete departure from modern bombing and gouging</strong> that dominates the PGA Tour—expect significant strokes gained reversals from the usual distance leaders."
+      },
+      {
+        "h": "Spring Form Trumps Winter Dominance",
+        "b": "Players peaking in April often differ drastically from early-season winners, and <strong>course-specific experience at Harbour Town's unique green complexes</strong> becomes the great equalizer that disrupts typical season-long narratives."
+      },
+      {
+        "h": "FedEx Cup Positioning Shifts Dramatically",
+        "b": "An unexpected winner here could <strong>vault into playoff contention from relative obscurity</strong>, making this the ideal tournament for mid-tier competitors to announce themselves before the summer grind intensifies."
+      }
+    ]
+  },
+  {
     "id": "mgp-americas-gp-2027",
     "sport": "moto",
     "entityType": "championship",
@@ -10932,7 +11107,7 @@
     "date": "2027-04-18",
     "dateStart": "2027-04-16",
     "dateEnd": "2027-04-18",
-    "location": "Circuit of the Americas, Austin, USA",
+    "location": "Circuit of The Americas, Austin, United States",
     "status": "scheduled",
     "classes": [
       "MotoGP (Sprint + Race)",
@@ -10965,7 +11140,7 @@
     "date": "2027-04-18",
     "dateStart": "2027-04-16",
     "dateEnd": "2027-04-18",
-    "location": "Michelin Raceway Road Atlanta, Braselton, Georgia, USA",
+    "location": "Michelin Raceway Road Atlanta, Braselton, GA, USA",
     "status": "scheduled",
     "classes": [
       "Superbike",
@@ -10988,37 +11163,6 @@
       {
         "h": "Weather Variability Could Shuffle Grid Order",
         "b": "March conditions in Georgia are notoriously unpredictable, meaning <strong>teams with superior tire strategy and wet-weather setup</strong> could gain significant advantage over rivals who may be caught off-guard by sudden temperature swings or precipitation during qualifying or race day."
-      }
-    ]
-  },
-  {
-    "id": "pga-rbc-heritage-2027",
-    "sport": "golf",
-    "entityType": "championship",
-    "series": "PGA Tour / FedEx Cup",
-    "icon": "⛳",
-    "title": "RBC Heritage",
-    "date": "2027-04-19",
-    "dateStart": "2027-04-16",
-    "dateEnd": "2027-04-19",
-    "location": "Harbour Town Golf Links, Hilton Head Island, South Carolina",
-    "status": "scheduled",
-    "classes": [
-      "Stroke Play",
-      "FedEx Cup Points"
-    ],
-    "points": [
-      {
-        "h": "Harbour Town's Narrow Fairways Punish",
-        "b": "This iconic layout demands precision over power, making it a <strong>complete departure from modern bombing and gouging</strong> that dominates the PGA Tour—expect significant strokes gained reversals from the usual distance leaders."
-      },
-      {
-        "h": "Spring Form Trumps Winter Dominance",
-        "b": "Players peaking in April often differ drastically from early-season winners, and <strong>course-specific experience at Harbour Town's unique green complexes</strong> becomes the great equalizer that disrupts typical season-long narratives."
-      },
-      {
-        "h": "FedEx Cup Positioning Shifts Dramatically",
-        "b": "An unexpected winner here could <strong>vault into playoff contention from relative obscurity</strong>, making this the ideal tournament for mid-tier competitors to announce themselves before the summer grind intensifies."
       }
     ]
   },
@@ -11248,6 +11392,37 @@
     ]
   },
   {
+    "id": "pga-zurich-classic-new-orleans-2027",
+    "sport": "golf",
+    "entityType": "championship",
+    "series": "PGA Tour / FedEx Cup",
+    "icon": "⛳",
+    "title": "Zurich Classic of New Orleans",
+    "date": "2027-04-25",
+    "dateStart": "2027-04-22",
+    "dateEnd": "2027-04-25",
+    "location": "TPC Louisiana, Avondale, Louisiana, USA",
+    "status": "scheduled",
+    "classes": [
+      "Stroke Play",
+      "FedEx Cup Points"
+    ],
+    "points": [
+      {
+        "h": "Team Format Tests Partnership Chemistry",
+        "b": "The Zurich Classic's unique two-man team format rewards communication and trust over individual brilliance, making this event a fascinating laboratory for seeing which partnerships can truly sync under pressure. <strong>Pairing compatibility often matters more than raw talent</strong> in this 72-hole scramble-and-alternate-shot hybrid."
+      },
+      {
+        "h": "TPC Louisiana Demands Precision Over Power",
+        "b": "Playing at sea level with narrow fairways and strategically placed water hazards, TPC Louisiana punishes long hitters who lack accuracy far more than most PGA Tour venues. <strong>Driving accuracy and iron play precision</strong> will separate the contenders from the pretenders this week."
+      },
+      {
+        "h": "FedEx Cup Points Battle Intensifies Here",
+        "b": "With the FedEx Cup playoffs looming, the Zurich Classic serves as a final regular-season opportunity for mid-tier players to vault into better seeding positions through an unexpected team run. <strong>A surprise team chemistry breakthrough can dramatically reshape playoff positioning</strong> in ways traditional individual events simply cannot."
+      }
+    ]
+  },
+  {
     "id": "mgp-usa-gp-2027",
     "sport": "moto",
     "entityType": "championship",
@@ -11276,37 +11451,6 @@
       {
         "h": "American Contingent Seeks Redemption",
         "b": "The MotoGP paddock has produced limited American talent in recent years, making home-track success increasingly rare and valuable for any U.S.-based competitor in the field. <strong>A strong American result in Austin would carry outsized significance for growing the sport domestically</strong> and reigniting fan interest in a market MotoGP desperately wants to penetrate."
-      }
-    ]
-  },
-  {
-    "id": "pga-zurich-classic-new-orleans-2027",
-    "sport": "golf",
-    "entityType": "championship",
-    "series": "PGA Tour / FedEx Cup",
-    "icon": "⛳",
-    "title": "Zurich Classic of New Orleans",
-    "date": "2027-04-26",
-    "dateStart": "2027-04-23",
-    "dateEnd": "2027-04-26",
-    "location": "TPC Louisiana, Avondale, Louisiana",
-    "status": "scheduled",
-    "classes": [
-      "Stroke Play",
-      "FedEx Cup Points"
-    ],
-    "points": [
-      {
-        "h": "Team Format Tests Partnership Chemistry",
-        "b": "The Zurich Classic's unique two-man team format rewards communication and trust over individual brilliance, making this event a fascinating laboratory for seeing which partnerships can truly sync under pressure. <strong>Pairing compatibility often matters more than raw talent</strong> in this 72-hole scramble-and-alternate-shot hybrid."
-      },
-      {
-        "h": "TPC Louisiana Demands Precision Over Power",
-        "b": "Playing at sea level with narrow fairways and strategically placed water hazards, TPC Louisiana punishes long hitters who lack accuracy far more than most PGA Tour venues. <strong>Driving accuracy and iron play precision</strong> will separate the contenders from the pretenders this week."
-      },
-      {
-        "h": "FedEx Cup Points Battle Intensifies Here",
-        "b": "With the FedEx Cup playoffs looming, the Zurich Classic serves as a final regular-season opportunity for mid-tier players to vault into better seeding positions through an unexpected team run. <strong>A surprise team chemistry breakthrough can dramatically reshape playoff positioning</strong> in ways traditional individual events simply cannot."
       }
     ]
   },
@@ -11360,6 +11504,20 @@
       "Stock 1000",
       "Twins Cup",
       "King of the Baggers"
+    ],
+    "points": [
+      {
+        "h": "Sebring's Tight Technical Layout",
+        "b": "The quick-turn configurations at Sebring demand precision over raw horsepower, making this round a <strong>chess match for setup engineers</strong> rather than a straight-line power contest. Riders who've mastered mid-corner stability will have a significant advantage over those relying on acceleration out of corners."
+      },
+      {
+        "h": "Early Season Championship Momentum Shifts",
+        "b": "Round 2 is historically where pretenders fade and genuine contenders emerge, as <strong>tire degradation and fuel strategy</strong> become critical variables that separate the prepared teams from the rest. This race will reveal which riders and organizations have the consistency to challenge for the title."
+      },
+      {
+        "h": "Barber's Elevation Changes Test Suspension",
+        "b": "The dramatic elevation swings throughout Barber's layout create <strong>unique suspension demands</strong> that few other American tracks replicate, forcing teams to find compromises between cornering grip and stability over crests. Expect qualifying to be decided by hundredths as teams fine-tune for this specific challenge."
+      }
     ]
   },
   {
@@ -11400,10 +11558,10 @@
     "series": "PGA Tour / FedEx Cup",
     "icon": "⛳",
     "title": "Cadillac Championship",
-    "date": "2027-05-03",
-    "dateStart": "2027-04-30",
-    "dateEnd": "2027-05-03",
-    "location": "Trump National Doral (Blue Monster Course), Doral, Florida",
+    "date": "2027-05-02",
+    "dateStart": "2027-04-29",
+    "dateEnd": "2027-05-02",
+    "location": "Trump National Doral (Blue Monster Course), Doral, Florida, USA",
     "status": "scheduled",
     "classes": [
       "Stroke Play",
@@ -11421,6 +11579,39 @@
       {
         "h": "Doral's Tropical Conditioning Tests",
         "b": "<strong>Thick rough and firm greens in May's heat make Doral unforgiving for any mental lapses</strong>. The course will play significantly longer than its yardage suggests, neutralizing bombers and rewarding experienced tour veterans who've learned Doral's specific demands."
+      }
+    ]
+  },
+  {
+    "id": "mgp-argentina-gp-2027",
+    "sport": "moto",
+    "entityType": "championship",
+    "series": "MotoGP World Championship",
+    "icon": "🏍️",
+    "title": "Argentina Grand Prix",
+    "date": "2027-05-02",
+    "dateStart": "2027-04-30",
+    "dateEnd": "2027-05-02",
+    "location": "Autódromo Termas de Río Hondo, Santiago del Estero, Argentina",
+    "status": "scheduled",
+    "classes": [
+      "MotoGP (Sprint + Race)",
+      "Moto2",
+      "Moto3",
+      "MotoE"
+    ],
+    "points": [
+      {
+        "h": "High altitude chaos awaits riders",
+        "b": "San Juan sits at 650 meters elevation, creating thinner air that reduces aerodynamic grip and forces teams into aggressive setup compromises. <strong>Braking zones become treacherous</strong> as bikes struggle for mechanical grip on what's already a technically demanding circuit."
+      },
+      {
+        "h": "Factory strategy splits on tire selection",
+        "b": "The abrasive asphalt and extreme temperature swings between day and night sessions at Villicum have historically punished tire choices—expect manufacturers to diverge sharply on compound strategies. <strong>Conservative teams risk losing pace while aggressive choices gamble on catastrophic wear mid-race.</strong>"
+      },
+      {
+        "h": "South American crowd fuels unpredictable outcomes",
+        "b": "Argentina's passionate fanbase and the circuit's unique characteristics have historically produced shock results that defy championship standings and pre-race expectations. <strong>Underdog performances thrive here</strong> more than at any European venue, making it impossible to predict grid position from recent form alone."
       }
     ]
   },
@@ -11485,39 +11676,6 @@
       {
         "h": "Late-Braking Overtake Theater",
         "b": "Turn 1 and the technical Turn 6 complex create genuine passing opportunities that separate skilled riders from the rest of the field. <strong>Riders who nail trail-braking precision</strong> will dictate the race narrative, making this event a showcase for genuine wet-weather and pressure-handling talent."
-      }
-    ]
-  },
-  {
-    "id": "mgp-spanish-gp-2027",
-    "sport": "moto",
-    "entityType": "championship",
-    "series": "MotoGP World Championship",
-    "icon": "🏍️",
-    "title": "Spanish Grand Prix",
-    "date": "2027-05-02",
-    "dateStart": "2027-04-30",
-    "dateEnd": "2027-05-02",
-    "location": "Circuit de Barcelona-Catalunya, Barcelona, Spain",
-    "status": "scheduled",
-    "classes": [
-      "MotoGP (Sprint + Race)",
-      "Moto2",
-      "Moto3",
-      "MotoE"
-    ],
-    "points": [
-      {
-        "h": "Barcelona's High-Speed Cornering Test",
-        "b": "The tight, flowing corners at Circuit de Barcelona-Catalunya demand <strong>precision throttle control and trail braking</strong> that separates elite riders from the field. Expect the championship contenders to gain crucial tenths through Turn 1-5, where small mistakes compound into massive time losses."
-      },
-      {
-        "h": "Tire Strategy in Spring Heat",
-        "b": "May racing at Barcelona typically brings <strong>warm track temperatures that challenge tire degradation management</strong> over the full race distance. Teams will gamble on tire allocation, with some opting for softer compounds early to build a gap, while others play the long game for the final laps."
-      },
-      {
-        "h": "European Swing Momentum Builder",
-        "b": "<strong>Barcelona kicks off the European portion of the calendar</strong>, making this weekend's result a critical springboard for teams heading into summer races where European-based riders traditionally gain track advantage. Winning here establishes rhythm and confidence heading into back-to-back continental events."
       }
     ]
   },
@@ -11649,6 +11807,70 @@
     ]
   },
   {
+    "id": "pga-pga-championship-2027",
+    "sport": "golf",
+    "entityType": "championship",
+    "series": "PGA Tour / FedEx Cup",
+    "icon": "⛳",
+    "title": "PGA Championship",
+    "date": "2027-05-16",
+    "dateStart": "2027-05-13",
+    "dateEnd": "2027-05-16",
+    "location": "Aronimink Golf Club, Newtown Square, Pennsylvania, USA",
+    "status": "scheduled",
+    "classes": [
+      "Stroke Play",
+      "FedEx Cup Points"
+    ],
+    "points": [
+      {
+        "h": "Aronimink's Brutal Rough Tests Accuracy",
+        "b": "This underrated Philadelphia venue punishes imprecision with <strong>some of the most penalizing rough on the PGA Tour</strong>, meaning ball-striking consistency will separate champions from pretenders in May's conditions."
+      },
+      {
+        "h": "Spring Scoring Inflates Championship Drama",
+        "b": "May golf at Aronimink typically yields lower scores than traditional summer majors due to softer greens and lush fairways, potentially creating <strong>a wide leaderboard where 15+ players stay within striking distance</strong> heading into Sunday."
+      },
+      {
+        "h": "FedEx Cup Momentum Enters Championship Week",
+        "b": "With the PGA Championship falling just weeks before the FedEx Cup begins, winners will arrive at playoff events as <strong>confidence-fueled confidence headliners with maximum equity in the season-long points race</strong>."
+      }
+    ]
+  },
+  {
+    "id": "mgp-spanish-gp-2027",
+    "sport": "moto",
+    "entityType": "championship",
+    "series": "MotoGP World Championship",
+    "icon": "🏍️",
+    "title": "Spanish Grand Prix",
+    "date": "2027-05-16",
+    "dateStart": "2027-05-14",
+    "dateEnd": "2027-05-16",
+    "location": "Circuit de Barcelona-Catalunya, Barcelona, Spain",
+    "status": "scheduled",
+    "classes": [
+      "MotoGP (Sprint + Race)",
+      "Moto2",
+      "Moto3",
+      "MotoE"
+    ],
+    "points": [
+      {
+        "h": "Barcelona's High-Speed Cornering Test",
+        "b": "The tight, flowing corners at Circuit de Barcelona-Catalunya demand <strong>precision throttle control and trail braking</strong> that separates elite riders from the field. Expect the championship contenders to gain crucial tenths through Turn 1-5, where small mistakes compound into massive time losses."
+      },
+      {
+        "h": "Tire Strategy in Spring Heat",
+        "b": "May racing at Barcelona typically brings <strong>warm track temperatures that challenge tire degradation management</strong> over the full race distance. Teams will gamble on tire allocation, with some opting for softer compounds early to build a gap, while others play the long game for the final laps."
+      },
+      {
+        "h": "European Swing Momentum Builder",
+        "b": "<strong>Barcelona kicks off the European portion of the calendar</strong>, making this weekend's result a critical springboard for teams heading into summer races where European-based riders traditionally gain track advantage. Winning here establishes rhythm and confidence heading into back-to-back continental events."
+      }
+    ]
+  },
+  {
     "id": "mgp-le-mans-gp-2027",
     "sport": "moto",
     "entityType": "championship",
@@ -11682,66 +11904,35 @@
     ]
   },
   {
-    "id": "pga-pga-championship-2027",
-    "sport": "golf",
+    "id": "ufc-bjj-3",
+    "sport": "bjj",
     "entityType": "championship",
-    "series": "PGA Tour / FedEx Cup",
-    "icon": "⛳",
-    "title": "PGA Championship",
-    "date": "2027-05-17",
-    "dateStart": "2027-05-14",
-    "dateEnd": "2027-05-17",
-    "location": "Aronimink Golf Club, Newtown Square, Pennsylvania",
+    "series": "UFC BJJ",
+    "icon": "🥋",
+    "title": "UFC BJJ 3",
+    "date": "2027-05-15",
+    "dateStart": "2027-05-15",
+    "dateEnd": "2027-05-15",
+    "location": "Las Vegas, Nevada, United States",
     "status": "scheduled",
     "classes": [
-      "Stroke Play",
-      "FedEx Cup Points"
+      "Bantamweight",
+      "Lightweight",
+      "Middleweight",
+      "Featherweight"
     ],
     "points": [
       {
-        "h": "Aronimink's Brutal Rough Tests Accuracy",
-        "b": "This underrated Philadelphia venue punishes imprecision with <strong>some of the most penalizing rough on the PGA Tour</strong>, meaning ball-striking consistency will separate champions from pretenders in May's conditions."
+        "h": "Vegas spotlight on pure grappling",
+        "b": "UFC BJJ 3 brings submission-only action to Sin City's premier combat venue, marking the third installment of a series designed to showcase <strong>technical Brazilian Jiu-Jitsu without MMA's striking component</strong>. This dedicated format continues gaining mainstream traction as fans and fighters embrace the strategic depth of pure grappling."
       },
       {
-        "h": "Spring Scoring Inflates Championship Drama",
-        "b": "May golf at Aronimink typically yields lower scores than traditional summer majors due to softer greens and lush fairways, potentially creating <strong>a wide leaderboard where 15+ players stay within striking distance</strong> heading into Sunday."
+        "h": "Elite roster testing submission hierarchy",
+        "b": "The January 2027 card will feature competitors operating under <strong>submission-only rulesets that reward positional dominance and finishing techniques</strong> over points, creating pressure situations where even world-class grapplers face different strategic calculations than traditional BJJ tournaments. Expect explosive pace and higher finishing rates throughout the event."
       },
       {
-        "h": "FedEx Cup Momentum Enters Championship Week",
-        "b": "With the PGA Championship falling just weeks before the FedEx Cup begins, winners will arrive at playoff events as <strong>confidence-fueled confidence headliners with maximum equity in the season-long points race</strong>."
-      }
-    ]
-  },
-  {
-    "id": "mgp-french-gp-2027",
-    "sport": "moto",
-    "entityType": "championship",
-    "series": "MotoGP World Championship",
-    "icon": "🏍️",
-    "title": "French Grand Prix",
-    "date": "2027-05-16",
-    "dateStart": "2027-05-14",
-    "dateEnd": "2027-05-16",
-    "location": "Circuit Bugatti, Le Mans, France",
-    "status": "scheduled",
-    "classes": [
-      "MotoGP (Sprint + Race)",
-      "Moto2",
-      "Moto3",
-      "MotoE"
-    ],
-    "points": [
-      {
-        "h": "Le Mans' High-Speed Layout Challenge",
-        "b": "The Bugatti Circuit's ultra-long straights and 300+ km/h top speeds will separate engine performance from bike handling, making <strong>aerodynamic efficiency and engine power</strong> the deciding factors in qualifying and race pace."
-      },
-      {
-        "h": "Tire Degradation Over Distance",
-        "b": "With Le Mans' abrasive asphalt and demanding braking zones, riders must manage <strong>front tire wear during the opening laps</strong> while preserving rear grip for the crucial final stint where overtaking becomes nearly impossible on this narrow circuit."
-      },
-      {
-        "h": "Drafting Tactics on Mulsanne",
-        "b": "The iconic Mulsanne straight offers unprecedented slipstreaming opportunities in MotoGP, meaning <strong>qualifying position and mental racing strategy</strong> become as critical as raw speed, potentially allowing mid-grid riders to gain positions through intelligent tow management."
+        "h": "Building UFC's grappling brand momentum",
+        "b": "UFC BJJ's Las Vegas placement signals <strong>the organization's investment in standalone grappling events as a distinct product category</strong>, separate from their mixed martial arts operations. This positioning could reshape how combat sports fans consume technical grappling content and establish a new revenue stream for the promotion."
       }
     ]
   },
@@ -11989,19 +12180,33 @@
       "Stock 1000",
       "Twins Cup",
       "King of the Baggers"
+    ],
+    "points": [
+      {
+        "h": "Miller's High-Speed Demands Test Setups",
+        "b": "Miller Motorsports Park's elevation and fast flowing corners require aggressive chassis geometry that few teams nail perfectly in May. <strong>Setup consistency across practice and race will separate contenders from pretenders</strong> as riders hunt for that elusive balance between corner speed and stability."
+      },
+      {
+        "h": "Tire Strategy Pivots on Desert Heat",
+        "b": "The Utah high desert typically delivers scorching track temperatures by afternoon that can wreak havoc on tire degradation and compound choices. Teams that <strong>correctly predict the temperature arc from qualifying to the race finish</strong> will have a significant strategic advantage in fuel and tire management."
+      },
+      {
+        "h": "Championship Points Stack Intensifies Here",
+        "b": "Round 4 is exactly where championship narratives shift from opening statements to serious declarations, with points leaders facing <strong>maximum pressure from hungry challengers closing the gap</strong>. Expect aggressive racing and tactical positioning as teams refuse to let the championship favorite build an insurmountable buffer this early."
+      }
     ]
   },
   {
-    "id": "mgp-italian-gp-2027",
+    "id": "mgp-french-gp-2027",
     "sport": "moto",
     "entityType": "championship",
     "series": "MotoGP World Championship",
     "icon": "🏍️",
-    "title": "Italian Grand Prix",
+    "title": "French Grand Prix",
     "date": "2027-05-30",
     "dateStart": "2027-05-28",
     "dateEnd": "2027-05-30",
-    "location": "Autodromo Nazionale di Monza, Monza, Italy",
+    "location": "Circuit Bugatti, Le Mans, France",
     "status": "scheduled",
     "classes": [
       "MotoGP (Sprint + Race)",
@@ -12011,16 +12216,16 @@
     ],
     "points": [
       {
-        "h": "Monza's speed trap demands wing setup",
-        "b": "With top speeds exceeding 350km/h on the Parabolica, teams will face a critical aerodynamic gamble between downforce for cornering and minimal drag for the straights. <strong>The grid's qualifying performance will be decided entirely by fuel-saving strategy in the final lap</strong>, where fresher engines can exploit the track's legendary high-speed sections."
+        "h": "Le Mans' High-Speed Layout Challenge",
+        "b": "The Bugatti Circuit's ultra-long straights and 300+ km/h top speeds will separate engine performance from bike handling, making <strong>aerodynamic efficiency and engine power</strong> the deciding factors in qualifying and race pace."
       },
       {
-        "h": "Wet weather chaos favors proven wet riders",
-        "b": "Monza's notoriously unpredictable May weather often brings sudden downpours that can transform race strategy in seconds, punishing teams that commit too early to slick tires. <strong>Riders with exceptional wet-weather muscle memory will have a decisive advantage</strong> since the track's high-speed corners offer minimal margin for error when grip is compromised."
+        "h": "Tire Degradation Over Distance",
+        "b": "With Le Mans' abrasive asphalt and demanding braking zones, riders must manage <strong>front tire wear during the opening laps</strong> while preserving rear grip for the crucial final stint where overtaking becomes nearly impossible on this narrow circuit."
       },
       {
-        "h": "Tyre degradation tests fuel management mastery",
-        "b": "The relentless pace around Monza's 5.8km circuit means rear tire life becomes the hidden battleground, forcing riders to balance aggressive early lapping with conservation for the final stint. <strong>The winner will likely be whoever best interprets fuel load strategy versus tire preservation</strong>, as both factors operate on opposing timelines during this grueling 25-lap encounter."
+        "h": "Drafting Tactics on Mulsanne",
+        "b": "The iconic Mulsanne straight offers unprecedented slipstreaming opportunities in MotoGP, meaning <strong>qualifying position and mental racing strategy</strong> become as critical as raw speed, potentially allowing mid-grid riders to gain positions through intelligent tow management."
       }
     ]
   },
@@ -12085,6 +12290,56 @@
       {
         "h": "Home Advantage Intensity Rises",
         "b": "Local Dutch riders face immense pressure from passionate orange-clad fans whose expectations can either elevate performance or create suffocating mental burden. <strong>Psychological resilience in front of 70,000 countrymen will separate championship contenders from those who crumble under hometown scrutiny</strong>."
+      }
+    ]
+  },
+  {
+    "id": "pga-memorial-tournament-2027",
+    "sport": "golf",
+    "entityType": "championship",
+    "series": "PGA Tour / FedEx Cup",
+    "icon": "⛳",
+    "title": "The Memorial Tournament Presented by Workday",
+    "date": "2027-06-06",
+    "dateStart": "2027-06-03",
+    "dateEnd": "2027-06-06",
+    "location": "Muirfield Village Golf Club, Dublin, Ohio, USA",
+    "status": "scheduled",
+    "classes": [
+      "Stroke Play",
+      "FedEx Cup Points"
+    ]
+  },
+  {
+    "id": "mgp-italian-gp-2027",
+    "sport": "moto",
+    "entityType": "championship",
+    "series": "MotoGP World Championship",
+    "icon": "🏍️",
+    "title": "Italian Grand Prix",
+    "date": "2027-06-06",
+    "dateStart": "2027-06-04",
+    "dateEnd": "2027-06-06",
+    "location": "Autódromo Nazionale di Monza, Monza, Italy",
+    "status": "scheduled",
+    "classes": [
+      "MotoGP (Sprint + Race)",
+      "Moto2",
+      "Moto3",
+      "MotoE"
+    ],
+    "points": [
+      {
+        "h": "Monza's speed trap demands wing setup",
+        "b": "With top speeds exceeding 350km/h on the Parabolica, teams will face a critical aerodynamic gamble between downforce for cornering and minimal drag for the straights. <strong>The grid's qualifying performance will be decided entirely by fuel-saving strategy in the final lap</strong>, where fresher engines can exploit the track's legendary high-speed sections."
+      },
+      {
+        "h": "Wet weather chaos favors proven wet riders",
+        "b": "Monza's notoriously unpredictable May weather often brings sudden downpours that can transform race strategy in seconds, punishing teams that commit too early to slick tires. <strong>Riders with exceptional wet-weather muscle memory will have a decisive advantage</strong> since the track's high-speed corners offer minimal margin for error when grip is compromised."
+      },
+      {
+        "h": "Tyre degradation tests fuel management mastery",
+        "b": "The relentless pace around Monza's 5.8km circuit means rear tire life becomes the hidden battleground, forcing riders to balance aggressive early lapping with conservation for the final stint. <strong>The winner will likely be whoever best interprets fuel load strategy versus tire preservation</strong>, as both factors operate on opposing timelines during this grueling 25-lap encounter."
       }
     ]
   },
@@ -12162,7 +12417,7 @@
     "date": "2027-06-06",
     "dateStart": "2027-06-04",
     "dateEnd": "2027-06-06",
-    "location": "Road America, Elkhart Lake, Wisconsin, USA",
+    "location": "Road America, Elkhart Lake, WI, USA",
     "status": "scheduled",
     "classes": [
       "Superbike",
@@ -12270,6 +12525,20 @@
       "Stock 1000",
       "Twins Cup",
       "King of the Baggers"
+    ],
+    "points": [
+      {
+        "h": "Sonoma's Technical Layout Tests Consistency",
+        "b": "The 1.99-mile circuit's 11 turns and elevation changes demand precision over raw power, making <strong>tire management and corner exit acceleration</strong> the critical differentiators this weekend. Riders who nail the technical sections will gain significant advantages on a track where mistakes compound quickly."
+      },
+      {
+        "h": "Championship Contenders Face Mid-Season Pressure",
+        "b": "Round 5 represents a pivotal moment where early-season momentum either solidifies or fractures, as <strong>points gaps become harder to close</strong> in the second half of the season. Expect aggressive riding and calculated risk-taking from title contenders looking to establish dominance before summer classics."
+      },
+      {
+        "h": "Weather Variability Could Shuffle Grid Order",
+        "b": "Sonoma's coastal location brings unpredictable conditions that can swing qualifying and race strategy significantly, with <strong>early morning fog and afternoon heat creating vastly different grip levels</strong>. Teams without flexible setups could find themselves at a severe disadvantage across Friday practice and race day."
+      }
     ]
   }
 ]
