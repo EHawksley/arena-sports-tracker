@@ -8285,35 +8285,27 @@
     "watch": {
       "sessions": [
         {
+          "name": "MotoGP Practice & Qualifying",
+          "day": "Saturday",
+          "time_mt": "5:00 AM MT",
+          "channels": [
+            "FS2",
+            "Fox Sports App"
+          ],
+          "note": "Practice sessions and qualifying rounds"
+        },
+        {
           "name": "MotoGP Race",
           "day": "Sunday",
-          "time_mt": "6:00 AM MT",
+          "time_mt": "5:00 AM MT",
           "channels": [
             "FS1",
-            "FS2"
+            "Fox Sports App"
           ],
-          "note": "Live coverage of the main MotoGP race at Circuit Ricardo Tormo"
-        },
-        {
-          "name": "Moto2 Race",
-          "day": "Sunday",
-          "time_mt": "4:20 AM MT",
-          "channels": [
-            "FS2"
-          ],
-          "note": "Moto2 class race preceding MotoGP"
-        },
-        {
-          "name": "Moto3 Race",
-          "day": "Sunday",
-          "time_mt": "2:40 AM MT",
-          "channels": [
-            "FS2"
-          ],
-          "note": "Moto3 class race opening the race day"
+          "note": "Main race event"
         }
       ],
-      "watch_note": "The Valencia Grand Prix will be broadcast live on FS1 and FS2 in the United States, with early morning coverage required due to the European time zone."
+      "watch_note": "MotoGP's Valencia Grand Prix finale is broadcast live on FS1 and FS2 in the US, with early morning start times on the weekend."
     }
   },
   {
@@ -8362,37 +8354,17 @@
           "note": "Live coverage of first Superbike race"
         },
         {
-          "name": "Supersport Race 1",
-          "day": "Saturday",
-          "time_mt": "1:30 PM MT",
+          "name": "Superbike Race 2",
+          "day": "Sunday",
+          "time_mt": "11:30 AM MT",
           "channels": [
             "FS2",
             "Samsung TV Plus"
           ],
-          "note": "Support class racing"
-        },
-        {
-          "name": "Superbike Race 2",
-          "day": "Sunday",
-          "time_mt": "11:00 AM MT",
-          "channels": [
-            "FS1",
-            "Samsung TV Plus"
-          ],
-          "note": "Final Superbike race of the round"
-        },
-        {
-          "name": "Supersport Race 2",
-          "day": "Sunday",
-          "time_mt": "12:30 PM MT",
-          "channels": [
-            "FS1",
-            "Samsung TV Plus"
-          ],
-          "note": "Concluding Supersport race"
+          "note": "Final Superbike race of the weekend"
         }
       ],
-      "watch_note": "MotoAmerica races are best watched on FS1/FS2 or free with Samsung TV Plus in the US."
+      "watch_note": "MotoAmerica Superbike Championship races are available free on Samsung TV Plus or via FS2 cable subscription in the US."
     }
   },
   {
@@ -8452,7 +8424,7 @@
           "note": "Main event card"
         }
       ],
-      "watch_note": "UFC 335 is best watched on Paramount+ for the main card, with early access to prelims on ESPN+."
+      "watch_note": "UFC 335 is best watched on Paramount+ for the main card, with prelims available on ESPN+ and early prelims on UFC Fight Pass."
     }
   },
   {
@@ -8493,17 +8465,16 @@
           "channels": [
             "UFC Fight Pass"
           ],
-          "note": "Early preliminary fights begin streaming"
+          "note": "Early preliminary fights"
         },
         {
           "name": "Prelims",
           "day": "Saturday",
           "time_mt": "7:00 PM MT",
           "channels": [
-            "ESPN+",
-            "UFC Fight Pass"
+            "ESPN+"
           ],
-          "note": "Preliminary card on ESPN+"
+          "note": "Preliminary card"
         },
         {
           "name": "Main Card",
@@ -8512,10 +8483,10 @@
           "channels": [
             "Paramount+"
           ],
-          "note": "Oliveira vs. Lopes main event"
+          "note": "Oliveira vs. Lopes headliner"
         }
       ],
-      "watch_note": "UFC 335 is best watched via Paramount+ for the main card, with prelims available on ESPN+."
+      "watch_note": "UFC 335 Main Card is exclusively available on Paramount+ starting at 9:00 PM MT, with prelims on ESPN+ an hour earlier."
     }
   },
   {
@@ -9837,7 +9808,7 @@
     "date": "2027-02-21",
     "dateStart": "2027-02-19",
     "dateEnd": "2027-02-21",
-    "location": "Phillip Island Gran Prix Circuit, Phillip Island, Australia",
+    "location": "Phillip Island Gran Prix Circuit, Victoria, Australia",
     "status": "scheduled",
     "classes": [
       "WorldSBK",
@@ -10252,7 +10223,7 @@
     "date": "2027-03-07",
     "dateStart": "2027-03-05",
     "dateEnd": "2027-03-07",
-    "location": "Phillip Island, Melbourne, Australia",
+    "location": "Phillip Island Grand Prix Circuit, Phillip Island, Australia",
     "status": "scheduled",
     "classes": [
       "MotoGP (Sprint + Race)",
@@ -10416,7 +10387,7 @@
     "date": "2027-03-13",
     "dateStart": "2027-03-11",
     "dateEnd": "2027-03-13",
-    "location": "Daytona International Speedway, Daytona Beach, FL, USA",
+    "location": "Daytona International Speedway, Daytona Beach, Florida, USA",
     "status": "scheduled",
     "classes": [
       "Supersport",
@@ -11382,7 +11353,7 @@
     "date": "2027-04-18",
     "dateStart": "2027-04-16",
     "dateEnd": "2027-04-18",
-    "location": "Circuit of The Americas, Austin, USA",
+    "location": "Circuit of the Americas, Austin, USA",
     "status": "scheduled",
     "classes": [
       "MotoGP (Sprint + Race)",
@@ -11415,7 +11386,7 @@
     "date": "2027-04-18",
     "dateStart": "2027-04-16",
     "dateEnd": "2027-04-18",
-    "location": "Michelin Raceway Road Atlanta, Braselton, GA, USA",
+    "location": "Michelin Raceway Road Atlanta, Braselton, Georgia, USA",
     "status": "scheduled",
     "classes": [
       "Superbike",
@@ -11900,7 +11871,7 @@
     "date": "2027-05-02",
     "dateStart": "2027-04-30",
     "dateEnd": "2027-05-02",
-    "location": "Circuit de Barcelona-Catalunya, Barcelona, Spain",
+    "location": "Circuito de Jerez - Ángel Nieto, Jerez, Spain",
     "status": "scheduled",
     "classes": [
       "MotoGP (Sprint + Race)",
@@ -11962,10 +11933,10 @@
     "series": "British Superbike Championship (BSB)",
     "icon": "🏍️",
     "title": "British Superbike Championship Round 1 - Oulton Park",
-    "date": "2027-05-02",
+    "date": "2027-05-03",
     "dateStart": "2027-05-01",
     "dateEnd": "2027-05-03",
-    "location": "Oulton Park, Cheshire, United Kingdom",
+    "location": "Oulton Park, Cheshire, England",
     "status": "scheduled",
     "classes": [
       "Superbike",
@@ -12283,10 +12254,10 @@
     "series": "British Superbike Championship (BSB)",
     "icon": "🏍️",
     "title": "Round 2 - Donington Park",
-    "date": "2027-05-22",
+    "date": "2027-05-23",
     "dateStart": "2027-05-21",
     "dateEnd": "2027-05-23",
-    "location": "Donington Park, Leicestershire, United Kingdom",
+    "location": "Donington Park, Leicestershire, England",
     "status": "scheduled",
     "classes": [
       "Superbike",
@@ -12608,7 +12579,7 @@
     "date": "2027-06-06",
     "dateStart": "2027-06-04",
     "dateEnd": "2027-06-06",
-    "location": "Road America, Elkhart Lake, WI, USA",
+    "location": "Road America, Elkhart Lake, Wisconsin, USA",
     "status": "scheduled",
     "classes": [
       "Superbike",
