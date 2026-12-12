@@ -8452,7 +8452,7 @@
           "note": "Main event card"
         }
       ],
-      "watch_note": "UFC 335 is best watched on Paramount+ for the main card, with prelims available on ESPN+ and early prelims on UFC Fight Pass."
+      "watch_note": "UFC 335 is best watched on Paramount+ for the main card, with prelims available on ESPN+."
     }
   },
   {
@@ -8493,7 +8493,7 @@
           "channels": [
             "UFC Fight Pass"
           ],
-          "note": "Preliminary fights begin on UFC Fight Pass"
+          "note": "Preliminary fights available on UFC Fight Pass"
         },
         {
           "name": "Prelims",
@@ -8502,19 +8502,20 @@
           "channels": [
             "ESPN+"
           ],
-          "note": "Preliminary card on ESPN+"
+          "note": "Preliminary card exclusive to ESPN+"
         },
         {
           "name": "Main Card",
           "day": "Saturday",
           "time_mt": "9:00 PM MT",
           "channels": [
-            "Paramount+"
+            "Paramount+",
+            "ESPN+"
           ],
-          "note": "Main card featuring Oliveira vs. Lopes"
+          "note": "Oliveira vs. Lopes headliner"
         }
       ],
-      "watch_note": "The main card is exclusively on Paramount+ at 9:00 PM MT, with prelims available on ESPN+ starting at 7:00 PM MT."
+      "watch_note": "UFC 335 is best watched on Paramount+ for the main card in the US, with prelims available on ESPN+."
     }
   },
   {
@@ -10382,7 +10383,7 @@
     "date": "2027-03-13",
     "dateStart": "2027-03-11",
     "dateEnd": "2027-03-13",
-    "location": "Daytona International Speedway, Daytona Beach, Florida, USA",
+    "location": "Daytona International Speedway, Daytona Beach, FL, USA",
     "status": "scheduled",
     "classes": [
       "Supersport",
@@ -10932,7 +10933,7 @@
     "date": "2027-03-27",
     "dateStart": "2027-03-26",
     "dateEnd": "2027-03-27",
-    "location": "Donington Park, Leicestershire, England",
+    "location": "Donington Park, Leicestershire, United Kingdom",
     "status": "scheduled",
     "classes": [
       "Superbike",
@@ -11381,7 +11382,7 @@
     "date": "2027-04-18",
     "dateStart": "2027-04-16",
     "dateEnd": "2027-04-18",
-    "location": "Michelin Raceway Road Atlanta, Braselton, Georgia, USA",
+    "location": "Michelin Raceway Road Atlanta, Braselton, GA, USA",
     "status": "scheduled",
     "classes": [
       "Superbike",
@@ -11578,7 +11579,7 @@
     "date": "2027-04-21",
     "dateStart": "2027-04-20",
     "dateEnd": "2027-04-21",
-    "location": "Oulton Park, Cheshire, England",
+    "location": "Oulton Park, Cheshire, United Kingdom",
     "status": "scheduled",
     "classes": [
       "Superbike",
@@ -11963,7 +11964,7 @@
     "date": "2027-05-03",
     "dateStart": "2027-05-01",
     "dateEnd": "2027-05-03",
-    "location": "Oulton Park, Cheshire, England",
+    "location": "Oulton Park, Cheshire, United Kingdom",
     "status": "scheduled",
     "classes": [
       "Superbike",
@@ -12413,7 +12414,7 @@
     "date": "2027-05-30",
     "dateStart": "2027-05-28",
     "dateEnd": "2027-05-30",
-    "location": "Autodromo Nazionale di Monza, Monza, Italy",
+    "location": "Autodromo Nazionale, Monza, Italy",
     "status": "scheduled",
     "classes": [
       "MotoGP (Sprint + Race)",
@@ -12607,7 +12608,7 @@
     "date": "2027-06-06",
     "dateStart": "2027-06-04",
     "dateEnd": "2027-06-06",
-    "location": "Road America, Elkhart Lake, Wisconsin, USA",
+    "location": "Road America, Elkhart Lake, WI, USA",
     "status": "scheduled",
     "classes": [
       "Superbike",
@@ -12761,6 +12762,38 @@
       {
         "h": "Mid-Season Championship Momentum Shift",
         "b": "As a mid-June fixture, Zandvoort serves as <strong>a critical juncture for title contenders to gain or lose ground</strong> before the summer break, with tire management and weather unpredictability adding layers of complexity to championship strategy."
+      }
+    ]
+  },
+  {
+    "id": "mgp-german-gp-2027",
+    "sport": "moto",
+    "entityType": "championship",
+    "series": "MotoGP World Championship",
+    "icon": "🏍️",
+    "title": "German Grand Prix",
+    "date": "2027-06-13",
+    "dateStart": "2027-06-11",
+    "dateEnd": "2027-06-13",
+    "location": "Sachsenring, Hohenstein-Ernstthal, Germany",
+    "status": "scheduled",
+    "classes": [
+      "MotoGP (Sprint + Race)",
+      "Moto2",
+      "Moto3"
+    ],
+    "points": [
+      {
+        "h": "Sachsenring's tight corners test electronics",
+        "b": "This notoriously narrow circuit demands <strong>precision over raw power</strong>, making bike setup and electronic management absolutely critical for lap consistency. Riders who can nail corner entry and mid-corner stability will find massive gains on competitors struggling with understeer through the technical sections."
+      },
+      {
+        "h": "German crowd energy influences podium battles",
+        "b": "Home-turf advantage carries <strong>psychological weight at Sachsenring</strong>, where local German riders feed off passionate fan support that amplifies both confidence and pressure. The noise level and crowd intensity can noticeably impact concentration during those razor-thin margins that decide wins."
+      },
+      {
+        "h": "Wet weather exposure favors bike adaptability",
+        "b": "Central Germany's June climate brings unpredictable rain risk, and <strong>wet-weather setup flexibility becomes a hidden advantage</strong> for teams with superior electronics and aggressive development paths. Teams that practiced extensively for mixed conditions could steal wins from better-paced competitors caught unprepared."
       }
     ]
   }
