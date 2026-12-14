@@ -8487,52 +8487,34 @@
     "watch": {
       "sessions": [
         {
-          "name": "MotoGP Practice 1",
+          "name": "MotoGP Practice & Qualifying",
           "day": "Friday",
-          "time_mt": "12:55 AM MT",
+          "time_mt": "5:00 AM MT",
           "channels": [
             "FS2"
           ],
-          "note": "Early morning session"
-        },
-        {
-          "name": "MotoGP Practice 2",
-          "day": "Friday",
-          "time_mt": "4:10 AM MT",
-          "channels": [
-            "FS2"
-          ],
-          "note": "Early morning session"
-        },
-        {
-          "name": "MotoGP Qualifying",
-          "day": "Saturday",
-          "time_mt": "1:35 AM MT",
-          "channels": [
-            "FS2"
-          ],
-          "note": "Early morning qualifying"
+          "note": "FP1, FP2, and qualifying sessions"
         },
         {
           "name": "MotoGP Sprint Race",
           "day": "Saturday",
-          "time_mt": "5:00 AM MT",
+          "time_mt": "7:00 AM MT",
           "channels": [
             "FS1"
           ],
-          "note": "Sprint race format"
+          "note": "12-lap sprint race"
         },
         {
           "name": "MotoGP Main Race",
           "day": "Sunday",
-          "time_mt": "5:00 AM MT",
+          "time_mt": "7:00 AM MT",
           "channels": [
             "FS1"
           ],
-          "note": "Season finale"
+          "note": "Full-distance Grand Prix"
         }
       ],
-      "watch_note": "MotoGP's Valencia Grand Prix finale is broadcast live on FS1 and FS2 with early morning times for US viewers; FS1 coverage is available on traditional cable and through streaming via FuboTV, Sling TV, and YouTube TV."
+      "watch_note": "MotoGP's Valencia Grand Prix finale is broadcast live on FS1 and FS2 in the United States, with early morning start times due to the European location."
     }
   },
   {
@@ -9747,38 +9729,6 @@
     ]
   },
   {
-    "id": "mgp-sepang-gp-2027",
-    "sport": "moto",
-    "entityType": "championship",
-    "series": "MotoGP World Championship",
-    "icon": "🏍️",
-    "title": "Malaysian Grand Prix",
-    "date": "2027-02-21",
-    "dateStart": "2027-02-19",
-    "dateEnd": "2027-02-21",
-    "location": "Sepang International Circuit, Kuala Lumpur, Malaysia",
-    "status": "scheduled",
-    "classes": [
-      "MotoGP (Sprint + Race)",
-      "Moto2",
-      "Moto3"
-    ],
-    "points": [
-      {
-        "h": "Sepang's High-Speed Demands Test Consistency",
-        "b": "The Malaysian circuit's combination of high-speed corners and aggressive braking zones punishes any inconsistency in bike setup or rider focus. <strong>Tire management across 20 laps will be absolutely critical</strong>, as the tropical heat and track evolution make finding the optimal strategy more complex than most European venues."
-      },
-      {
-        "h": "Weather Uncertainty Could Shake Grid Order",
-        "b": "Sepang's unpredictable February monsoon season means wet-weather credentials could dramatically reshape the competitive hierarchy heading into the race. <strong>Teams with superior wet-weather data and setup flexibility will gain an unexpected advantage</strong> that dry-running competitors simply cannot replicate in Friday practice sessions."
-      },
-      {
-        "h": "Title Contenders Battle Midseason Momentum",
-        "b": "As the championship heads to its fourth round, early season points leaders will face maximum pressure to convert track position into podiums against increasingly hungry mid-field challengers. <strong>One mechanical failure or strategic miscalculation at Sepang could fundamentally alter championship expectations</strong> for the remaining 16 races."
-      }
-    ]
-  },
-  {
     "id": "motoa-superbike-r13-daytona-2027",
     "sport": "moto",
     "entityType": "championship",
@@ -10029,6 +9979,38 @@
       {
         "h": "FedEx Cup Race Intensifies Mid-Season",
         "b": "With this February event positioned squarely in the middle of the FedEx Cup season, every point becomes magnified as players battle for playoff positioning and year-long earnings dominance. <strong>Risk-reward calculations shift dramatically</strong> for contenders deciding whether to attack aggressively or play conservative golf given the altitude's unpredictable conditions."
+      }
+    ]
+  },
+  {
+    "id": "mgp-sepang-gp-2027",
+    "sport": "moto",
+    "entityType": "championship",
+    "series": "MotoGP World Championship",
+    "icon": "🏍️",
+    "title": "Malaysian Grand Prix",
+    "date": "2027-02-28",
+    "dateStart": "2027-02-26",
+    "dateEnd": "2027-02-28",
+    "location": "Sepang International Circuit, Kuala Lumpur, Malaysia",
+    "status": "scheduled",
+    "classes": [
+      "MotoGP (Sprint + Race)",
+      "Moto2",
+      "Moto3"
+    ],
+    "points": [
+      {
+        "h": "Sepang's High-Speed Demands Test Consistency",
+        "b": "The Malaysian circuit's combination of high-speed corners and aggressive braking zones punishes any inconsistency in bike setup or rider focus. <strong>Tire management across 20 laps will be absolutely critical</strong>, as the tropical heat and track evolution make finding the optimal strategy more complex than most European venues."
+      },
+      {
+        "h": "Weather Uncertainty Could Shake Grid Order",
+        "b": "Sepang's unpredictable February monsoon season means wet-weather credentials could dramatically reshape the competitive hierarchy heading into the race. <strong>Teams with superior wet-weather data and setup flexibility will gain an unexpected advantage</strong> that dry-running competitors simply cannot replicate in Friday practice sessions."
+      },
+      {
+        "h": "Title Contenders Battle Midseason Momentum",
+        "b": "As the championship heads to its fourth round, early season points leaders will face maximum pressure to convert track position into podiums against increasingly hungry mid-field challengers. <strong>One mechanical failure or strategic miscalculation at Sepang could fundamentally alter championship expectations</strong> for the remaining 16 races."
       }
     ]
   },
@@ -10463,7 +10445,7 @@
     "date": "2027-03-13",
     "dateStart": "2027-03-11",
     "dateEnd": "2027-03-13",
-    "location": "Daytona International Speedway, Daytona Beach, FL, USA",
+    "location": "Daytona International Speedway, Daytona Beach, Florida, USA",
     "status": "scheduled",
     "classes": [
       "Supersport",
@@ -10908,6 +10890,39 @@
     ]
   },
   {
+    "id": "mgp-argentina-gp-2027",
+    "sport": "moto",
+    "entityType": "championship",
+    "series": "MotoGP World Championship",
+    "icon": "🏍️",
+    "title": "Argentina Grand Prix",
+    "date": "2027-03-21",
+    "dateStart": "2027-03-19",
+    "dateEnd": "2027-03-21",
+    "location": "Autódromo Termas de Río Hondo, Santiago del Estero, Argentina",
+    "status": "scheduled",
+    "classes": [
+      "MotoGP (Sprint + Race)",
+      "Moto2",
+      "Moto3",
+      "MotoE"
+    ],
+    "points": [
+      {
+        "h": "High altitude chaos awaits riders",
+        "b": "San Juan sits at 650 meters elevation, creating thinner air that reduces aerodynamic grip and forces teams into aggressive setup compromises. <strong>Braking zones become treacherous</strong> as bikes struggle for mechanical grip on what's already a technically demanding circuit."
+      },
+      {
+        "h": "Factory strategy splits on tire selection",
+        "b": "The abrasive asphalt and extreme temperature swings between day and night sessions at Villicum have historically punished tire choices—expect manufacturers to diverge sharply on compound strategies. <strong>Conservative teams risk losing pace while aggressive choices gamble on catastrophic wear mid-race.</strong>"
+      },
+      {
+        "h": "South American crowd fuels unpredictable outcomes",
+        "b": "Argentina's passionate fanbase and the circuit's unique characteristics have historically produced shock results that defy championship standings and pre-race expectations. <strong>Underdog performances thrive here</strong> more than at any European venue, making it impossible to predict grid position from recent form alone."
+      }
+    ]
+  },
+  {
     "id": "ufc-bjj-3",
     "sport": "bjj",
     "entityType": "championship",
@@ -11098,39 +11113,6 @@
     ]
   },
   {
-    "id": "mgp-argentina-gp-2027",
-    "sport": "moto",
-    "entityType": "championship",
-    "series": "MotoGP World Championship",
-    "icon": "🏍️",
-    "title": "Argentina Grand Prix",
-    "date": "2027-04-04",
-    "dateStart": "2027-04-02",
-    "dateEnd": "2027-04-04",
-    "location": "Autódromo Termas de Río Hondo, Santiago del Estero, Argentina",
-    "status": "scheduled",
-    "classes": [
-      "MotoGP (Sprint + Race)",
-      "Moto2",
-      "Moto3",
-      "MotoE"
-    ],
-    "points": [
-      {
-        "h": "High altitude chaos awaits riders",
-        "b": "San Juan sits at 650 meters elevation, creating thinner air that reduces aerodynamic grip and forces teams into aggressive setup compromises. <strong>Braking zones become treacherous</strong> as bikes struggle for mechanical grip on what's already a technically demanding circuit."
-      },
-      {
-        "h": "Factory strategy splits on tire selection",
-        "b": "The abrasive asphalt and extreme temperature swings between day and night sessions at Villicum have historically punished tire choices—expect manufacturers to diverge sharply on compound strategies. <strong>Conservative teams risk losing pace while aggressive choices gamble on catastrophic wear mid-race.</strong>"
-      },
-      {
-        "h": "South American crowd fuels unpredictable outcomes",
-        "b": "Argentina's passionate fanbase and the circuit's unique characteristics have historically produced shock results that defy championship standings and pre-race expectations. <strong>Underdog performances thrive here</strong> more than at any European venue, making it impossible to predict grid position from recent form alone."
-      }
-    ]
-  },
-  {
     "id": "motoamerica-superbike-barber-2027",
     "sport": "moto",
     "entityType": "championship",
@@ -11296,6 +11278,39 @@
     ]
   },
   {
+    "id": "mgp-americas-gp-2027",
+    "sport": "moto",
+    "entityType": "championship",
+    "series": "MotoGP World Championship",
+    "icon": "🏍️",
+    "title": "Americas Grand Prix",
+    "date": "2027-04-04",
+    "dateStart": "2027-04-02",
+    "dateEnd": "2027-04-04",
+    "location": "Circuit of the Americas, Austin, USA",
+    "status": "scheduled",
+    "classes": [
+      "MotoGP (Sprint + Race)",
+      "Moto2",
+      "Moto3",
+      "MotoE"
+    ],
+    "points": [
+      {
+        "h": "Austin's High-Speed Elevation Challenge",
+        "b": "Circuit of the Americas sits at 823 feet above sea level, the highest MotoGP venue in the world, which <strong>significantly reduces aerodynamic downforce and engine power output</strong> compared to sea-level circuits. Teams running high-downforce setups elsewhere will need to completely recalibrate their strategies to manage the thinner air."
+      },
+      {
+        "h": "Wet Weather Wildcard in April",
+        "b": "Spring thunderstorms frequently batter Austin in mid-April, and MotoGP's notoriously demanding Turn 1 becomes a lottery in wet conditions where even the smallest mistake triggers massive crashes. <strong>The unpredictable weather window could shuffle the championship order</strong> more dramatically than any dry-weather battle."
+      },
+      {
+        "h": "Factory Yamaha's Texas Redemption Arc",
+        "b": "After years of struggles, Yamaha has finally developed a competitive package, and the Americas circuit's fast, flowing corners perfectly suit their bike's newfound cornering prowess. <strong>This could be the first genuine challenge to Ducati's dominance</strong> we've seen all season on a track where raw speed and stability matter most."
+      }
+    ]
+  },
+  {
     "id": "pga-texas-childrens-houston-open-2027",
     "sport": "golf",
     "entityType": "championship",
@@ -11420,39 +11435,6 @@
     ]
   },
   {
-    "id": "mgp-americas-gp-2027",
-    "sport": "moto",
-    "entityType": "championship",
-    "series": "MotoGP World Championship",
-    "icon": "🏍️",
-    "title": "Americas Grand Prix",
-    "date": "2027-04-18",
-    "dateStart": "2027-04-16",
-    "dateEnd": "2027-04-18",
-    "location": "Circuit of The Americas, Austin, USA",
-    "status": "scheduled",
-    "classes": [
-      "MotoGP (Sprint + Race)",
-      "Moto2",
-      "Moto3",
-      "MotoE"
-    ],
-    "points": [
-      {
-        "h": "Austin's High-Speed Elevation Challenge",
-        "b": "Circuit of the Americas sits at 823 feet above sea level, the highest MotoGP venue in the world, which <strong>significantly reduces aerodynamic downforce and engine power output</strong> compared to sea-level circuits. Teams running high-downforce setups elsewhere will need to completely recalibrate their strategies to manage the thinner air."
-      },
-      {
-        "h": "Wet Weather Wildcard in April",
-        "b": "Spring thunderstorms frequently batter Austin in mid-April, and MotoGP's notoriously demanding Turn 1 becomes a lottery in wet conditions where even the smallest mistake triggers massive crashes. <strong>The unpredictable weather window could shuffle the championship order</strong> more dramatically than any dry-weather battle."
-      },
-      {
-        "h": "Factory Yamaha's Texas Redemption Arc",
-        "b": "After years of struggles, Yamaha has finally developed a competitive package, and the Americas circuit's fast, flowing corners perfectly suit their bike's newfound cornering prowess. <strong>This could be the first genuine challenge to Ducati's dominance</strong> we've seen all season on a track where raw speed and stability matter most."
-      }
-    ]
-  },
-  {
     "id": "motoamerica-superbike-road-atlanta-2027",
     "sport": "moto",
     "entityType": "championship",
@@ -11462,7 +11444,7 @@
     "date": "2027-04-18",
     "dateStart": "2027-04-16",
     "dateEnd": "2027-04-18",
-    "location": "Michelin Raceway Road Atlanta, Braselton, GA, USA",
+    "location": "Michelin Raceway Road Atlanta, Braselton, Georgia, USA",
     "status": "scheduled",
     "classes": [
       "Superbike",
@@ -12333,7 +12315,7 @@
     "date": "2027-05-23",
     "dateStart": "2027-05-21",
     "dateEnd": "2027-05-23",
-    "location": "Donington Park, Leicestershire, England",
+    "location": "Donington Park, Leicestershire, United Kingdom",
     "status": "scheduled",
     "classes": [
       "Superbike",
@@ -12461,7 +12443,7 @@
     "date": "2027-05-30",
     "dateStart": "2027-05-28",
     "dateEnd": "2027-05-30",
-    "location": "Autodromo Enzo e Dino Ferrari, Imola, Italy",
+    "location": "Autodromo Nazionale di Monza, Monza, Italy",
     "status": "scheduled",
     "classes": [
       "MotoGP (Sprint + Race)",
@@ -12655,7 +12637,7 @@
     "date": "2027-06-06",
     "dateStart": "2027-06-04",
     "dateEnd": "2027-06-06",
-    "location": "Road America, Elkhart Lake, WI, USA",
+    "location": "Road America, Elkhart Lake, Wisconsin, USA",
     "status": "scheduled",
     "classes": [
       "Superbike",
