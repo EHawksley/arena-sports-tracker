@@ -8489,7 +8489,7 @@
         {
           "name": "MotoGP Practice & Qualifying",
           "day": "Friday",
-          "time_mt": "5:55 AM MT",
+          "time_mt": "5:00 AM MT",
           "channels": [
             "FS2"
           ],
@@ -8498,23 +8498,24 @@
         {
           "name": "MotoGP Sprint Race",
           "day": "Saturday",
-          "time_mt": "7:00 AM MT",
+          "time_mt": "7:10 AM MT",
           "channels": [
-            "FS2"
+            "FS1"
           ],
-          "note": "Short sprint format race"
+          "note": "Sprint race determining grid positions"
         },
         {
           "name": "MotoGP Main Race",
           "day": "Sunday",
           "time_mt": "7:00 AM MT",
           "channels": [
-            "FS1"
+            "FS1",
+            "Fox Sports app"
           ],
-          "note": "Full-distance championship deciding race"
+          "note": "Season finale at Circuit Ricardo Tormo"
         }
       ],
-      "watch_note": "Stream all Valencia Grand Prix sessions on Fox Sports (FS1/FS2) or the Fox Sports app, with early morning Mountain Time start times on Friday through Sunday."
+      "watch_note": "MotoGP's season finale in Valencia is best watched on FS1 early Sunday morning in Mountain Time, with FS2 coverage of Friday practices and Saturday's sprint race."
     }
   },
   {
@@ -8649,7 +8650,7 @@
     "date": "2027-01-16",
     "dateStart": "2027-01-16",
     "dateEnd": "2027-01-16",
-    "location": "Las Vegas, Nevada, United States",
+    "location": "Las Vegas, Nevada, USA",
     "status": "scheduled",
     "classes": [
       "Bantamweight",
@@ -9836,7 +9837,7 @@
     "date": "2027-02-20",
     "dateStart": "2027-02-20",
     "dateEnd": "2027-02-20",
-    "location": "Las Vegas, Nevada, United States",
+    "location": "Las Vegas, Nevada, USA",
     "status": "scheduled",
     "classes": [
       "Bantamweight",
@@ -10445,7 +10446,7 @@
     "date": "2027-03-13",
     "dateStart": "2027-03-11",
     "dateEnd": "2027-03-13",
-    "location": "Daytona International Speedway, Daytona Beach, Florida, USA",
+    "location": "Daytona International Speedway, Daytona Beach, FL, USA",
     "status": "scheduled",
     "classes": [
       "Supersport",
@@ -10858,6 +10859,38 @@
     ]
   },
   {
+    "id": "mgp-mandalika-gp-2027",
+    "sport": "moto",
+    "entityType": "championship",
+    "series": "MotoGP World Championship",
+    "icon": "🏍️",
+    "title": "Indonesian Grand Prix",
+    "date": "2027-03-21",
+    "dateStart": "2027-03-19",
+    "dateEnd": "2027-03-21",
+    "location": "Mandalika International Street Circuit, Lombok, Indonesia",
+    "status": "scheduled",
+    "classes": [
+      "MotoGP (Sprint + Race)",
+      "Moto2",
+      "Moto3"
+    ],
+    "points": [
+      {
+        "h": "Mandalika's Brutal Heat Challenge",
+        "b": "With afternoon temperatures soaring above 35°C on Lombok's street circuit, tire degradation becomes a critical variable that separates championship contenders from the rest. <strong>Thermal management will determine race strategy</strong> more than pure speed this March."
+      },
+      {
+        "h": "Street Circuit Demands Precision Braking",
+        "b": "Mandalika's tight corners and lack of run-off zones punish even minor mistakes, making this venue uniquely unforgiving compared to traditional road courses. <strong>Confidence in late-corner deceleration</strong> will separate the podium finishers from mid-field runners."
+      },
+      {
+        "h": "Asian Leg Momentum Shifts Titles",
+        "b": "As the second round of the season, Indonesia serves as the first genuine test of winter development work and bike reliability for all manufacturers. <strong>Early season points gained here</strong> can establish psychological dominance heading into the European stretch."
+      }
+    ]
+  },
+  {
     "id": "ufc-bjj-3",
     "sport": "bjj",
     "entityType": "championship",
@@ -10867,7 +10900,7 @@
     "date": "2027-03-20",
     "dateStart": "2027-03-20",
     "dateEnd": "2027-03-20",
-    "location": "Las Vegas, Nevada, United States",
+    "location": "Las Vegas, Nevada, USA",
     "status": "scheduled",
     "classes": [
       "Bantamweight",
@@ -10918,38 +10951,6 @@
       {
         "h": "Short Game Edge Wins Match Play",
         "b": "Austin Country Club's small, firm greens demand exceptional chipping and putting touch, playing directly into the hands of craftsmen over bombers in this format. <strong>The player who gets up-and-down most consistently will advance deepest</strong>, as missed birdie opportunities are far more costly in match play than stroke play."
-      }
-    ]
-  },
-  {
-    "id": "mgp-mandalika-gp-2027",
-    "sport": "moto",
-    "entityType": "championship",
-    "series": "MotoGP World Championship",
-    "icon": "🏍️",
-    "title": "Indonesian Grand Prix",
-    "date": "2027-03-28",
-    "dateStart": "2027-03-26",
-    "dateEnd": "2027-03-28",
-    "location": "Mandalika International Street Circuit, Lombok, Indonesia",
-    "status": "scheduled",
-    "classes": [
-      "MotoGP (Sprint + Race)",
-      "Moto2",
-      "Moto3"
-    ],
-    "points": [
-      {
-        "h": "Mandalika's Brutal Heat Challenge",
-        "b": "With afternoon temperatures soaring above 35°C on Lombok's street circuit, tire degradation becomes a critical variable that separates championship contenders from the rest. <strong>Thermal management will determine race strategy</strong> more than pure speed this March."
-      },
-      {
-        "h": "Street Circuit Demands Precision Braking",
-        "b": "Mandalika's tight corners and lack of run-off zones punish even minor mistakes, making this venue uniquely unforgiving compared to traditional road courses. <strong>Confidence in late-corner deceleration</strong> will separate the podium finishers from mid-field runners."
-      },
-      {
-        "h": "Asian Leg Momentum Shifts Titles",
-        "b": "As the second round of the season, Indonesia serves as the first genuine test of winter development work and bike reliability for all manufacturers. <strong>Early season points gained here</strong> can establish psychological dominance heading into the European stretch."
       }
     ]
   },
@@ -11245,6 +11246,39 @@
     ]
   },
   {
+    "id": "mgp-argentina-gp-2027",
+    "sport": "moto",
+    "entityType": "championship",
+    "series": "MotoGP World Championship",
+    "icon": "🏍️",
+    "title": "Argentina Grand Prix",
+    "date": "2027-04-04",
+    "dateStart": "2027-04-02",
+    "dateEnd": "2027-04-04",
+    "location": "Autódromo Termas de Río Hondo, Santiago del Estero, Argentina",
+    "status": "scheduled",
+    "classes": [
+      "MotoGP (Sprint + Race)",
+      "Moto2",
+      "Moto3",
+      "MotoE"
+    ],
+    "points": [
+      {
+        "h": "High altitude chaos awaits riders",
+        "b": "San Juan sits at 650 meters elevation, creating thinner air that reduces aerodynamic grip and forces teams into aggressive setup compromises. <strong>Braking zones become treacherous</strong> as bikes struggle for mechanical grip on what's already a technically demanding circuit."
+      },
+      {
+        "h": "Factory strategy splits on tire selection",
+        "b": "The abrasive asphalt and extreme temperature swings between day and night sessions at Villicum have historically punished tire choices—expect manufacturers to diverge sharply on compound strategies. <strong>Conservative teams risk losing pace while aggressive choices gamble on catastrophic wear mid-race.</strong>"
+      },
+      {
+        "h": "South American crowd fuels unpredictable outcomes",
+        "b": "Argentina's passionate fanbase and the circuit's unique characteristics have historically produced shock results that defy championship standings and pre-race expectations. <strong>Underdog performances thrive here</strong> more than at any European venue, making it impossible to predict grid position from recent form alone."
+      }
+    ]
+  },
+  {
     "id": "pga-texas-childrens-houston-open-2027",
     "sport": "golf",
     "entityType": "championship",
@@ -11303,39 +11337,6 @@
       {
         "h": "Weather volatility reshapes strategy",
         "b": "Spring patterns in Georgia have become increasingly unpredictable, and the 2027 forecast suggests potential rain mid-week that could soften greens and compress scoring. <strong>Poa annua management becomes everything</strong> when conditions change rapidly, favoring players with adaptive short-game prowess over one-dimensional bombers who rely on firm greens."
-      }
-    ]
-  },
-  {
-    "id": "mgp-argentina-gp-2027",
-    "sport": "moto",
-    "entityType": "championship",
-    "series": "MotoGP World Championship",
-    "icon": "🏍️",
-    "title": "Argentina Grand Prix",
-    "date": "2027-04-11",
-    "dateStart": "2027-04-09",
-    "dateEnd": "2027-04-11",
-    "location": "Autódromo Termas de Río Hondo, Santiago del Estero, Argentina",
-    "status": "scheduled",
-    "classes": [
-      "MotoGP (Sprint + Race)",
-      "Moto2",
-      "Moto3",
-      "MotoE"
-    ],
-    "points": [
-      {
-        "h": "High altitude chaos awaits riders",
-        "b": "San Juan sits at 650 meters elevation, creating thinner air that reduces aerodynamic grip and forces teams into aggressive setup compromises. <strong>Braking zones become treacherous</strong> as bikes struggle for mechanical grip on what's already a technically demanding circuit."
-      },
-      {
-        "h": "Factory strategy splits on tire selection",
-        "b": "The abrasive asphalt and extreme temperature swings between day and night sessions at Villicum have historically punished tire choices—expect manufacturers to diverge sharply on compound strategies. <strong>Conservative teams risk losing pace while aggressive choices gamble on catastrophic wear mid-race.</strong>"
-      },
-      {
-        "h": "South American crowd fuels unpredictable outcomes",
-        "b": "Argentina's passionate fanbase and the circuit's unique characteristics have historically produced shock results that defy championship standings and pre-race expectations. <strong>Underdog performances thrive here</strong> more than at any European venue, making it impossible to predict grid position from recent form alone."
       }
     ]
   },
@@ -11444,7 +11445,7 @@
     "date": "2027-04-18",
     "dateStart": "2027-04-16",
     "dateEnd": "2027-04-18",
-    "location": "Michelin Raceway Road Atlanta, Braselton, Georgia, USA",
+    "location": "Michelin Raceway Road Atlanta, Braselton, GA, USA",
     "status": "scheduled",
     "classes": [
       "Superbike",
@@ -11544,7 +11545,7 @@
     "date": "2027-04-17",
     "dateStart": "2027-04-17",
     "dateEnd": "2027-04-17",
-    "location": "Las Vegas, Nevada, United States",
+    "location": "Las Vegas, Nevada, USA",
     "status": "scheduled",
     "classes": [
       "Bantamweight",
@@ -11994,7 +11995,7 @@
     "date": "2027-05-03",
     "dateStart": "2027-05-01",
     "dateEnd": "2027-05-03",
-    "location": "Oulton Park, Cheshire, England",
+    "location": "Oulton Park, Cheshire, United Kingdom",
     "status": "scheduled",
     "classes": [
       "Superbike",
@@ -12218,7 +12219,7 @@
     "date": "2027-05-15",
     "dateStart": "2027-05-15",
     "dateEnd": "2027-05-15",
-    "location": "Las Vegas, Nevada, United States",
+    "location": "Las Vegas, Nevada, USA",
     "status": "scheduled",
     "classes": [
       "Bantamweight",
@@ -12315,7 +12316,7 @@
     "date": "2027-05-23",
     "dateStart": "2027-05-21",
     "dateEnd": "2027-05-23",
-    "location": "Donington Park, Leicestershire, England",
+    "location": "Donington Park, Leicestershire, United Kingdom",
     "status": "scheduled",
     "classes": [
       "Superbike",
@@ -12637,7 +12638,7 @@
     "date": "2027-06-06",
     "dateStart": "2027-06-04",
     "dateEnd": "2027-06-06",
-    "location": "Road America, Elkhart Lake, Wisconsin, USA",
+    "location": "Road America, Elkhart Lake, WI, USA",
     "status": "scheduled",
     "classes": [
       "Superbike",
@@ -12803,7 +12804,7 @@
     "date": "2027-06-12",
     "dateStart": "2027-06-12",
     "dateEnd": "2027-06-12",
-    "location": "Las Vegas, Nevada, United States",
+    "location": "Las Vegas, Nevada, USA",
     "status": "scheduled",
     "classes": [
       "Bantamweight",
@@ -12823,6 +12824,38 @@
       {
         "h": "Fractured grappling landscape finds rival",
         "b": "With multiple BJJ competition circuits competing for legitimacy, <strong>UFC's continued investment in dedicated BJJ events</strong> positions them as a serious alternative to traditional IBJJF competitions for athletes seeking unified rules and premium exposure. This directly challenges whether traditional tournament formats or UFC's model better serves the sport's growth."
+      }
+    ]
+  },
+  {
+    "id": "bsb-r3-knockhill-2027",
+    "sport": "moto",
+    "entityType": "championship",
+    "series": "British Superbike Championship (BSB)",
+    "icon": "🏍️",
+    "title": "British Superbike Championship Round 3 - Knockhill",
+    "date": "2027-06-20",
+    "dateStart": "2027-06-18",
+    "dateEnd": "2027-06-20",
+    "location": "Knockhill, Fife, United Kingdom",
+    "status": "scheduled",
+    "classes": [
+      "Superbike",
+      "Supersport",
+      "Superstock"
+    ],
+    "points": [
+      {
+        "h": "Knockhill's tight corners demand precision",
+        "b": "This Scottish circuit punishes aggressive riding with its succession of quick direction changes and limited runoff, meaning <strong>consistency and smooth throttle control</strong> will separate championship contenders from the rest far more than raw horsepower."
+      },
+      {
+        "h": "Weather volatility threatens qualifying sessions",
+        "b": "Knockhill's exposed location means unpredictable conditions could dramatically shift the grid, with <strong>track temperature swings potentially neutralizing established form</strong> and opening opportunities for teams with superior setup flexibility."
+      },
+      {
+        "h": "Scottish venue favors experienced road racers",
+        "b": "Knockhill's technical nature plays to riders with strong racecraft and mechanical sympathy rather than pure speed, meaning <strong>veteran BSB competitors often outperform young prospects</strong> who rely on aggression over intelligent race management."
       }
     ]
   }
