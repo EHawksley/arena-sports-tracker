@@ -8487,35 +8487,52 @@
     "watch": {
       "sessions": [
         {
-          "name": "MotoGP Practice & Qualifying",
+          "name": "MotoGP Practice 1",
           "day": "Friday",
-          "time_mt": "5:00 AM MT",
+          "time_mt": "5:55 AM MT",
           "channels": [
             "FS2"
           ],
-          "note": "Practice sessions and qualifying rounds"
+          "note": "Opening practice session"
         },
         {
-          "name": "MotoGP Sprint Race",
+          "name": "MotoGP Practice 2",
+          "day": "Friday",
+          "time_mt": "10:10 AM MT",
+          "channels": [
+            "FS2"
+          ],
+          "note": "Second practice session"
+        },
+        {
+          "name": "MotoGP Practice 3",
           "day": "Saturday",
-          "time_mt": "7:10 AM MT",
+          "time_mt": "5:55 AM MT",
+          "channels": [
+            "FS2"
+          ],
+          "note": "Third practice session"
+        },
+        {
+          "name": "MotoGP Qualifying",
+          "day": "Saturday",
+          "time_mt": "9:35 AM MT",
           "channels": [
             "FS1"
           ],
-          "note": "Sprint race determining grid positions"
+          "note": "Pole position qualifying"
         },
         {
-          "name": "MotoGP Main Race",
+          "name": "MotoGP Race",
           "day": "Sunday",
-          "time_mt": "7:00 AM MT",
+          "time_mt": "8:00 AM MT",
           "channels": [
-            "FS1",
-            "Fox Sports app"
+            "FS1"
           ],
-          "note": "Season finale at Circuit Ricardo Tormo"
+          "note": "Main race event"
         }
       ],
-      "watch_note": "MotoGP's season finale in Valencia is best watched on FS1 early Sunday morning in Mountain Time, with FS2 coverage of Friday practices and Saturday's sprint race."
+      "watch_note": "MotoGP's season finale at Valencia is best watched on FS1 and FS2 with cable login or through the Fox Sports app."
     }
   },
   {
@@ -9773,7 +9790,7 @@
     "date": "2027-02-21",
     "dateStart": "2027-02-19",
     "dateEnd": "2027-02-21",
-    "location": "Phillip Island Gran Prix Circuit, Victoria, Australia",
+    "location": "Phillip Island Gran Prix Circuit, Phillip Island, Australia",
     "status": "scheduled",
     "classes": [
       "WorldSBK",
@@ -10567,6 +10584,38 @@
     ]
   },
   {
+    "id": "mgp-mandalika-gp-2027",
+    "sport": "moto",
+    "entityType": "championship",
+    "series": "MotoGP World Championship",
+    "icon": "🏍️",
+    "title": "Indonesian Grand Prix",
+    "date": "2027-03-14",
+    "dateStart": "2027-03-12",
+    "dateEnd": "2027-03-14",
+    "location": "Mandalika International Street Circuit, Lombok, Indonesia",
+    "status": "scheduled",
+    "classes": [
+      "MotoGP (Sprint + Race)",
+      "Moto2",
+      "Moto3"
+    ],
+    "points": [
+      {
+        "h": "Mandalika's Brutal Heat Challenge",
+        "b": "With afternoon temperatures soaring above 35°C on Lombok's street circuit, tire degradation becomes a critical variable that separates championship contenders from the rest. <strong>Thermal management will determine race strategy</strong> more than pure speed this March."
+      },
+      {
+        "h": "Street Circuit Demands Precision Braking",
+        "b": "Mandalika's tight corners and lack of run-off zones punish even minor mistakes, making this venue uniquely unforgiving compared to traditional road courses. <strong>Confidence in late-corner deceleration</strong> will separate the podium finishers from mid-field runners."
+      },
+      {
+        "h": "Asian Leg Momentum Shifts Titles",
+        "b": "As the second round of the season, Indonesia serves as the first genuine test of winter development work and bike reliability for all manufacturers. <strong>Early season points gained here</strong> can establish psychological dominance heading into the European stretch."
+      }
+    ]
+  },
+  {
     "id": "pga-players-championship-2027",
     "sport": "golf",
     "entityType": "championship",
@@ -10803,7 +10852,7 @@
     "date": "2027-03-21",
     "dateStart": "2027-03-19",
     "dateEnd": "2027-03-21",
-    "location": "Autódromo Internacional do Algarve, Portimão, Portugal",
+    "location": "Autòdromo Internacional do Algarve, Portimão, Portugal",
     "status": "scheduled",
     "classes": [
       "WorldSBK",
@@ -10855,38 +10904,6 @@
       {
         "h": "Late-season championship implications crystallize",
         "b": "As a March race in the 2027 calendar, this Motegi round serves as a critical early benchmark for title contenders to <strong>establish consistency and reliability</strong> before the season's decisive mid-to-late rounds emerge."
-      }
-    ]
-  },
-  {
-    "id": "mgp-mandalika-gp-2027",
-    "sport": "moto",
-    "entityType": "championship",
-    "series": "MotoGP World Championship",
-    "icon": "🏍️",
-    "title": "Indonesian Grand Prix",
-    "date": "2027-03-21",
-    "dateStart": "2027-03-19",
-    "dateEnd": "2027-03-21",
-    "location": "Mandalika International Street Circuit, Lombok, Indonesia",
-    "status": "scheduled",
-    "classes": [
-      "MotoGP (Sprint + Race)",
-      "Moto2",
-      "Moto3"
-    ],
-    "points": [
-      {
-        "h": "Mandalika's Brutal Heat Challenge",
-        "b": "With afternoon temperatures soaring above 35°C on Lombok's street circuit, tire degradation becomes a critical variable that separates championship contenders from the rest. <strong>Thermal management will determine race strategy</strong> more than pure speed this March."
-      },
-      {
-        "h": "Street Circuit Demands Precision Braking",
-        "b": "Mandalika's tight corners and lack of run-off zones punish even minor mistakes, making this venue uniquely unforgiving compared to traditional road courses. <strong>Confidence in late-corner deceleration</strong> will separate the podium finishers from mid-field runners."
-      },
-      {
-        "h": "Asian Leg Momentum Shifts Titles",
-        "b": "As the second round of the season, Indonesia serves as the first genuine test of winter development work and bike reliability for all manufacturers. <strong>Early season points gained here</strong> can establish psychological dominance heading into the European stretch."
       }
     ]
   },
@@ -10964,7 +10981,7 @@
     "date": "2027-03-27",
     "dateStart": "2027-03-26",
     "dateEnd": "2027-03-27",
-    "location": "Donington Park, Derby, United Kingdom",
+    "location": "Donington Park, Leicestershire, United Kingdom",
     "status": "scheduled",
     "classes": [
       "Superbike",
@@ -12284,7 +12301,7 @@
     "date": "2027-05-23",
     "dateStart": "2027-05-21",
     "dateEnd": "2027-05-23",
-    "location": "MotorLand Aragon, Alcañiz, Spain",
+    "location": "MotorLand Aragon, Aragón, Spain",
     "status": "scheduled",
     "classes": [
       "WorldSBK",
@@ -12795,39 +12812,6 @@
     ]
   },
   {
-    "id": "ufc-bjj-6",
-    "sport": "bjj",
-    "entityType": "championship",
-    "series": "UFC BJJ",
-    "icon": "🥋",
-    "title": "UFC BJJ 6",
-    "date": "2027-06-12",
-    "dateStart": "2027-06-12",
-    "dateEnd": "2027-06-12",
-    "location": "Las Vegas, Nevada, USA",
-    "status": "scheduled",
-    "classes": [
-      "Bantamweight",
-      "Lightweight",
-      "Middleweight",
-      "Featherweight"
-    ],
-    "points": [
-      {
-        "h": "Vegas stages pure grappling showcase",
-        "b": "UFC BJJ 6 brings submission-only competition to the entertainment capital, marking a significant commitment to <strong>legitimizing Brazilian Jiu-Jitsu as a mainstream combat sport</strong> rather than just an MMA prerequisite. This Vegas staging signals the organization's confidence in drawing dedicated BJJ audiences beyond traditional fight fans."
-      },
-      {
-        "h": "Elite submission specialists converge February",
-        "b": "The 2027 edition will attract top-tier grapplers seeking <strong>credibility outside the octagon</strong>, creating matchups between athletes who've perfected leg lock systems, berimbolo techniques, and pressure-based passing that rarely see full expression in mixed rules. Expect technical chess matches that reward pure positional mastery."
-      },
-      {
-        "h": "Fractured grappling landscape finds rival",
-        "b": "With multiple BJJ competition circuits competing for legitimacy, <strong>UFC's continued investment in dedicated BJJ events</strong> positions them as a serious alternative to traditional IBJJF competitions for athletes seeking unified rules and premium exposure. This directly challenges whether traditional tournament formats or UFC's model better serves the sport's growth."
-      }
-    ]
-  },
-  {
     "id": "bsb-r3-knockhill-2027",
     "sport": "moto",
     "entityType": "championship",
@@ -12856,6 +12840,71 @@
       {
         "h": "Scottish venue favors experienced road racers",
         "b": "Knockhill's technical nature plays to riders with strong racecraft and mechanical sympathy rather than pure speed, meaning <strong>veteran BSB competitors often outperform young prospects</strong> who rely on aggression over intelligent race management."
+      }
+    ]
+  },
+  {
+    "id": "bsb-r3-knockhill-2027-06",
+    "sport": "moto",
+    "entityType": "championship",
+    "series": "British Superbike Championship (BSB)",
+    "icon": "🏍️",
+    "title": "Round 3 - Knockhill",
+    "date": "2027-06-20",
+    "dateStart": "2027-06-18",
+    "dateEnd": "2027-06-20",
+    "location": "Knockhill, Fife, United Kingdom",
+    "status": "scheduled",
+    "classes": [
+      "Superbike",
+      "Supersport",
+      "Superstock"
+    ],
+    "points": [
+      {
+        "h": "Scottish Circuit Demands Precision Braking",
+        "b": "Knockhill's tight corners and elevation changes will punish riders who carry too much speed into turns, making <strong>trail braking proficiency</strong> the decisive factor in Round 3. Expect the championship contenders to separate themselves through corner speed rather than straightline performance."
+      },
+      {
+        "h": "Wet Weather Wildcard at Fife",
+        "b": "June conditions in Scotland frequently bring rain, and Knockhill's narrow layout offers limited overtaking opportunities when the track is dry—<strong>unpredictable weather could completely shuffle the grid</strong> and create opportunities for mid-field runners to capitalize. Tire strategy will become critical if wet conditions emerge."
+      },
+      {
+        "h": "Third Round Defines Championship Trajectory",
+        "b": "With only three rounds completed, Round 3 is still early enough for <strong>a significant points swing to reshape title contention</strong>, yet late enough that consistent performers will begin to separate themselves from struggling teams. This is where championship pretenders reveal themselves as genuine threats."
+      }
+    ]
+  },
+  {
+    "id": "ufc-bjj-6",
+    "sport": "bjj",
+    "entityType": "championship",
+    "series": "UFC BJJ",
+    "icon": "🥋",
+    "title": "UFC BJJ 6",
+    "date": "2027-06-19",
+    "dateStart": "2027-06-19",
+    "dateEnd": "2027-06-19",
+    "location": "Las Vegas, Nevada, USA",
+    "status": "scheduled",
+    "classes": [
+      "Bantamweight",
+      "Lightweight",
+      "Middleweight",
+      "Featherweight"
+    ],
+    "points": [
+      {
+        "h": "Vegas stages pure grappling showcase",
+        "b": "UFC BJJ 6 brings submission-only competition to the entertainment capital, marking a significant commitment to <strong>legitimizing Brazilian Jiu-Jitsu as a mainstream combat sport</strong> rather than just an MMA prerequisite. This Vegas staging signals the organization's confidence in drawing dedicated BJJ audiences beyond traditional fight fans."
+      },
+      {
+        "h": "Elite submission specialists converge February",
+        "b": "The 2027 edition will attract top-tier grapplers seeking <strong>credibility outside the octagon</strong>, creating matchups between athletes who've perfected leg lock systems, berimbolo techniques, and pressure-based passing that rarely see full expression in mixed rules. Expect technical chess matches that reward pure positional mastery."
+      },
+      {
+        "h": "Fractured grappling landscape finds rival",
+        "b": "With multiple BJJ competition circuits competing for legitimacy, <strong>UFC's continued investment in dedicated BJJ events</strong> positions them as a serious alternative to traditional IBJJF competitions for athletes seeking unified rules and premium exposure. This directly challenges whether traditional tournament formats or UFC's model better serves the sport's growth."
       }
     ]
   }
