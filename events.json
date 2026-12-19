@@ -10065,6 +10065,39 @@
     ]
   },
   {
+    "id": "mgp-australian-gp-2027",
+    "sport": "moto",
+    "entityType": "championship",
+    "series": "MotoGP World Championship",
+    "icon": "🏍️",
+    "title": "Australian Grand Prix",
+    "date": "2027-02-28",
+    "dateStart": "2027-02-26",
+    "dateEnd": "2027-02-28",
+    "location": "Phillip Island, Melbourne, Australia",
+    "status": "scheduled",
+    "classes": [
+      "MotoGP (Sprint + Race)",
+      "Moto2",
+      "Moto3",
+      "MotoE"
+    ],
+    "points": [
+      {
+        "h": "Phillip Island's brutal wind challenge",
+        "b": "The notorious coastal conditions at Phillip Island will punish any setup imbalance, making tire management and <strong>rider adaptability in changing gusts</strong> the difference between podium and crash. Expect aggressive strategy calls as teams gamble on fuel and tire life in unpredictable wind windows."
+      },
+      {
+        "h": "Early season form stakes high",
+        "b": "February racing reveals which teams nailed winter development, and <strong>Phillip Island's demanding corners expose chassis weaknesses</strong> that summer upgrades can't mask. Whoever leads the championship after round two establishes momentum and mental advantage in a 20-race sprint."
+      },
+      {
+        "h": "Wet weather could flip grid order",
+        "b": "Melbourne's fickle summer weather means dry qualifying might mean nothing if rain arrives for Sunday's race, letting <strong>adaptable riders and conservative setups capitalize</strong> on grid chaos. The team that practices wet conditions most during Friday sessions could steal an unexpected podium."
+      }
+    ]
+  },
+  {
     "id": "pga-citrix-classic-2027",
     "sport": "golf",
     "entityType": "championship",
@@ -10463,7 +10496,7 @@
     "date": "2027-03-13",
     "dateStart": "2027-03-11",
     "dateEnd": "2027-03-13",
-    "location": "Daytona International Speedway, Daytona Beach, FL, USA",
+    "location": "Daytona International Speedway, Daytona Beach, Florida, USA",
     "status": "scheduled",
     "classes": [
       "Supersport",
@@ -10616,6 +10649,39 @@
     ]
   },
   {
+    "id": "mgp-malaysian-gp-2027",
+    "sport": "moto",
+    "entityType": "championship",
+    "series": "MotoGP World Championship",
+    "icon": "🏍️",
+    "title": "Malaysian Grand Prix",
+    "date": "2027-03-14",
+    "dateStart": "2027-03-12",
+    "dateEnd": "2027-03-14",
+    "location": "Sepang International Circuit, Kuala Lumpur, Malaysia",
+    "status": "scheduled",
+    "classes": [
+      "MotoGP (Sprint + Race)",
+      "Moto2",
+      "Moto3",
+      "MotoE"
+    ],
+    "points": [
+      {
+        "h": "Sepang's High-Speed Challenges Return",
+        "b": "The Malaysian circuit's notorious Turn 1 and demanding final sector will punish any setup mistakes, making <strong>tire degradation management</strong> the decisive factor in this heat and humidity. Teams running aggressive wing angles risk catastrophic crashes on the slippery asphalt."
+      },
+      {
+        "h": "Asian Riders Chase Home Advantage",
+        "b": "With factory support teams establishing deeper roots in Southeast Asia, local talent and regional manufacturers will be <strong>exceptionally motivated to perform</strong> at Sepang, potentially reshaping grid dynamics with familiar track knowledge and fan momentum."
+      },
+      {
+        "h": "Wet Weather Could Shuffle Pecking Order",
+        "b": "March's monsoon season makes Sepang historically unpredictable, and <strong>wet-weather specialists with superior bike control</strong> could overturn the championship standings in a single dramatic race if conditions deteriorate from practice to Sunday."
+      }
+    ]
+  },
+  {
     "id": "pga-players-championship-2027",
     "sport": "golf",
     "entityType": "championship",
@@ -10705,39 +10771,6 @@
       {
         "h": "Ivins Course Favors Strategic Approach",
         "b": "Black Desert rewards players who understand <strong>risk-reward management over raw power</strong>, with multiple risk-off options available on nearly every hole. The layout's unique design means that confidence and course knowledge will separate the eventual champion from the field."
-      }
-    ]
-  },
-  {
-    "id": "mgp-malaysian-gp-2027",
-    "sport": "moto",
-    "entityType": "championship",
-    "series": "MotoGP World Championship",
-    "icon": "🏍️",
-    "title": "Malaysian Grand Prix",
-    "date": "2027-03-21",
-    "dateStart": "2027-03-19",
-    "dateEnd": "2027-03-21",
-    "location": "Sepang International Circuit, Kuala Lumpur, Malaysia",
-    "status": "scheduled",
-    "classes": [
-      "MotoGP (Sprint + Race)",
-      "Moto2",
-      "Moto3",
-      "MotoE"
-    ],
-    "points": [
-      {
-        "h": "Sepang's High-Speed Challenges Return",
-        "b": "The Malaysian circuit's notorious Turn 1 and demanding final sector will punish any setup mistakes, making <strong>tire degradation management</strong> the decisive factor in this heat and humidity. Teams running aggressive wing angles risk catastrophic crashes on the slippery asphalt."
-      },
-      {
-        "h": "Asian Riders Chase Home Advantage",
-        "b": "With factory support teams establishing deeper roots in Southeast Asia, local talent and regional manufacturers will be <strong>exceptionally motivated to perform</strong> at Sepang, potentially reshaping grid dynamics with familiar track knowledge and fan momentum."
-      },
-      {
-        "h": "Wet Weather Could Shuffle Pecking Order",
-        "b": "March's monsoon season makes Sepang historically unpredictable, and <strong>wet-weather specialists with superior bike control</strong> could overturn the championship standings in a single dramatic race if conditions deteriorate from practice to Sunday."
       }
     ]
   },
@@ -10875,39 +10908,6 @@
     ]
   },
   {
-    "id": "mgp-japanese-gp-2027",
-    "sport": "moto",
-    "entityType": "championship",
-    "series": "MotoGP World Championship",
-    "icon": "🏍️",
-    "title": "Japanese Grand Prix",
-    "date": "2027-03-21",
-    "dateStart": "2027-03-19",
-    "dateEnd": "2027-03-21",
-    "location": "Twin Ring Motegi, Motegi, Japan",
-    "status": "scheduled",
-    "classes": [
-      "MotoGP (Sprint + Race)",
-      "Moto2",
-      "Moto3",
-      "MotoE"
-    ],
-    "points": [
-      {
-        "h": "Motegi's high-speed demands intensify",
-        "b": "Twin Ring Motegi's flowing layout and high corner speeds will severely test tire degradation strategies in 2027, where <strong>fuel consumption management</strong> becomes equally critical as outright pace over the 24-lap distance."
-      },
-      {
-        "h": "Honda's home circuit pressure mounts",
-        "b": "Racing at their doorstep in Japan, Honda factory riders face immense domestic expectations, but Motegi's technical nature means <strong>qualifying performance and Saturday momentum</strong> will likely determine who can convert home advantage into podium finishes."
-      },
-      {
-        "h": "Late-season championship implications crystallize",
-        "b": "As a March race in the 2027 calendar, this Motegi round serves as a critical early benchmark for title contenders to <strong>establish consistency and reliability</strong> before the season's decisive mid-to-late rounds emerge."
-      }
-    ]
-  },
-  {
     "id": "ufc-bjj-3",
     "sport": "bjj",
     "entityType": "championship",
@@ -10968,6 +10968,39 @@
       {
         "h": "Short Game Edge Wins Match Play",
         "b": "Austin Country Club's small, firm greens demand exceptional chipping and putting touch, playing directly into the hands of craftsmen over bombers in this format. <strong>The player who gets up-and-down most consistently will advance deepest</strong>, as missed birdie opportunities are far more costly in match play than stroke play."
+      }
+    ]
+  },
+  {
+    "id": "mgp-japanese-gp-2027",
+    "sport": "moto",
+    "entityType": "championship",
+    "series": "MotoGP World Championship",
+    "icon": "🏍️",
+    "title": "Japanese Grand Prix",
+    "date": "2027-03-28",
+    "dateStart": "2027-03-26",
+    "dateEnd": "2027-03-28",
+    "location": "Twin Ring Motegi, Motegi, Japan",
+    "status": "scheduled",
+    "classes": [
+      "MotoGP (Sprint + Race)",
+      "Moto2",
+      "Moto3",
+      "MotoE"
+    ],
+    "points": [
+      {
+        "h": "Motegi's high-speed demands intensify",
+        "b": "Twin Ring Motegi's flowing layout and high corner speeds will severely test tire degradation strategies in 2027, where <strong>fuel consumption management</strong> becomes equally critical as outright pace over the 24-lap distance."
+      },
+      {
+        "h": "Honda's home circuit pressure mounts",
+        "b": "Racing at their doorstep in Japan, Honda factory riders face immense domestic expectations, but Motegi's technical nature means <strong>qualifying performance and Saturday momentum</strong> will likely determine who can convert home advantage into podium finishes."
+      },
+      {
+        "h": "Late-season championship implications crystallize",
+        "b": "As a March race in the 2027 calendar, this Motegi round serves as a critical early benchmark for title contenders to <strong>establish consistency and reliability</strong> before the season's decisive mid-to-late rounds emerge."
       }
     ]
   },
@@ -11462,7 +11495,7 @@
     "date": "2027-04-18",
     "dateStart": "2027-04-16",
     "dateEnd": "2027-04-18",
-    "location": "Michelin Raceway Road Atlanta, Braselton, GA, USA",
+    "location": "Michelin Raceway Road Atlanta, Braselton, Georgia, USA",
     "status": "scheduled",
     "classes": [
       "Superbike",
@@ -11549,6 +11582,38 @@
       {
         "h": "Manufacturer Parity at Peak Intensity",
         "b": "Assen's 6.3-kilometer layout exposes any aerodynamic or engine deficiencies within tenths, meaning <strong>no manufacturer can hide weak points</strong> on this circuit. This is where genuinely balanced competition reveals itself or where one brand's development advantage becomes undeniably obvious."
+      }
+    ]
+  },
+  {
+    "id": "mgp-usa-gp-2027",
+    "sport": "moto",
+    "entityType": "championship",
+    "series": "MotoGP World Championship",
+    "icon": "🏍️",
+    "title": "United States Grand Prix",
+    "date": "2027-04-18",
+    "dateStart": "2027-04-16",
+    "dateEnd": "2027-04-18",
+    "location": "Circuit of the Americas, Austin, Texas, USA",
+    "status": "scheduled",
+    "classes": [
+      "MotoGP (Sprint + Race)",
+      "Moto2",
+      "Moto3"
+    ],
+    "points": [
+      {
+        "h": "Austin's High-Speed Heat Challenge",
+        "b": "The Circuit of The Americas' 3.4-mile layout with its signature Turn 1 uphill section demands aggressive braking and acceleration, but April's Texas heat will make tire management <strong>a critical variable that could shuffle the grid midway through the race</strong>. Riders accustomed to cooler European circuits may struggle with front-end grip on the back stretch where speeds exceed 200 mph."
+      },
+      {
+        "h": "Factory Support Advantage Amplified",
+        "b": "By April 2027, factory teams will have accumulated significant data from early-season rounds, giving manufacturers like Ducati and KTM <strong>a substantial development advantage in engine performance and aerodynamic setup</strong>. Independent riders without factory backing face an uphill battle on a track where raw horsepower on the straights often decides podium positions."
+      },
+      {
+        "h": "American Contingent Seeks Redemption",
+        "b": "The MotoGP paddock has produced limited American talent in recent years, making home-track success increasingly rare and valuable for any U.S.-based competitor in the field. <strong>A strong American result in Austin would carry outsized significance for growing the sport domestically</strong> and reigniting fan interest in a market MotoGP desperately wants to penetrate."
       }
     ]
   },
@@ -11709,38 +11774,6 @@
       {
         "h": "FedEx Cup Points Battle Intensifies Here",
         "b": "With the FedEx Cup playoffs looming, the Zurich Classic serves as a final regular-season opportunity for mid-tier players to vault into better seeding positions through an unexpected team run. <strong>A surprise team chemistry breakthrough can dramatically reshape playoff positioning</strong> in ways traditional individual events simply cannot."
-      }
-    ]
-  },
-  {
-    "id": "mgp-usa-gp-2027",
-    "sport": "moto",
-    "entityType": "championship",
-    "series": "MotoGP World Championship",
-    "icon": "🏍️",
-    "title": "United States Grand Prix",
-    "date": "2027-04-25",
-    "dateStart": "2027-04-23",
-    "dateEnd": "2027-04-25",
-    "location": "Circuit of the Americas, Austin, Texas, United States",
-    "status": "scheduled",
-    "classes": [
-      "MotoGP (Sprint + Race)",
-      "Moto2",
-      "Moto3"
-    ],
-    "points": [
-      {
-        "h": "Austin's High-Speed Heat Challenge",
-        "b": "The Circuit of The Americas' 3.4-mile layout with its signature Turn 1 uphill section demands aggressive braking and acceleration, but April's Texas heat will make tire management <strong>a critical variable that could shuffle the grid midway through the race</strong>. Riders accustomed to cooler European circuits may struggle with front-end grip on the back stretch where speeds exceed 200 mph."
-      },
-      {
-        "h": "Factory Support Advantage Amplified",
-        "b": "By April 2027, factory teams will have accumulated significant data from early-season rounds, giving manufacturers like Ducati and KTM <strong>a substantial development advantage in engine performance and aerodynamic setup</strong>. Independent riders without factory backing face an uphill battle on a track where raw horsepower on the straights often decides podium positions."
-      },
-      {
-        "h": "American Contingent Seeks Redemption",
-        "b": "The MotoGP paddock has produced limited American talent in recent years, making home-track success increasingly rare and valuable for any U.S.-based competitor in the field. <strong>A strong American result in Austin would carry outsized significance for growing the sport domestically</strong> and reigniting fan interest in a market MotoGP desperately wants to penetrate."
       }
     ]
   },
@@ -12655,7 +12688,7 @@
     "date": "2027-06-06",
     "dateStart": "2027-06-04",
     "dateEnd": "2027-06-06",
-    "location": "Road America, Elkhart Lake, WI, USA",
+    "location": "Road America, Elkhart Lake, Wisconsin, USA",
     "status": "scheduled",
     "classes": [
       "Superbike",
@@ -12747,39 +12780,6 @@
     ]
   },
   {
-    "id": "mgp-dutch-gp-2027",
-    "sport": "moto",
-    "entityType": "championship",
-    "series": "MotoGP World Championship",
-    "icon": "🏍️",
-    "title": "Dutch Grand Prix",
-    "date": "2027-06-13",
-    "dateStart": "2027-06-11",
-    "dateEnd": "2027-06-13",
-    "location": "Circuit Zandvoort, Zandvoort, Netherlands",
-    "status": "scheduled",
-    "classes": [
-      "MotoGP (Sprint + Race)",
-      "Moto2",
-      "Moto3",
-      "MotoE"
-    ],
-    "points": [
-      {
-        "h": "Zandvoort's High-Speed Challenge",
-        "b": "Circuit Zandvoort's flowing corners and minimal run-off areas demand <strong>aggressive corner speed and precision</strong>, favoring riders with exceptional bike control over raw power. The Dutch venue's unique layout with its banking and tight sections will expose any setup weaknesses immediately."
-      },
-      {
-        "h": "Home Advantage for Orange Army",
-        "b": "The passionate Dutch fanbase creates an electric atmosphere that <strong>historically boosts local rider confidence and mental edge</strong>, making this a pivotal opportunity for any Netherlands-based competitors to capitalize on crowd support and familiar track conditions."
-      },
-      {
-        "h": "Mid-Season Championship Momentum Shift",
-        "b": "As a mid-June fixture, Zandvoort serves as <strong>a critical juncture for title contenders to gain or lose ground</strong> before the summer break, with tire management and weather unpredictability adding layers of complexity to championship strategy."
-      }
-    ]
-  },
-  {
     "id": "mgp-german-gp-2027",
     "sport": "moto",
     "entityType": "championship",
@@ -12812,6 +12812,39 @@
     ]
   },
   {
+    "id": "mgp-dutch-gp-2027",
+    "sport": "moto",
+    "entityType": "championship",
+    "series": "MotoGP World Championship",
+    "icon": "🏍️",
+    "title": "Dutch Grand Prix",
+    "date": "2027-06-20",
+    "dateStart": "2027-06-18",
+    "dateEnd": "2027-06-20",
+    "location": "Circuit Zandvoort, Zandvoort, Netherlands",
+    "status": "scheduled",
+    "classes": [
+      "MotoGP (Sprint + Race)",
+      "Moto2",
+      "Moto3",
+      "MotoE"
+    ],
+    "points": [
+      {
+        "h": "Zandvoort's High-Speed Challenge",
+        "b": "Circuit Zandvoort's flowing corners and minimal run-off areas demand <strong>aggressive corner speed and precision</strong>, favoring riders with exceptional bike control over raw power. The Dutch venue's unique layout with its banking and tight sections will expose any setup weaknesses immediately."
+      },
+      {
+        "h": "Home Advantage for Orange Army",
+        "b": "The passionate Dutch fanbase creates an electric atmosphere that <strong>historically boosts local rider confidence and mental edge</strong>, making this a pivotal opportunity for any Netherlands-based competitors to capitalize on crowd support and familiar track conditions."
+      },
+      {
+        "h": "Mid-Season Championship Momentum Shift",
+        "b": "As a mid-June fixture, Zandvoort serves as <strong>a critical juncture for title contenders to gain or lose ground</strong> before the summer break, with tire management and weather unpredictability adding layers of complexity to championship strategy."
+      }
+    ]
+  },
+  {
     "id": "bsb-r3-knockhill-2027",
     "sport": "moto",
     "entityType": "championship",
@@ -12821,7 +12854,7 @@
     "date": "2027-06-20",
     "dateStart": "2027-06-18",
     "dateEnd": "2027-06-20",
-    "location": "Knockhill, Fife, United Kingdom",
+    "location": "Knockhill, Dunfermline, United Kingdom",
     "status": "scheduled",
     "classes": [
       "Superbike",
@@ -12872,6 +12905,38 @@
       {
         "h": "Third Round Defines Championship Trajectory",
         "b": "With only three rounds completed, Round 3 is still early enough for <strong>a significant points swing to reshape title contention</strong>, yet late enough that consistent performers will begin to separate themselves from struggling teams. This is where championship pretenders reveal themselves as genuine threats."
+      }
+    ]
+  },
+  {
+    "id": "wsbk-emilia-romagna-round-2027",
+    "sport": "moto",
+    "entityType": "championship",
+    "series": "World Superbike Championship (WSBK)",
+    "icon": "🏍️",
+    "title": "Emilia-Romagna Round - WorldSBK 2027",
+    "date": "2027-06-20",
+    "dateStart": "2027-06-18",
+    "dateEnd": "2027-06-20",
+    "location": "Misano Circuit Sic 58, Misano, Italy",
+    "status": "scheduled",
+    "classes": [
+      "WorldSBK",
+      "WorldSSP",
+      "WorldSSP300"
+    ],
+    "points": [
+      {
+        "h": "Home turf advantage shifts momentum",
+        "b": "Misano's tight, technical layout heavily favors riders with intimate track knowledge, giving Italian manufacturers Ducati and their satellite teams a <strong>significant championship momentum opportunity</strong> heading into the summer break."
+      },
+      {
+        "h": "Weather unpredictability tests tire strategy",
+        "b": "June conditions at the Adriatic coast create volatile weather patterns that can swing session outcomes drastically, forcing teams to <strong>gamble on tire compounds</strong> that may become obsolete within hours of practice."
+      },
+      {
+        "h": "Mid-season form reveals true contenders",
+        "b": "By round five, bike development philosophies and rider consistency patterns emerge clearly, making Misano a <strong>litmus test for championship legitimacy</strong> that separates pretenders from genuine title contenders in the battle for supremacy."
       }
     ]
   },
