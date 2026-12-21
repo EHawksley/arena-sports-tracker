@@ -9790,7 +9790,7 @@
     "date": "2027-02-21",
     "dateStart": "2027-02-19",
     "dateEnd": "2027-02-21",
-    "location": "Phillip Island Gran Prix Circuit, Phillip Island, Australia",
+    "location": "Phillip Island Gran Prix Circuit, Victoria, Australia",
     "status": "scheduled",
     "classes": [
       "WorldSBK",
@@ -10617,38 +10617,6 @@
     ]
   },
   {
-    "id": "mgp-mandalika-gp-2027",
-    "sport": "moto",
-    "entityType": "championship",
-    "series": "MotoGP World Championship",
-    "icon": "🏍️",
-    "title": "Indonesian Grand Prix",
-    "date": "2027-03-14",
-    "dateStart": "2027-03-12",
-    "dateEnd": "2027-03-14",
-    "location": "Mandalika International Street Circuit, Lombok, Indonesia",
-    "status": "scheduled",
-    "classes": [
-      "MotoGP (Sprint + Race)",
-      "Moto2",
-      "Moto3"
-    ],
-    "points": [
-      {
-        "h": "Mandalika's Brutal Heat Challenge",
-        "b": "With afternoon temperatures soaring above 35°C on Lombok's street circuit, tire degradation becomes a critical variable that separates championship contenders from the rest. <strong>Thermal management will determine race strategy</strong> more than pure speed this March."
-      },
-      {
-        "h": "Street Circuit Demands Precision Braking",
-        "b": "Mandalika's tight corners and lack of run-off zones punish even minor mistakes, making this venue uniquely unforgiving compared to traditional road courses. <strong>Confidence in late-corner deceleration</strong> will separate the podium finishers from mid-field runners."
-      },
-      {
-        "h": "Asian Leg Momentum Shifts Titles",
-        "b": "As the second round of the season, Indonesia serves as the first genuine test of winter development work and bike reliability for all manufacturers. <strong>Early season points gained here</strong> can establish psychological dominance heading into the European stretch."
-      }
-    ]
-  },
-  {
     "id": "mgp-malaysian-gp-2027",
     "sport": "moto",
     "entityType": "championship",
@@ -10678,39 +10646,6 @@
       {
         "h": "Wet Weather Could Shuffle Pecking Order",
         "b": "March's monsoon season makes Sepang historically unpredictable, and <strong>wet-weather specialists with superior bike control</strong> could overturn the championship standings in a single dramatic race if conditions deteriorate from practice to Sunday."
-      }
-    ]
-  },
-  {
-    "id": "mgp-argentina-gp-2027",
-    "sport": "moto",
-    "entityType": "championship",
-    "series": "MotoGP World Championship",
-    "icon": "🏍️",
-    "title": "Argentina Grand Prix",
-    "date": "2027-03-14",
-    "dateStart": "2027-03-12",
-    "dateEnd": "2027-03-14",
-    "location": "Autódromo Termas de Río Hondo, Santiago del Estero, Argentina",
-    "status": "scheduled",
-    "classes": [
-      "MotoGP (Sprint + Race)",
-      "Moto2",
-      "Moto3",
-      "MotoE"
-    ],
-    "points": [
-      {
-        "h": "High altitude chaos awaits riders",
-        "b": "San Juan sits at 650 meters elevation, creating thinner air that reduces aerodynamic grip and forces teams into aggressive setup compromises. <strong>Braking zones become treacherous</strong> as bikes struggle for mechanical grip on what's already a technically demanding circuit."
-      },
-      {
-        "h": "Factory strategy splits on tire selection",
-        "b": "The abrasive asphalt and extreme temperature swings between day and night sessions at Villicum have historically punished tire choices—expect manufacturers to diverge sharply on compound strategies. <strong>Conservative teams risk losing pace while aggressive choices gamble on catastrophic wear mid-race.</strong>"
-      },
-      {
-        "h": "South American crowd fuels unpredictable outcomes",
-        "b": "Argentina's passionate fanbase and the circuit's unique characteristics have historically produced shock results that defy championship standings and pre-race expectations. <strong>Underdog performances thrive here</strong> more than at any European venue, making it impossible to predict grid position from recent form alone."
       }
     ]
   },
@@ -10804,6 +10739,38 @@
       {
         "h": "Ivins Course Favors Strategic Approach",
         "b": "Black Desert rewards players who understand <strong>risk-reward management over raw power</strong>, with multiple risk-off options available on nearly every hole. The layout's unique design means that confidence and course knowledge will separate the eventual champion from the field."
+      }
+    ]
+  },
+  {
+    "id": "mgp-mandalika-gp-2027",
+    "sport": "moto",
+    "entityType": "championship",
+    "series": "MotoGP World Championship",
+    "icon": "🏍️",
+    "title": "Indonesian Grand Prix",
+    "date": "2027-03-21",
+    "dateStart": "2027-03-19",
+    "dateEnd": "2027-03-21",
+    "location": "Mandalika International Street Circuit, Lombok, Indonesia",
+    "status": "scheduled",
+    "classes": [
+      "MotoGP (Sprint + Race)",
+      "Moto2",
+      "Moto3"
+    ],
+    "points": [
+      {
+        "h": "Mandalika's Brutal Heat Challenge",
+        "b": "With afternoon temperatures soaring above 35°C on Lombok's street circuit, tire degradation becomes a critical variable that separates championship contenders from the rest. <strong>Thermal management will determine race strategy</strong> more than pure speed this March."
+      },
+      {
+        "h": "Street Circuit Demands Precision Braking",
+        "b": "Mandalika's tight corners and lack of run-off zones punish even minor mistakes, making this venue uniquely unforgiving compared to traditional road courses. <strong>Confidence in late-corner deceleration</strong> will separate the podium finishers from mid-field runners."
+      },
+      {
+        "h": "Asian Leg Momentum Shifts Titles",
+        "b": "As the second round of the season, Indonesia serves as the first genuine test of winter development work and bike reliability for all manufacturers. <strong>Early season points gained here</strong> can establish psychological dominance heading into the European stretch."
       }
     ]
   },
@@ -10937,6 +10904,39 @@
       {
         "h": "Consistency Over Raw Pace Here",
         "b": "Unlike power-dependent circuits, Portimão rewards <strong>smooth corner entry and mid-corner precision over brute horsepower</strong>, favoring technical riders who can maintain confidence through the bumpy Turns 5-7 complex. Expect the championship contenders with proven wet-weather adaptability to headline Sunday's battle, as this venue's racing rarely produces dominant performances."
+      }
+    ]
+  },
+  {
+    "id": "ufc-bjj-3",
+    "sport": "bjj",
+    "entityType": "championship",
+    "series": "UFC BJJ",
+    "icon": "🥋",
+    "title": "UFC BJJ 3",
+    "date": "2027-03-20",
+    "dateStart": "2027-03-20",
+    "dateEnd": "2027-03-20",
+    "location": "Las Vegas, Nevada, USA",
+    "status": "scheduled",
+    "classes": [
+      "Bantamweight",
+      "Lightweight",
+      "Middleweight",
+      "Featherweight"
+    ],
+    "points": [
+      {
+        "h": "Vegas spotlight on pure grappling",
+        "b": "UFC BJJ 3 brings submission-only action to Sin City's premier combat venue, marking the third installment of a series designed to showcase <strong>technical Brazilian Jiu-Jitsu without MMA's striking component</strong>. This dedicated format continues gaining mainstream traction as fans and fighters embrace the strategic depth of pure grappling."
+      },
+      {
+        "h": "Elite roster testing submission hierarchy",
+        "b": "The January 2027 card will feature competitors operating under <strong>submission-only rulesets that reward positional dominance and finishing techniques</strong> over points, creating pressure situations where even world-class grapplers face different strategic calculations than traditional BJJ tournaments. Expect explosive pace and higher finishing rates throughout the event."
+      },
+      {
+        "h": "Building UFC's grappling brand momentum",
+        "b": "UFC BJJ's Las Vegas placement signals <strong>the organization's investment in standalone grappling events as a distinct product category</strong>, separate from their mixed martial arts operations. This positioning could reshape how combat sports fans consume technical grappling content and establish a new revenue stream for the promotion."
       }
     ]
   },
@@ -11102,39 +11102,6 @@
     ]
   },
   {
-    "id": "ufc-bjj-3",
-    "sport": "bjj",
-    "entityType": "championship",
-    "series": "UFC BJJ",
-    "icon": "🥋",
-    "title": "UFC BJJ 3",
-    "date": "2027-03-27",
-    "dateStart": "2027-03-27",
-    "dateEnd": "2027-03-27",
-    "location": "Las Vegas, Nevada, USA",
-    "status": "scheduled",
-    "classes": [
-      "Bantamweight",
-      "Lightweight",
-      "Middleweight",
-      "Featherweight"
-    ],
-    "points": [
-      {
-        "h": "Vegas spotlight on pure grappling",
-        "b": "UFC BJJ 3 brings submission-only action to Sin City's premier combat venue, marking the third installment of a series designed to showcase <strong>technical Brazilian Jiu-Jitsu without MMA's striking component</strong>. This dedicated format continues gaining mainstream traction as fans and fighters embrace the strategic depth of pure grappling."
-      },
-      {
-        "h": "Elite roster testing submission hierarchy",
-        "b": "The January 2027 card will feature competitors operating under <strong>submission-only rulesets that reward positional dominance and finishing techniques</strong> over points, creating pressure situations where even world-class grapplers face different strategic calculations than traditional BJJ tournaments. Expect explosive pace and higher finishing rates throughout the event."
-      },
-      {
-        "h": "Building UFC's grappling brand momentum",
-        "b": "UFC BJJ's Las Vegas placement signals <strong>the organization's investment in standalone grappling events as a distinct product category</strong>, separate from their mixed martial arts operations. This positioning could reshape how combat sports fans consume technical grappling content and establish a new revenue stream for the promotion."
-      }
-    ]
-  },
-  {
     "id": "pga-texas-open-2027",
     "sport": "golf",
     "entityType": "championship",
@@ -11193,6 +11160,39 @@
       {
         "h": "Defending Champion's Pressure to Repeat",
         "b": "Back-to-back wins at San Antonio are exceedingly rare in modern PGA Tour history, so <strong>defending champion motivation and course familiarity</strong> could either fuel a dominant performance or invite psychological pressure."
+      }
+    ]
+  },
+  {
+    "id": "mgp-argentina-gp-2027",
+    "sport": "moto",
+    "entityType": "championship",
+    "series": "MotoGP World Championship",
+    "icon": "🏍️",
+    "title": "Argentina Grand Prix",
+    "date": "2027-04-04",
+    "dateStart": "2027-04-02",
+    "dateEnd": "2027-04-04",
+    "location": "Autódromo José María Bustelo, Termas de Río Hondo, Argentina",
+    "status": "scheduled",
+    "classes": [
+      "MotoGP (Sprint + Race)",
+      "Moto2",
+      "Moto3",
+      "MotoE"
+    ],
+    "points": [
+      {
+        "h": "High altitude chaos awaits riders",
+        "b": "San Juan sits at 650 meters elevation, creating thinner air that reduces aerodynamic grip and forces teams into aggressive setup compromises. <strong>Braking zones become treacherous</strong> as bikes struggle for mechanical grip on what's already a technically demanding circuit."
+      },
+      {
+        "h": "Factory strategy splits on tire selection",
+        "b": "The abrasive asphalt and extreme temperature swings between day and night sessions at Villicum have historically punished tire choices—expect manufacturers to diverge sharply on compound strategies. <strong>Conservative teams risk losing pace while aggressive choices gamble on catastrophic wear mid-race.</strong>"
+      },
+      {
+        "h": "South American crowd fuels unpredictable outcomes",
+        "b": "Argentina's passionate fanbase and the circuit's unique characteristics have historically produced shock results that defy championship standings and pre-race expectations. <strong>Underdog performances thrive here</strong> more than at any European venue, making it impossible to predict grid position from recent form alone."
       }
     ]
   },
@@ -11627,7 +11627,7 @@
     "date": "2027-04-18",
     "dateStart": "2027-04-16",
     "dateEnd": "2027-04-18",
-    "location": "Circuit of the Americas, Austin, Texas, USA",
+    "location": "Circuit of The Americas, Austin, USA",
     "status": "scheduled",
     "classes": [
       "MotoGP (Sprint + Race)",
@@ -11678,6 +11678,39 @@
       {
         "h": "Dutch Circuit Rewards Rhythm Riders",
         "b": "Unlike technical tracks, Assen punishes setup mistakes severely through its fast corners—<strong>smooth mid-corner acceleration becomes non-negotiable</strong>, which could neutralize riders relying on explosive corner-exit power and favor those with superior bike control consistency."
+      }
+    ]
+  },
+  {
+    "id": "ufc-bjj-4",
+    "sport": "bjj",
+    "entityType": "championship",
+    "series": "UFC BJJ",
+    "icon": "🥋",
+    "title": "UFC BJJ 4",
+    "date": "2027-04-17",
+    "dateStart": "2027-04-17",
+    "dateEnd": "2027-04-17",
+    "location": "Las Vegas, Nevada, USA",
+    "status": "scheduled",
+    "classes": [
+      "Bantamweight",
+      "Featherweight",
+      "Lightweight",
+      "Middleweight"
+    ],
+    "points": [
+      {
+        "h": "Vegas hosting elite grappling showcase",
+        "b": "Las Vegas has become the epicenter for combat sports, and UFC BJJ 4 continues this trend by bringing <strong>pure submission wrestling to Sin City's premier venues</strong>. The desert location ensures maximum exposure for a sport rapidly gaining mainstream recognition."
+      },
+      {
+        "h": "Fourth installment builds crucial momentum",
+        "b": "With three successful events behind it, UFC BJJ 4 represents <strong>the critical inflection point where the series transitions from novelty to institutional legitimacy</strong>. This iteration will determine whether UFC can establish BJJ as a permanent pillar of their combat sports portfolio."
+      },
+      {
+        "h": "December timing targets holiday audiences",
+        "b": "The late-year December 19 date strategically positions UFC BJJ 4 to <strong>capture viewers seeking premium content during the competitive holiday sports calendar</strong>. This timing also allows the promotion to build off holiday promotional momentum from other combat sports events."
       }
     ]
   },
@@ -11947,7 +11980,7 @@
     "date": "2027-05-02",
     "dateStart": "2027-04-30",
     "dateEnd": "2027-05-02",
-    "location": "Circuit de Barcelona-Catalunya, Barcelona, Spain",
+    "location": "Circuito de Jerez, Jerez, Spain",
     "status": "scheduled",
     "classes": [
       "MotoGP (Sprint + Race)",
@@ -11967,39 +12000,6 @@
       {
         "h": "European Swing Momentum Builder",
         "b": "<strong>Barcelona kicks off the European portion of the calendar</strong>, making this weekend's result a critical springboard for teams heading into summer races where European-based riders traditionally gain track advantage. Winning here establishes rhythm and confidence heading into back-to-back continental events."
-      }
-    ]
-  },
-  {
-    "id": "ufc-bjj-4",
-    "sport": "bjj",
-    "entityType": "championship",
-    "series": "UFC BJJ",
-    "icon": "🥋",
-    "title": "UFC BJJ 4",
-    "date": "2027-05-01",
-    "dateStart": "2027-05-01",
-    "dateEnd": "2027-05-01",
-    "location": "Las Vegas, Nevada, USA",
-    "status": "scheduled",
-    "classes": [
-      "Bantamweight",
-      "Featherweight",
-      "Lightweight",
-      "Middleweight"
-    ],
-    "points": [
-      {
-        "h": "Vegas hosting elite grappling showcase",
-        "b": "Las Vegas has become the epicenter for combat sports, and UFC BJJ 4 continues this trend by bringing <strong>pure submission wrestling to Sin City's premier venues</strong>. The desert location ensures maximum exposure for a sport rapidly gaining mainstream recognition."
-      },
-      {
-        "h": "Fourth installment builds crucial momentum",
-        "b": "With three successful events behind it, UFC BJJ 4 represents <strong>the critical inflection point where the series transitions from novelty to institutional legitimacy</strong>. This iteration will determine whether UFC can establish BJJ as a permanent pillar of their combat sports portfolio."
-      },
-      {
-        "h": "December timing targets holiday audiences",
-        "b": "The late-year December 19 date strategically positions UFC BJJ 4 to <strong>capture viewers seeking premium content during the competitive holiday sports calendar</strong>. This timing also allows the promotion to build off holiday promotional momentum from other combat sports events."
       }
     ]
   },
@@ -12260,6 +12260,39 @@
     ]
   },
   {
+    "id": "ufc-bjj-5",
+    "sport": "bjj",
+    "entityType": "championship",
+    "series": "UFC BJJ",
+    "icon": "🥋",
+    "title": "UFC BJJ 5",
+    "date": "2027-05-15",
+    "dateStart": "2027-05-15",
+    "dateEnd": "2027-05-15",
+    "location": "Las Vegas, Nevada, USA",
+    "status": "scheduled",
+    "classes": [
+      "Bantamweight",
+      "Featherweight",
+      "Lightweight",
+      "Middleweight"
+    ],
+    "points": [
+      {
+        "h": "Las Vegas legitimizes grappling",
+        "b": "UFC bringing its BJJ series to the iconic Vegas venue signals major mainstream crossover for submission grappling. <strong>This isn't a niche event anymore</strong>—it's a statement that pure jiu-jitsu belongs on the same stages as MMA's biggest spectacles."
+      },
+      {
+        "h": "Fifth installment momentum matters",
+        "b": "By UFC BJJ 5, the series has built sustainable fan interest and roster depth that the inaugural events couldn't match. <strong>Established storylines and recognizable grapplers</strong> now compete instead of unknowns, creating genuine narrative weight for headline matchups."
+      },
+      {
+        "h": "January timing favors pure technique",
+        "b": "Post-holiday January events traditionally attract less casual crossover traffic, meaning the audience is specifically there for technical grappling excellence. <strong>This filters for hardcore BJJ enthusiasts</strong> who appreciate nuanced positional battles over flash, elevating the quality of discourse around performances."
+      }
+    ]
+  },
+  {
     "id": "wsbk-aragon-round-2027",
     "sport": "moto",
     "entityType": "championship",
@@ -12301,7 +12334,7 @@
     "date": "2027-05-23",
     "dateStart": "2027-05-21",
     "dateEnd": "2027-05-23",
-    "location": "MotorLand Aragon, Aragón, Spain",
+    "location": "MotorLand Aragon, Alcañiz, Spain",
     "status": "scheduled",
     "classes": [
       "WorldSBK",
@@ -12461,7 +12494,7 @@
     "date": "2027-05-30",
     "dateStart": "2027-05-28",
     "dateEnd": "2027-05-30",
-    "location": "Autodromo Nazionale di Monza, Monza, Italy",
+    "location": "Mugello Circuit, Mugello, Italy",
     "status": "scheduled",
     "classes": [
       "MotoGP (Sprint + Race)",
@@ -12747,39 +12780,6 @@
     ]
   },
   {
-    "id": "ufc-bjj-5",
-    "sport": "bjj",
-    "entityType": "championship",
-    "series": "UFC BJJ",
-    "icon": "🥋",
-    "title": "UFC BJJ 5",
-    "date": "2027-06-05",
-    "dateStart": "2027-06-05",
-    "dateEnd": "2027-06-05",
-    "location": "Las Vegas, Nevada, USA",
-    "status": "scheduled",
-    "classes": [
-      "Bantamweight",
-      "Featherweight",
-      "Lightweight",
-      "Middleweight"
-    ],
-    "points": [
-      {
-        "h": "Las Vegas legitimizes grappling",
-        "b": "UFC bringing its BJJ series to the iconic Vegas venue signals major mainstream crossover for submission grappling. <strong>This isn't a niche event anymore</strong>—it's a statement that pure jiu-jitsu belongs on the same stages as MMA's biggest spectacles."
-      },
-      {
-        "h": "Fifth installment momentum matters",
-        "b": "By UFC BJJ 5, the series has built sustainable fan interest and roster depth that the inaugural events couldn't match. <strong>Established storylines and recognizable grapplers</strong> now compete instead of unknowns, creating genuine narrative weight for headline matchups."
-      },
-      {
-        "h": "January timing favors pure technique",
-        "b": "Post-holiday January events traditionally attract less casual crossover traffic, meaning the audience is specifically there for technical grappling excellence. <strong>This filters for hardcore BJJ enthusiasts</strong> who appreciate nuanced positional battles over flash, elevating the quality of discourse around performances."
-      }
-    ]
-  },
-  {
     "id": "mgp-german-gp-2027",
     "sport": "moto",
     "entityType": "championship",
@@ -12937,6 +12937,38 @@
       {
         "h": "Mid-season form reveals true contenders",
         "b": "By round five, bike development philosophies and rider consistency patterns emerge clearly, making Misano a <strong>litmus test for championship legitimacy</strong> that separates pretenders from genuine title contenders in the battle for supremacy."
+      }
+    ]
+  },
+  {
+    "id": "wsbk-emilia-romagna-gp-2027",
+    "sport": "moto",
+    "entityType": "championship",
+    "series": "World Superbike Championship (WSBK)",
+    "icon": "🏍️",
+    "title": "Emilia-Romagna Round - Misano",
+    "date": "2027-06-20",
+    "dateStart": "2027-06-18",
+    "dateEnd": "2027-06-20",
+    "location": "Misano Circuit Sic 58, Misano Adriatico, Italy",
+    "status": "scheduled",
+    "classes": [
+      "WorldSBK",
+      "WorldSSP",
+      "WorldSSP300"
+    ],
+    "points": [
+      {
+        "h": "Ducati's Home Track Dominance Test",
+        "b": "Misano represents the ultimate proving ground for Ducati's factory efforts, as the Italian manufacturer will face <strong>intense pressure to deliver podiums on home soil</strong> with their fanbase filling the grandstands. The Panigale V4's raw power suits this flowing circuit, but consistency over two races could define the championship trajectory for 2027."
+      },
+      {
+        "h": "Weather Variability Threatens Race Strategy",
+        "b": "The Adriatic coast's notorious June unpredictability means <strong>tire strategy could shift dramatically between Superpole and race day</strong>, potentially neutralizing setup advantages accumulated in practice. Teams banking on specific weather conditions risk catastrophic strategy calls if sudden rain or temperature swings force mid-race adjustments."
+      },
+      {
+        "h": "British Contingent Chases Injury Comeback",
+        "b": "British riders will be scrutinized for their race fitness and mental resilience as multiple UK-based competitors navigate recent injury comebacks at this physically demanding circuit. <strong>Confidence building at home is crucial before the European summer grind</strong>, making Misano a pivotal moment for establishing championship momentum or falling further behind."
       }
     ]
   },
