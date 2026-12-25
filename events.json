@@ -8494,17 +8494,17 @@
             "FS1",
             "ESPN+"
           ],
-          "note": "Live coverage of the Valencia Grand Prix finale"
+          "note": "Live coverage of the season finale"
         },
         {
           "name": "Moto2 Race",
           "day": "Sunday",
-          "time_mt": "4:20 AM MT",
+          "time_mt": "4:30 AM MT",
           "channels": [
             "FS1",
             "ESPN+"
           ],
-          "note": "Moto2 class race"
+          "note": "Precedes MotoGP race"
         },
         {
           "name": "Moto3 Race",
@@ -8514,10 +8514,10 @@
             "FS1",
             "ESPN+"
           ],
-          "note": "Moto3 class race"
+          "note": "Opening race of the day"
         }
       ],
-      "watch_note": "MotoGP Valencia Grand Prix airs live on FS1 and ESPN+ Sunday morning in Mountain Time, with early morning start times due to the European timezone difference."
+      "watch_note": "The Valencia Grand Prix airs live on FS1 and ESPN+ Sunday morning in the US, with early start times due to the European time zone."
     }
   },
   {
@@ -8891,6 +8891,36 @@
       {
         "h": "Vegas Timing Favors the Aggressor",
         "b": "Both fighters thrive under pressure, but the UFC Fight Night format at the Apex typically rewards explosive, volume-based output over patience. <strong>The fighter who dictates pace in rounds two and three</strong> will likely secure the judges' scorecards on this particular card."
+      }
+    ]
+  },
+  {
+    "id": "ufc-fight-night-brady-bonfim-2027",
+    "sport": "ufc",
+    "entityType": "championship",
+    "series": "UFC",
+    "icon": "🥊",
+    "title": "UFC Fight Night: Brady vs. Bonfim",
+    "date": "2027-01-23",
+    "dateStart": "2027-01-23",
+    "dateEnd": "2027-01-23",
+    "location": "Las Vegas, USA",
+    "status": "scheduled",
+    "classes": [
+      "Main Card"
+    ],
+    "points": [
+      {
+        "h": "Brady's striking evolves in Vegas",
+        "b": "Brady enters this fight with significantly refined striking mechanics, particularly in the clinch where opponents have historically exploited gaps in his defense. <strong>His ability to control distance and implement leg kicks</strong> will be critical against Bonfim's aggressive forward pressure."
+      },
+      {
+        "h": "Bonfim's cardio tested over distance",
+        "b": "Bonfim's high-volume fighting style has shown vulnerabilities in extended fights, with notable drops in output by round three in his last two outings. <strong>Brady's experience grinding through championship rounds</strong> could prove decisive if he survives the early assault."
+      },
+      {
+        "h": "Submission defense determines fight outcome",
+        "b": "Both fighters have demonstrated submission prowess, but Bonfim's relentless ground pressure and 65% takedown accuracy create a dangerous grappling dynamic. <strong>Brady's ability to prevent or escape back control situations</strong> will likely determine whether this fight stays in his favorable striking range."
       }
     ]
   },
@@ -10083,39 +10113,6 @@
     ]
   },
   {
-    "id": "mgp-australian-gp-2027",
-    "sport": "moto",
-    "entityType": "championship",
-    "series": "MotoGP World Championship",
-    "icon": "🏍️",
-    "title": "Australian Grand Prix",
-    "date": "2027-02-28",
-    "dateStart": "2027-02-26",
-    "dateEnd": "2027-02-28",
-    "location": "Phillip Island Grand Prix Circuit, Phillip Island, Australia",
-    "status": "scheduled",
-    "classes": [
-      "MotoGP (Sprint + Race)",
-      "Moto2",
-      "Moto3",
-      "MotoE"
-    ],
-    "points": [
-      {
-        "h": "Phillip Island's brutal wind challenge",
-        "b": "The notorious coastal conditions at Phillip Island will punish any setup imbalance, making tire management and <strong>rider adaptability in changing gusts</strong> the difference between podium and crash. Expect aggressive strategy calls as teams gamble on fuel and tire life in unpredictable wind windows."
-      },
-      {
-        "h": "Early season form stakes high",
-        "b": "February racing reveals which teams nailed winter development, and <strong>Phillip Island's demanding corners expose chassis weaknesses</strong> that summer upgrades can't mask. Whoever leads the championship after round two establishes momentum and mental advantage in a 20-race sprint."
-      },
-      {
-        "h": "Wet weather could flip grid order",
-        "b": "Melbourne's fickle summer weather means dry qualifying might mean nothing if rain arrives for Sunday's race, letting <strong>adaptable riders and conservative setups capitalize</strong> on grid chaos. The team that practices wet conditions most during Friday sessions could steal an unexpected podium."
-      }
-    ]
-  },
-  {
     "id": "pga-citrix-classic-2027",
     "sport": "golf",
     "entityType": "championship",
@@ -10205,6 +10202,39 @@
       {
         "h": "International Field Navigates Spring Conditions",
         "b": "Playing in Japan during early March means <strong>soft greens and unpredictable wind</strong> patterns off the Pacific, requiring players to adjust their approach shots and reading strategies compared to typical U.S. Tour venues."
+      }
+    ]
+  },
+  {
+    "id": "mgp-australian-gp-2027",
+    "sport": "moto",
+    "entityType": "championship",
+    "series": "MotoGP World Championship",
+    "icon": "🏍️",
+    "title": "Australian Grand Prix",
+    "date": "2027-03-07",
+    "dateStart": "2027-03-05",
+    "dateEnd": "2027-03-07",
+    "location": "Phillip Island, Victoria, Australia",
+    "status": "scheduled",
+    "classes": [
+      "MotoGP (Sprint + Race)",
+      "Moto2",
+      "Moto3",
+      "MotoE"
+    ],
+    "points": [
+      {
+        "h": "Phillip Island's brutal wind challenge",
+        "b": "The notorious coastal conditions at Phillip Island will punish any setup imbalance, making tire management and <strong>rider adaptability in changing gusts</strong> the difference between podium and crash. Expect aggressive strategy calls as teams gamble on fuel and tire life in unpredictable wind windows."
+      },
+      {
+        "h": "Early season form stakes high",
+        "b": "February racing reveals which teams nailed winter development, and <strong>Phillip Island's demanding corners expose chassis weaknesses</strong> that summer upgrades can't mask. Whoever leads the championship after round two establishes momentum and mental advantage in a 20-race sprint."
+      },
+      {
+        "h": "Wet weather could flip grid order",
+        "b": "Melbourne's fickle summer weather means dry qualifying might mean nothing if rain arrives for Sunday's race, letting <strong>adaptable riders and conservative setups capitalize</strong> on grid chaos. The team that practices wet conditions most during Friday sessions could steal an unexpected podium."
       }
     ]
   },
@@ -10602,72 +10632,6 @@
     ]
   },
   {
-    "id": "mgp-malaysian-gp-2027",
-    "sport": "moto",
-    "entityType": "championship",
-    "series": "MotoGP World Championship",
-    "icon": "🏍️",
-    "title": "Malaysian Grand Prix",
-    "date": "2027-03-14",
-    "dateStart": "2027-03-12",
-    "dateEnd": "2027-03-14",
-    "location": "Sepang International Circuit, Kuala Lumpur, Malaysia",
-    "status": "scheduled",
-    "classes": [
-      "MotoGP (Sprint + Race)",
-      "Moto2",
-      "Moto3",
-      "MotoE"
-    ],
-    "points": [
-      {
-        "h": "Sepang's High-Speed Challenges Return",
-        "b": "The Malaysian circuit's notorious Turn 1 and demanding final sector will punish any setup mistakes, making <strong>tire degradation management</strong> the decisive factor in this heat and humidity. Teams running aggressive wing angles risk catastrophic crashes on the slippery asphalt."
-      },
-      {
-        "h": "Asian Riders Chase Home Advantage",
-        "b": "With factory support teams establishing deeper roots in Southeast Asia, local talent and regional manufacturers will be <strong>exceptionally motivated to perform</strong> at Sepang, potentially reshaping grid dynamics with familiar track knowledge and fan momentum."
-      },
-      {
-        "h": "Wet Weather Could Shuffle Pecking Order",
-        "b": "March's monsoon season makes Sepang historically unpredictable, and <strong>wet-weather specialists with superior bike control</strong> could overturn the championship standings in a single dramatic race if conditions deteriorate from practice to Sunday."
-      }
-    ]
-  },
-  {
-    "id": "mgp-japanese-gp-2027",
-    "sport": "moto",
-    "entityType": "championship",
-    "series": "MotoGP World Championship",
-    "icon": "🏍️",
-    "title": "Japanese Grand Prix",
-    "date": "2027-03-14",
-    "dateStart": "2027-03-12",
-    "dateEnd": "2027-03-14",
-    "location": "Twin Ring Motegi, Motegi, Japan",
-    "status": "scheduled",
-    "classes": [
-      "MotoGP (Sprint + Race)",
-      "Moto2",
-      "Moto3",
-      "MotoE"
-    ],
-    "points": [
-      {
-        "h": "Motegi's high-speed demands intensify",
-        "b": "Twin Ring Motegi's flowing layout and high corner speeds will severely test tire degradation strategies in 2027, where <strong>fuel consumption management</strong> becomes equally critical as outright pace over the 24-lap distance."
-      },
-      {
-        "h": "Honda's home circuit pressure mounts",
-        "b": "Racing at their doorstep in Japan, Honda factory riders face immense domestic expectations, but Motegi's technical nature means <strong>qualifying performance and Saturday momentum</strong> will likely determine who can convert home advantage into podium finishes."
-      },
-      {
-        "h": "Late-season championship implications crystallize",
-        "b": "As a March race in the 2027 calendar, this Motegi round serves as a critical early benchmark for title contenders to <strong>establish consistency and reliability</strong> before the season's decisive mid-to-late rounds emerge."
-      }
-    ]
-  },
-  {
     "id": "pga-players-championship-2027",
     "sport": "golf",
     "entityType": "championship",
@@ -10757,6 +10721,39 @@
       {
         "h": "Ivins Course Favors Strategic Approach",
         "b": "Black Desert rewards players who understand <strong>risk-reward management over raw power</strong>, with multiple risk-off options available on nearly every hole. The layout's unique design means that confidence and course knowledge will separate the eventual champion from the field."
+      }
+    ]
+  },
+  {
+    "id": "mgp-malaysian-gp-2027",
+    "sport": "moto",
+    "entityType": "championship",
+    "series": "MotoGP World Championship",
+    "icon": "🏍️",
+    "title": "Malaysian Grand Prix",
+    "date": "2027-03-21",
+    "dateStart": "2027-03-19",
+    "dateEnd": "2027-03-21",
+    "location": "Sepang International Circuit, Kuala Lumpur, Malaysia",
+    "status": "scheduled",
+    "classes": [
+      "MotoGP (Sprint + Race)",
+      "Moto2",
+      "Moto3",
+      "MotoE"
+    ],
+    "points": [
+      {
+        "h": "Sepang's High-Speed Challenges Return",
+        "b": "The Malaysian circuit's notorious Turn 1 and demanding final sector will punish any setup mistakes, making <strong>tire degradation management</strong> the decisive factor in this heat and humidity. Teams running aggressive wing angles risk catastrophic crashes on the slippery asphalt."
+      },
+      {
+        "h": "Asian Riders Chase Home Advantage",
+        "b": "With factory support teams establishing deeper roots in Southeast Asia, local talent and regional manufacturers will be <strong>exceptionally motivated to perform</strong> at Sepang, potentially reshaping grid dynamics with familiar track knowledge and fan momentum."
+      },
+      {
+        "h": "Wet Weather Could Shuffle Pecking Order",
+        "b": "March's monsoon season makes Sepang historically unpredictable, and <strong>wet-weather specialists with superior bike control</strong> could overturn the championship standings in a single dramatic race if conditions deteriorate from practice to Sunday."
       }
     ]
   },
@@ -10959,6 +10956,39 @@
     ]
   },
   {
+    "id": "ufc-bjj-3",
+    "sport": "bjj",
+    "entityType": "championship",
+    "series": "UFC BJJ",
+    "icon": "🥋",
+    "title": "UFC BJJ 3",
+    "date": "2027-03-20",
+    "dateStart": "2027-03-20",
+    "dateEnd": "2027-03-20",
+    "location": "Las Vegas, Nevada, USA",
+    "status": "scheduled",
+    "classes": [
+      "Bantamweight",
+      "Lightweight",
+      "Middleweight",
+      "Featherweight"
+    ],
+    "points": [
+      {
+        "h": "Vegas spotlight on pure grappling",
+        "b": "UFC BJJ 3 brings submission-only action to Sin City's premier combat venue, marking the third installment of a series designed to showcase <strong>technical Brazilian Jiu-Jitsu without MMA's striking component</strong>. This dedicated format continues gaining mainstream traction as fans and fighters embrace the strategic depth of pure grappling."
+      },
+      {
+        "h": "Elite roster testing submission hierarchy",
+        "b": "The January 2027 card will feature competitors operating under <strong>submission-only rulesets that reward positional dominance and finishing techniques</strong> over points, creating pressure situations where even world-class grapplers face different strategic calculations than traditional BJJ tournaments. Expect explosive pace and higher finishing rates throughout the event."
+      },
+      {
+        "h": "Building UFC's grappling brand momentum",
+        "b": "UFC BJJ's Las Vegas placement signals <strong>the organization's investment in standalone grappling events as a distinct product category</strong>, separate from their mixed martial arts operations. This positioning could reshape how combat sports fans consume technical grappling content and establish a new revenue stream for the promotion."
+      }
+    ]
+  },
+  {
     "id": "pga-world-golf-championship-dell-2027",
     "sport": "golf",
     "entityType": "championship",
@@ -11054,39 +11084,6 @@
     ]
   },
   {
-    "id": "ufc-bjj-3",
-    "sport": "bjj",
-    "entityType": "championship",
-    "series": "UFC BJJ",
-    "icon": "🥋",
-    "title": "UFC BJJ 3",
-    "date": "2027-03-27",
-    "dateStart": "2027-03-27",
-    "dateEnd": "2027-03-27",
-    "location": "Las Vegas, Nevada, USA",
-    "status": "scheduled",
-    "classes": [
-      "Bantamweight",
-      "Lightweight",
-      "Middleweight",
-      "Featherweight"
-    ],
-    "points": [
-      {
-        "h": "Vegas spotlight on pure grappling",
-        "b": "UFC BJJ 3 brings submission-only action to Sin City's premier combat venue, marking the third installment of a series designed to showcase <strong>technical Brazilian Jiu-Jitsu without MMA's striking component</strong>. This dedicated format continues gaining mainstream traction as fans and fighters embrace the strategic depth of pure grappling."
-      },
-      {
-        "h": "Elite roster testing submission hierarchy",
-        "b": "The January 2027 card will feature competitors operating under <strong>submission-only rulesets that reward positional dominance and finishing techniques</strong> over points, creating pressure situations where even world-class grapplers face different strategic calculations than traditional BJJ tournaments. Expect explosive pace and higher finishing rates throughout the event."
-      },
-      {
-        "h": "Building UFC's grappling brand momentum",
-        "b": "UFC BJJ's Las Vegas placement signals <strong>the organization's investment in standalone grappling events as a distinct product category</strong>, separate from their mixed martial arts operations. This positioning could reshape how combat sports fans consume technical grappling content and establish a new revenue stream for the promotion."
-      }
-    ]
-  },
-  {
     "id": "pga-texas-open-2027",
     "sport": "golf",
     "entityType": "championship",
@@ -11145,6 +11142,39 @@
       {
         "h": "Defending Champion's Pressure to Repeat",
         "b": "Back-to-back wins at San Antonio are exceedingly rare in modern PGA Tour history, so <strong>defending champion motivation and course familiarity</strong> could either fuel a dominant performance or invite psychological pressure."
+      }
+    ]
+  },
+  {
+    "id": "mgp-japanese-gp-2027",
+    "sport": "moto",
+    "entityType": "championship",
+    "series": "MotoGP World Championship",
+    "icon": "🏍️",
+    "title": "Japanese Grand Prix",
+    "date": "2027-04-04",
+    "dateStart": "2027-04-02",
+    "dateEnd": "2027-04-04",
+    "location": "Twin Ring Motegi, Motegi, Japan",
+    "status": "scheduled",
+    "classes": [
+      "MotoGP (Sprint + Race)",
+      "Moto2",
+      "Moto3",
+      "MotoE"
+    ],
+    "points": [
+      {
+        "h": "Motegi's high-speed demands intensify",
+        "b": "Twin Ring Motegi's flowing layout and high corner speeds will severely test tire degradation strategies in 2027, where <strong>fuel consumption management</strong> becomes equally critical as outright pace over the 24-lap distance."
+      },
+      {
+        "h": "Honda's home circuit pressure mounts",
+        "b": "Racing at their doorstep in Japan, Honda factory riders face immense domestic expectations, but Motegi's technical nature means <strong>qualifying performance and Saturday momentum</strong> will likely determine who can convert home advantage into podium finishes."
+      },
+      {
+        "h": "Late-season championship implications crystallize",
+        "b": "As a March race in the 2027 calendar, this Motegi round serves as a critical early benchmark for title contenders to <strong>establish consistency and reliability</strong> before the season's decisive mid-to-late rounds emerge."
       }
     ]
   },
@@ -11512,7 +11542,7 @@
     "date": "2027-04-18",
     "dateStart": "2027-04-16",
     "dateEnd": "2027-04-18",
-    "location": "Circuit of the Americas, Austin, USA",
+    "location": "Circuit of The Americas, Austin, Texas, USA",
     "status": "scheduled",
     "classes": [
       "MotoGP (Sprint + Race)",
@@ -11696,6 +11726,39 @@
       {
         "h": "Dutch Circuit Rewards Rhythm Riders",
         "b": "Unlike technical tracks, Assen punishes setup mistakes severely through its fast corners—<strong>smooth mid-corner acceleration becomes non-negotiable</strong>, which could neutralize riders relying on explosive corner-exit power and favor those with superior bike control consistency."
+      }
+    ]
+  },
+  {
+    "id": "ufc-bjj-4",
+    "sport": "bjj",
+    "entityType": "championship",
+    "series": "UFC BJJ",
+    "icon": "🥋",
+    "title": "UFC BJJ 4",
+    "date": "2027-04-17",
+    "dateStart": "2027-04-17",
+    "dateEnd": "2027-04-17",
+    "location": "Las Vegas, Nevada, USA",
+    "status": "scheduled",
+    "classes": [
+      "Bantamweight",
+      "Featherweight",
+      "Lightweight",
+      "Middleweight"
+    ],
+    "points": [
+      {
+        "h": "Vegas hosting elite grappling showcase",
+        "b": "Las Vegas has become the epicenter for combat sports, and UFC BJJ 4 continues this trend by bringing <strong>pure submission wrestling to Sin City's premier venues</strong>. The desert location ensures maximum exposure for a sport rapidly gaining mainstream recognition."
+      },
+      {
+        "h": "Fourth installment builds crucial momentum",
+        "b": "With three successful events behind it, UFC BJJ 4 represents <strong>the critical inflection point where the series transitions from novelty to institutional legitimacy</strong>. This iteration will determine whether UFC can establish BJJ as a permanent pillar of their combat sports portfolio."
+      },
+      {
+        "h": "December timing targets holiday audiences",
+        "b": "The late-year December 19 date strategically positions UFC BJJ 4 to <strong>capture viewers seeking premium content during the competitive holiday sports calendar</strong>. This timing also allows the promotion to build off holiday promotional momentum from other combat sports events."
       }
     ]
   },
@@ -11894,39 +11957,6 @@
     ]
   },
   {
-    "id": "ufc-bjj-4",
-    "sport": "bjj",
-    "entityType": "championship",
-    "series": "UFC BJJ",
-    "icon": "🥋",
-    "title": "UFC BJJ 4",
-    "date": "2027-04-24",
-    "dateStart": "2027-04-24",
-    "dateEnd": "2027-04-24",
-    "location": "Las Vegas, Nevada, USA",
-    "status": "scheduled",
-    "classes": [
-      "Bantamweight",
-      "Featherweight",
-      "Lightweight",
-      "Middleweight"
-    ],
-    "points": [
-      {
-        "h": "Vegas hosting elite grappling showcase",
-        "b": "Las Vegas has become the epicenter for combat sports, and UFC BJJ 4 continues this trend by bringing <strong>pure submission wrestling to Sin City's premier venues</strong>. The desert location ensures maximum exposure for a sport rapidly gaining mainstream recognition."
-      },
-      {
-        "h": "Fourth installment builds crucial momentum",
-        "b": "With three successful events behind it, UFC BJJ 4 represents <strong>the critical inflection point where the series transitions from novelty to institutional legitimacy</strong>. This iteration will determine whether UFC can establish BJJ as a permanent pillar of their combat sports portfolio."
-      },
-      {
-        "h": "December timing targets holiday audiences",
-        "b": "The late-year December 19 date strategically positions UFC BJJ 4 to <strong>capture viewers seeking premium content during the competitive holiday sports calendar</strong>. This timing also allows the promotion to build off holiday promotional momentum from other combat sports events."
-      }
-    ]
-  },
-  {
     "id": "pga-houston-open-2027",
     "sport": "golf",
     "entityType": "championship",
@@ -11998,7 +12028,7 @@
     "date": "2027-05-02",
     "dateStart": "2027-04-30",
     "dateEnd": "2027-05-02",
-    "location": "Circuito de Jerez, Jerez de la Frontera, Spain",
+    "location": "Circuit de Barcelona-Catalunya, Barcelona, Spain",
     "status": "scheduled",
     "classes": [
       "MotoGP (Sprint + Race)",
@@ -12221,7 +12251,7 @@
     "date": "2027-05-16",
     "dateStart": "2027-05-14",
     "dateEnd": "2027-05-16",
-    "location": "Circuit Bugatti, Le Mans, France",
+    "location": "Le Mans, Le Mans, France",
     "status": "scheduled",
     "classes": [
       "MotoGP (Sprint + Race)",
@@ -12274,6 +12304,39 @@
       {
         "h": "Mid-Season Championship Positioning",
         "b": "By May, the championship hierarchy typically solidifies, making Le Mans a <strong>crucial momentum-shifting round</strong> where title contenders either consolidate leads or face critical damage to their championship hopes before the summer break."
+      }
+    ]
+  },
+  {
+    "id": "ufc-bjj-5",
+    "sport": "bjj",
+    "entityType": "championship",
+    "series": "UFC BJJ",
+    "icon": "🥋",
+    "title": "UFC BJJ 5",
+    "date": "2027-05-15",
+    "dateStart": "2027-05-15",
+    "dateEnd": "2027-05-15",
+    "location": "Las Vegas, Nevada, USA",
+    "status": "scheduled",
+    "classes": [
+      "Bantamweight",
+      "Featherweight",
+      "Lightweight",
+      "Middleweight"
+    ],
+    "points": [
+      {
+        "h": "Las Vegas legitimizes grappling",
+        "b": "UFC bringing its BJJ series to the iconic Vegas venue signals major mainstream crossover for submission grappling. <strong>This isn't a niche event anymore</strong>—it's a statement that pure jiu-jitsu belongs on the same stages as MMA's biggest spectacles."
+      },
+      {
+        "h": "Fifth installment momentum matters",
+        "b": "By UFC BJJ 5, the series has built sustainable fan interest and roster depth that the inaugural events couldn't match. <strong>Established storylines and recognizable grapplers</strong> now compete instead of unknowns, creating genuine narrative weight for headline matchups."
+      },
+      {
+        "h": "January timing favors pure technique",
+        "b": "Post-holiday January events traditionally attract less casual crossover traffic, meaning the audience is specifically there for technical grappling excellence. <strong>This filters for hardcore BJJ enthusiasts</strong> who appreciate nuanced positional battles over flash, elevating the quality of discourse around performances."
       }
     ]
   },
@@ -12511,7 +12574,7 @@
     "date": "2027-05-30",
     "dateStart": "2027-05-28",
     "dateEnd": "2027-05-30",
-    "location": "Autodromo Nazionale di Monza, Monza, Italy",
+    "location": "Autodromo Nazionale, Mugello, Italy",
     "status": "scheduled",
     "classes": [
       "MotoGP (Sprint + Race)",
@@ -12531,39 +12594,6 @@
       {
         "h": "Tyre degradation tests fuel management mastery",
         "b": "The relentless pace around Monza's 5.8km circuit means rear tire life becomes the hidden battleground, forcing riders to balance aggressive early lapping with conservation for the final stint. <strong>The winner will likely be whoever best interprets fuel load strategy versus tire preservation</strong>, as both factors operate on opposing timelines during this grueling 25-lap encounter."
-      }
-    ]
-  },
-  {
-    "id": "ufc-bjj-5",
-    "sport": "bjj",
-    "entityType": "championship",
-    "series": "UFC BJJ",
-    "icon": "🥋",
-    "title": "UFC BJJ 5",
-    "date": "2027-05-29",
-    "dateStart": "2027-05-29",
-    "dateEnd": "2027-05-29",
-    "location": "Las Vegas, Nevada, USA",
-    "status": "scheduled",
-    "classes": [
-      "Bantamweight",
-      "Featherweight",
-      "Lightweight",
-      "Middleweight"
-    ],
-    "points": [
-      {
-        "h": "Las Vegas legitimizes grappling",
-        "b": "UFC bringing its BJJ series to the iconic Vegas venue signals major mainstream crossover for submission grappling. <strong>This isn't a niche event anymore</strong>—it's a statement that pure jiu-jitsu belongs on the same stages as MMA's biggest spectacles."
-      },
-      {
-        "h": "Fifth installment momentum matters",
-        "b": "By UFC BJJ 5, the series has built sustainable fan interest and roster depth that the inaugural events couldn't match. <strong>Established storylines and recognizable grapplers</strong> now compete instead of unknowns, creating genuine narrative weight for headline matchups."
-      },
-      {
-        "h": "January timing favors pure technique",
-        "b": "Post-holiday January events traditionally attract less casual crossover traffic, meaning the audience is specifically there for technical grappling excellence. <strong>This filters for hardcore BJJ enthusiasts</strong> who appreciate nuanced positional battles over flash, elevating the quality of discourse around performances."
       }
     ]
   },
@@ -12765,39 +12795,6 @@
     ]
   },
   {
-    "id": "mgp-dutch-gp-2027",
-    "sport": "moto",
-    "entityType": "championship",
-    "series": "MotoGP World Championship",
-    "icon": "🏍️",
-    "title": "Dutch Grand Prix",
-    "date": "2027-06-06",
-    "dateStart": "2027-06-04",
-    "dateEnd": "2027-06-06",
-    "location": "Circuit Zandvoort, Zandvoort, Netherlands",
-    "status": "scheduled",
-    "classes": [
-      "MotoGP (Sprint + Race)",
-      "Moto2",
-      "Moto3",
-      "MotoE"
-    ],
-    "points": [
-      {
-        "h": "Zandvoort's High-Speed Challenge",
-        "b": "Circuit Zandvoort's flowing corners and minimal run-off areas demand <strong>aggressive corner speed and precision</strong>, favoring riders with exceptional bike control over raw power. The Dutch venue's unique layout with its banking and tight sections will expose any setup weaknesses immediately."
-      },
-      {
-        "h": "Home Advantage for Orange Army",
-        "b": "The passionate Dutch fanbase creates an electric atmosphere that <strong>historically boosts local rider confidence and mental edge</strong>, making this a pivotal opportunity for any Netherlands-based competitors to capitalize on crowd support and familiar track conditions."
-      },
-      {
-        "h": "Mid-Season Championship Momentum Shift",
-        "b": "As a mid-June fixture, Zandvoort serves as <strong>a critical juncture for title contenders to gain or lose ground</strong> before the summer break, with tire management and weather unpredictability adding layers of complexity to championship strategy."
-      }
-    ]
-  },
-  {
     "id": "mgp-catalonia-gp-2027",
     "sport": "moto",
     "entityType": "championship",
@@ -12827,6 +12824,39 @@
       {
         "h": "Home crowd pressure on Spanish riders",
         "b": "Local riders face unique mental pressure at Barcelona, where every qualifying tenth and race incident will be magnified by passionate Spanish fans, making <strong>mental composure as crucial as pure speed</strong> over the weekend."
+      }
+    ]
+  },
+  {
+    "id": "mgp-dutch-gp-2027",
+    "sport": "moto",
+    "entityType": "championship",
+    "series": "MotoGP World Championship",
+    "icon": "🏍️",
+    "title": "Dutch Grand Prix",
+    "date": "2027-06-20",
+    "dateStart": "2027-06-18",
+    "dateEnd": "2027-06-20",
+    "location": "Circuit Zandvoort, Zandvoort, Netherlands",
+    "status": "scheduled",
+    "classes": [
+      "MotoGP (Sprint + Race)",
+      "Moto2",
+      "Moto3",
+      "MotoE"
+    ],
+    "points": [
+      {
+        "h": "Zandvoort's High-Speed Challenge",
+        "b": "Circuit Zandvoort's flowing corners and minimal run-off areas demand <strong>aggressive corner speed and precision</strong>, favoring riders with exceptional bike control over raw power. The Dutch venue's unique layout with its banking and tight sections will expose any setup weaknesses immediately."
+      },
+      {
+        "h": "Home Advantage for Orange Army",
+        "b": "The passionate Dutch fanbase creates an electric atmosphere that <strong>historically boosts local rider confidence and mental edge</strong>, making this a pivotal opportunity for any Netherlands-based competitors to capitalize on crowd support and familiar track conditions."
+      },
+      {
+        "h": "Mid-Season Championship Momentum Shift",
+        "b": "As a mid-June fixture, Zandvoort serves as <strong>a critical juncture for title contenders to gain or lose ground</strong> before the summer break, with tire management and weather unpredictability adding layers of complexity to championship strategy."
       }
     ]
   },
