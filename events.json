@@ -9837,7 +9837,7 @@
     "date": "2027-02-21",
     "dateStart": "2027-02-19",
     "dateEnd": "2027-02-21",
-    "location": "Phillip Island Gran Prix Circuit, Phillip Island, Australia",
+    "location": "Phillip Island Gran Prix Circuit, Victoria, Australia",
     "status": "scheduled",
     "classes": [
       "WorldSBK",
@@ -10215,7 +10215,7 @@
     "date": "2027-03-07",
     "dateStart": "2027-03-05",
     "dateEnd": "2027-03-07",
-    "location": "Phillip Island, Victoria, Australia",
+    "location": "Phillip Island, Melbourne, Australia",
     "status": "scheduled",
     "classes": [
       "MotoGP (Sprint + Race)",
@@ -10632,6 +10632,39 @@
     ]
   },
   {
+    "id": "mgp-indonesian-gp-2027",
+    "sport": "moto",
+    "entityType": "championship",
+    "series": "MotoGP World Championship",
+    "icon": "🏍️",
+    "title": "Indonesian Grand Prix",
+    "date": "2027-03-14",
+    "dateStart": "2027-03-12",
+    "dateEnd": "2027-03-14",
+    "location": "Mandalika International Street Circuit, Lombok, Indonesia",
+    "status": "scheduled",
+    "classes": [
+      "MotoGP (Sprint + Race)",
+      "Moto2",
+      "Moto3",
+      "MotoE"
+    ],
+    "points": [
+      {
+        "h": "Mandalika's Street Circuit Demands",
+        "b": "The Lombok venue's unique combination of tight corners and long straights creates <strong>unpredictable tire degradation</strong> that will test whether grid position or tire strategy dominates the race outcome this April."
+      },
+      {
+        "h": "Asian Momentum Shifts Championship Narrative",
+        "b": "Racing in Indonesia positions this Grand Prix as a crucial mid-season battleground where <strong>local track familiarity becomes a potential advantage</strong> for any rider who tested extensively during the winter break."
+      },
+      {
+        "h": "Weather Volatility Complicates Setup Choices",
+        "b": "Mandalika's tropical climate means riders must prepare for <strong>sudden rain interruptions and grip fluctuations</strong> that could completely shuffle the grid order between practice sessions and race day, favoring adaptable teams."
+      }
+    ]
+  },
+  {
     "id": "pga-players-championship-2027",
     "sport": "golf",
     "entityType": "championship",
@@ -10919,39 +10952,6 @@
       {
         "h": "Consistency Over Raw Pace Here",
         "b": "Unlike power-dependent circuits, Portimão rewards <strong>smooth corner entry and mid-corner precision over brute horsepower</strong>, favoring technical riders who can maintain confidence through the bumpy Turns 5-7 complex. Expect the championship contenders with proven wet-weather adaptability to headline Sunday's battle, as this venue's racing rarely produces dominant performances."
-      }
-    ]
-  },
-  {
-    "id": "mgp-indonesian-gp-2027",
-    "sport": "moto",
-    "entityType": "championship",
-    "series": "MotoGP World Championship",
-    "icon": "🏍️",
-    "title": "Indonesian Grand Prix",
-    "date": "2027-03-21",
-    "dateStart": "2027-03-19",
-    "dateEnd": "2027-03-21",
-    "location": "Mandalika International Street Circuit, Lombok, Indonesia",
-    "status": "scheduled",
-    "classes": [
-      "MotoGP (Sprint + Race)",
-      "Moto2",
-      "Moto3",
-      "MotoE"
-    ],
-    "points": [
-      {
-        "h": "Mandalika's Street Circuit Demands",
-        "b": "The Lombok venue's unique combination of tight corners and long straights creates <strong>unpredictable tire degradation</strong> that will test whether grid position or tire strategy dominates the race outcome this April."
-      },
-      {
-        "h": "Asian Momentum Shifts Championship Narrative",
-        "b": "Racing in Indonesia positions this Grand Prix as a crucial mid-season battleground where <strong>local track familiarity becomes a potential advantage</strong> for any rider who tested extensively during the winter break."
-      },
-      {
-        "h": "Weather Volatility Complicates Setup Choices",
-        "b": "Mandalika's tropical climate means riders must prepare for <strong>sudden rain interruptions and grip fluctuations</strong> that could completely shuffle the grid order between practice sessions and race day, favoring adaptable teams."
       }
     ]
   },
@@ -11344,16 +11344,16 @@
     ]
   },
   {
-    "id": "mgp-argentina-gp-2027",
+    "id": "mgp-americas-gp-2027",
     "sport": "moto",
     "entityType": "championship",
     "series": "MotoGP World Championship",
     "icon": "🏍️",
-    "title": "Argentina Grand Prix",
+    "title": "Americas Grand Prix",
     "date": "2027-04-04",
     "dateStart": "2027-04-02",
     "dateEnd": "2027-04-04",
-    "location": "Autódromo Termas de Río Hondo, Santiago del Estero, Argentina",
+    "location": "Circuit of The Americas, Austin, USA",
     "status": "scheduled",
     "classes": [
       "MotoGP (Sprint + Race)",
@@ -11363,16 +11363,16 @@
     ],
     "points": [
       {
-        "h": "High altitude chaos awaits riders",
-        "b": "San Juan sits at 650 meters elevation, creating thinner air that reduces aerodynamic grip and forces teams into aggressive setup compromises. <strong>Braking zones become treacherous</strong> as bikes struggle for mechanical grip on what's already a technically demanding circuit."
+        "h": "Austin's High-Speed Elevation Challenge",
+        "b": "Circuit of the Americas sits at 823 feet above sea level, the highest MotoGP venue in the world, which <strong>significantly reduces aerodynamic downforce and engine power output</strong> compared to sea-level circuits. Teams running high-downforce setups elsewhere will need to completely recalibrate their strategies to manage the thinner air."
       },
       {
-        "h": "Factory strategy splits on tire selection",
-        "b": "The abrasive asphalt and extreme temperature swings between day and night sessions at Villicum have historically punished tire choices—expect manufacturers to diverge sharply on compound strategies. <strong>Conservative teams risk losing pace while aggressive choices gamble on catastrophic wear mid-race.</strong>"
+        "h": "Wet Weather Wildcard in April",
+        "b": "Spring thunderstorms frequently batter Austin in mid-April, and MotoGP's notoriously demanding Turn 1 becomes a lottery in wet conditions where even the smallest mistake triggers massive crashes. <strong>The unpredictable weather window could shuffle the championship order</strong> more dramatically than any dry-weather battle."
       },
       {
-        "h": "South American crowd fuels unpredictable outcomes",
-        "b": "Argentina's passionate fanbase and the circuit's unique characteristics have historically produced shock results that defy championship standings and pre-race expectations. <strong>Underdog performances thrive here</strong> more than at any European venue, making it impossible to predict grid position from recent form alone."
+        "h": "Factory Yamaha's Texas Redemption Arc",
+        "b": "After years of struggles, Yamaha has finally developed a competitive package, and the Americas circuit's fast, flowing corners perfectly suit their bike's newfound cornering prowess. <strong>This could be the first genuine challenge to Ducati's dominance</strong> we've seen all season on a track where raw speed and stability matter most."
       }
     ]
   },
@@ -11533,16 +11533,16 @@
     ]
   },
   {
-    "id": "mgp-americas-gp-2027",
+    "id": "mgp-argentina-gp-2027",
     "sport": "moto",
     "entityType": "championship",
     "series": "MotoGP World Championship",
     "icon": "🏍️",
-    "title": "Americas Grand Prix",
+    "title": "Argentina Grand Prix",
     "date": "2027-04-18",
     "dateStart": "2027-04-16",
     "dateEnd": "2027-04-18",
-    "location": "Circuit of The Americas, Austin, Texas, USA",
+    "location": "Termas de Río Hondo, Santiago del Estero, Argentina",
     "status": "scheduled",
     "classes": [
       "MotoGP (Sprint + Race)",
@@ -11552,16 +11552,16 @@
     ],
     "points": [
       {
-        "h": "Austin's High-Speed Elevation Challenge",
-        "b": "Circuit of the Americas sits at 823 feet above sea level, the highest MotoGP venue in the world, which <strong>significantly reduces aerodynamic downforce and engine power output</strong> compared to sea-level circuits. Teams running high-downforce setups elsewhere will need to completely recalibrate their strategies to manage the thinner air."
+        "h": "High altitude chaos awaits riders",
+        "b": "San Juan sits at 650 meters elevation, creating thinner air that reduces aerodynamic grip and forces teams into aggressive setup compromises. <strong>Braking zones become treacherous</strong> as bikes struggle for mechanical grip on what's already a technically demanding circuit."
       },
       {
-        "h": "Wet Weather Wildcard in April",
-        "b": "Spring thunderstorms frequently batter Austin in mid-April, and MotoGP's notoriously demanding Turn 1 becomes a lottery in wet conditions where even the smallest mistake triggers massive crashes. <strong>The unpredictable weather window could shuffle the championship order</strong> more dramatically than any dry-weather battle."
+        "h": "Factory strategy splits on tire selection",
+        "b": "The abrasive asphalt and extreme temperature swings between day and night sessions at Villicum have historically punished tire choices—expect manufacturers to diverge sharply on compound strategies. <strong>Conservative teams risk losing pace while aggressive choices gamble on catastrophic wear mid-race.</strong>"
       },
       {
-        "h": "Factory Yamaha's Texas Redemption Arc",
-        "b": "After years of struggles, Yamaha has finally developed a competitive package, and the Americas circuit's fast, flowing corners perfectly suit their bike's newfound cornering prowess. <strong>This could be the first genuine challenge to Ducati's dominance</strong> we've seen all season on a track where raw speed and stability matter most."
+        "h": "South American crowd fuels unpredictable outcomes",
+        "b": "Argentina's passionate fanbase and the circuit's unique characteristics have historically produced shock results that defy championship standings and pre-race expectations. <strong>Underdog performances thrive here</strong> more than at any European venue, making it impossible to predict grid position from recent form alone."
       }
     ]
   },
@@ -12251,7 +12251,7 @@
     "date": "2027-05-16",
     "dateStart": "2027-05-14",
     "dateEnd": "2027-05-16",
-    "location": "Le Mans, Le Mans, France",
+    "location": "Circuit Bugatti, Le Mans, France",
     "status": "scheduled",
     "classes": [
       "MotoGP (Sprint + Race)",
@@ -12574,7 +12574,7 @@
     "date": "2027-05-30",
     "dateStart": "2027-05-28",
     "dateEnd": "2027-05-30",
-    "location": "Autodromo Nazionale, Mugello, Italy",
+    "location": "Autodromo Nazionale di Monza, Monza, Italy",
     "status": "scheduled",
     "classes": [
       "MotoGP (Sprint + Race)",
@@ -12828,39 +12828,6 @@
     ]
   },
   {
-    "id": "mgp-dutch-gp-2027",
-    "sport": "moto",
-    "entityType": "championship",
-    "series": "MotoGP World Championship",
-    "icon": "🏍️",
-    "title": "Dutch Grand Prix",
-    "date": "2027-06-20",
-    "dateStart": "2027-06-18",
-    "dateEnd": "2027-06-20",
-    "location": "Circuit Zandvoort, Zandvoort, Netherlands",
-    "status": "scheduled",
-    "classes": [
-      "MotoGP (Sprint + Race)",
-      "Moto2",
-      "Moto3",
-      "MotoE"
-    ],
-    "points": [
-      {
-        "h": "Zandvoort's High-Speed Challenge",
-        "b": "Circuit Zandvoort's flowing corners and minimal run-off areas demand <strong>aggressive corner speed and precision</strong>, favoring riders with exceptional bike control over raw power. The Dutch venue's unique layout with its banking and tight sections will expose any setup weaknesses immediately."
-      },
-      {
-        "h": "Home Advantage for Orange Army",
-        "b": "The passionate Dutch fanbase creates an electric atmosphere that <strong>historically boosts local rider confidence and mental edge</strong>, making this a pivotal opportunity for any Netherlands-based competitors to capitalize on crowd support and familiar track conditions."
-      },
-      {
-        "h": "Mid-Season Championship Momentum Shift",
-        "b": "As a mid-June fixture, Zandvoort serves as <strong>a critical juncture for title contenders to gain or lose ground</strong> before the summer break, with tire management and weather unpredictability adding layers of complexity to championship strategy."
-      }
-    ]
-  },
-  {
     "id": "mgp-german-gp-2027",
     "sport": "moto",
     "entityType": "championship",
@@ -12966,7 +12933,7 @@
     "date": "2027-06-20",
     "dateStart": "2027-06-18",
     "dateEnd": "2027-06-20",
-    "location": "Misano Circuit Sic 58, Misano Adriatico, Italy",
+    "location": "Misano Circuit Sic 58, Misano, Italy",
     "status": "scheduled",
     "classes": [
       "WorldSBK",
@@ -13050,6 +13017,39 @@
       {
         "h": "Fractured grappling landscape finds rival",
         "b": "With multiple BJJ competition circuits competing for legitimacy, <strong>UFC's continued investment in dedicated BJJ events</strong> positions them as a serious alternative to traditional IBJJF competitions for athletes seeking unified rules and premium exposure. This directly challenges whether traditional tournament formats or UFC's model better serves the sport's growth."
+      }
+    ]
+  },
+  {
+    "id": "mgp-dutch-gp-2027",
+    "sport": "moto",
+    "entityType": "championship",
+    "series": "MotoGP World Championship",
+    "icon": "🏍️",
+    "title": "Dutch Grand Prix",
+    "date": "2027-06-27",
+    "dateStart": "2027-06-25",
+    "dateEnd": "2027-06-27",
+    "location": "Circuit Zandvoort, Amsterdam, Netherlands",
+    "status": "scheduled",
+    "classes": [
+      "MotoGP (Sprint + Race)",
+      "Moto2",
+      "Moto3",
+      "MotoE"
+    ],
+    "points": [
+      {
+        "h": "Zandvoort's High-Speed Challenge",
+        "b": "Circuit Zandvoort's flowing corners and minimal run-off areas demand <strong>aggressive corner speed and precision</strong>, favoring riders with exceptional bike control over raw power. The Dutch venue's unique layout with its banking and tight sections will expose any setup weaknesses immediately."
+      },
+      {
+        "h": "Home Advantage for Orange Army",
+        "b": "The passionate Dutch fanbase creates an electric atmosphere that <strong>historically boosts local rider confidence and mental edge</strong>, making this a pivotal opportunity for any Netherlands-based competitors to capitalize on crowd support and familiar track conditions."
+      },
+      {
+        "h": "Mid-Season Championship Momentum Shift",
+        "b": "As a mid-June fixture, Zandvoort serves as <strong>a critical juncture for title contenders to gain or lose ground</strong> before the summer break, with tire management and weather unpredictability adding layers of complexity to championship strategy."
       }
     ]
   },
