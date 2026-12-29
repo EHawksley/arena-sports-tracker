@@ -8554,45 +8554,45 @@
         {
           "name": "Round 1",
           "day": "Monday",
-          "time_mt": "1:00 PM MT",
+          "time_mt": "12:00 PM MT",
           "channels": [
             "Golf Channel",
             "Peacock"
           ],
-          "note": "Early coverage begins at 1:00 PM MT"
+          "note": "Live coverage begins with featured groups"
         },
         {
           "name": "Round 2",
           "day": "Tuesday",
-          "time_mt": "1:00 PM MT",
+          "time_mt": "12:00 PM MT",
           "channels": [
             "Golf Channel",
             "Peacock"
           ],
-          "note": "Early coverage begins at 1:00 PM MT"
+          "note": "Live coverage continues throughout the day"
         },
         {
           "name": "Round 3",
           "day": "Wednesday",
-          "time_mt": "1:00 PM MT",
+          "time_mt": "12:00 PM MT",
           "channels": [
             "Golf Channel",
             "Peacock"
           ],
-          "note": "Early coverage begins at 1:00 PM MT"
+          "note": "Live coverage of third round action"
         },
         {
           "name": "Final Round",
           "day": "Thursday",
-          "time_mt": "12:00 PM MT",
+          "time_mt": "1:00 PM MT",
           "channels": [
             "CBS",
             "Peacock"
           ],
-          "note": "CBS takes over for final round coverage"
+          "note": "CBS takes over for primetime coverage of the final round"
         }
       ],
-      "watch_note": "Stream on Peacock or watch on Golf Channel (Rounds 1-3) and CBS (Final Round) for complete coverage of the Sentry Tournament of Champions from Maui."
+      "watch_note": "Stream all four rounds on Peacock with cable login, or watch Golf Channel for Rounds 1-3 and CBS for the Final Round on Thursday."
     }
   },
   {
@@ -10556,7 +10556,7 @@
     "date": "2027-03-13",
     "dateStart": "2027-03-11",
     "dateEnd": "2027-03-13",
-    "location": "Daytona International Speedway, Daytona Beach, Florida, USA",
+    "location": "Daytona International Speedway, Daytona Beach, FL, USA",
     "status": "scheduled",
     "classes": [
       "Supersport",
@@ -11620,7 +11620,7 @@
     "date": "2027-04-18",
     "dateStart": "2027-04-16",
     "dateEnd": "2027-04-18",
-    "location": "Michelin Raceway Road Atlanta, Braselton, Georgia, USA",
+    "location": "Michelin Raceway Road Atlanta, Braselton, GA, USA",
     "status": "scheduled",
     "classes": [
       "Superbike",
@@ -12035,6 +12035,39 @@
     ]
   },
   {
+    "id": "mgp-spanish-gp-2027",
+    "sport": "moto",
+    "entityType": "championship",
+    "series": "MotoGP World Championship",
+    "icon": "🏍️",
+    "title": "Spanish Grand Prix",
+    "date": "2027-04-25",
+    "dateStart": "2027-04-23",
+    "dateEnd": "2027-04-25",
+    "location": "Circuit de Barcelona-Catalunya, Barcelona, Spain",
+    "status": "scheduled",
+    "classes": [
+      "MotoGP (Sprint + Race)",
+      "Moto2",
+      "Moto3",
+      "MotoE"
+    ],
+    "points": [
+      {
+        "h": "Barcelona's High-Speed Cornering Test",
+        "b": "The tight, flowing corners at Circuit de Barcelona-Catalunya demand <strong>precision throttle control and trail braking</strong> that separates elite riders from the field. Expect the championship contenders to gain crucial tenths through Turn 1-5, where small mistakes compound into massive time losses."
+      },
+      {
+        "h": "Tire Strategy in Spring Heat",
+        "b": "May racing at Barcelona typically brings <strong>warm track temperatures that challenge tire degradation management</strong> over the full race distance. Teams will gamble on tire allocation, with some opting for softer compounds early to build a gap, while others play the long game for the final laps."
+      },
+      {
+        "h": "European Swing Momentum Builder",
+        "b": "<strong>Barcelona kicks off the European portion of the calendar</strong>, making this weekend's result a critical springboard for teams heading into summer races where European-based riders traditionally gain track advantage. Winning here establishes rhythm and confidence heading into back-to-back continental events."
+      }
+    ]
+  },
+  {
     "id": "pga-houston-open-2027",
     "sport": "golf",
     "entityType": "championship",
@@ -12093,39 +12126,6 @@
       {
         "h": "Doral's Tropical Conditioning Tests",
         "b": "<strong>Thick rough and firm greens in May's heat make Doral unforgiving for any mental lapses</strong>. The course will play significantly longer than its yardage suggests, neutralizing bombers and rewarding experienced tour veterans who've learned Doral's specific demands."
-      }
-    ]
-  },
-  {
-    "id": "mgp-spanish-gp-2027",
-    "sport": "moto",
-    "entityType": "championship",
-    "series": "MotoGP World Championship",
-    "icon": "🏍️",
-    "title": "Spanish Grand Prix",
-    "date": "2027-05-02",
-    "dateStart": "2027-04-30",
-    "dateEnd": "2027-05-02",
-    "location": "Circuito de Jerez, Jerez de la Frontera, Spain",
-    "status": "scheduled",
-    "classes": [
-      "MotoGP (Sprint + Race)",
-      "Moto2",
-      "Moto3",
-      "MotoE"
-    ],
-    "points": [
-      {
-        "h": "Barcelona's High-Speed Cornering Test",
-        "b": "The tight, flowing corners at Circuit de Barcelona-Catalunya demand <strong>precision throttle control and trail braking</strong> that separates elite riders from the field. Expect the championship contenders to gain crucial tenths through Turn 1-5, where small mistakes compound into massive time losses."
-      },
-      {
-        "h": "Tire Strategy in Spring Heat",
-        "b": "May racing at Barcelona typically brings <strong>warm track temperatures that challenge tire degradation management</strong> over the full race distance. Teams will gamble on tire allocation, with some opting for softer compounds early to build a gap, while others play the long game for the final laps."
-      },
-      {
-        "h": "European Swing Momentum Builder",
-        "b": "<strong>Barcelona kicks off the European portion of the calendar</strong>, making this weekend's result a critical springboard for teams heading into summer races where European-based riders traditionally gain track advantage. Winning here establishes rhythm and confidence heading into back-to-back continental events."
       }
     ]
   },
@@ -12652,7 +12652,7 @@
     "date": "2027-05-30",
     "dateStart": "2027-05-28",
     "dateEnd": "2027-05-30",
-    "location": "Autodromo Nazionale, Monza, Italy",
+    "location": "Autodromo Nazionale di Monza, Monza, Italy",
     "status": "scheduled",
     "classes": [
       "MotoGP (Sprint + Race)",
@@ -12781,7 +12781,7 @@
     "date": "2027-06-06",
     "dateStart": "2027-06-04",
     "dateEnd": "2027-06-06",
-    "location": "Road America, Elkhart Lake, Wisconsin, USA",
+    "location": "Road America, Elkhart Lake, WI, USA",
     "status": "scheduled",
     "classes": [
       "Superbike",
@@ -13011,7 +13011,7 @@
     "date": "2027-06-20",
     "dateStart": "2027-06-18",
     "dateEnd": "2027-06-20",
-    "location": "Misano Circuit Sic 58, Misano, Italy",
+    "location": "Misano Circuit Sic 58, Rimini, Italy",
     "status": "scheduled",
     "classes": [
       "WorldSBK",
