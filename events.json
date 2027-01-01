@@ -8433,50 +8433,50 @@
         {
           "name": "MotoGP Practice 1",
           "day": "Friday",
-          "time_mt": "5:55 AM MT",
+          "time_mt": "12:55 AM MT",
           "channels": [
             "FS2"
           ],
-          "note": "Opening practice session"
+          "note": "Early morning session"
         },
         {
           "name": "MotoGP Practice 2",
           "day": "Friday",
-          "time_mt": "10:10 AM MT",
+          "time_mt": "5:10 AM MT",
           "channels": [
             "FS2"
           ],
-          "note": "Second practice session"
+          "note": "Afternoon in Spain"
         },
         {
           "name": "MotoGP Qualifying",
           "day": "Saturday",
-          "time_mt": "5:55 AM MT",
+          "time_mt": "12:35 AM MT",
           "channels": [
             "FS2"
           ],
-          "note": "Qualifying for race grid positions"
+          "note": "Pole position session"
         },
         {
           "name": "MotoGP Sprint Race",
           "day": "Saturday",
-          "time_mt": "9:00 AM MT",
+          "time_mt": "5:00 AM MT",
           "channels": [
             "FS1"
           ],
-          "note": "Short race format"
+          "note": "Short format race"
         },
         {
           "name": "MotoGP Main Race",
           "day": "Sunday",
-          "time_mt": "8:00 AM MT",
+          "time_mt": "5:00 AM MT",
           "channels": [
             "FS1"
           ],
-          "note": "Main Grand Prix race"
+          "note": "Championship deciding finale"
         }
       ],
-      "watch_note": "MotoGP races in the US are primarily broadcast on FS1 and FS2, with FS1 carrying the main Sunday race; ESPN+ may also offer streaming options with a cable login."
+      "watch_note": "The Valencia Grand Prix airs live on FS1 and FS2 in the early morning hours MT; FS1 carries the main Sunday race at 5:00 AM MT."
     }
   },
   {
@@ -8515,40 +8515,43 @@
           "day": "Monday",
           "time_mt": "12:00 PM MT",
           "channels": [
-            "Golf Channel"
+            "Golf Channel",
+            "Peacock"
           ],
-          "note": "Live coverage from Wailea Golf Club"
+          "note": "Live coverage begins with early groups"
         },
         {
           "name": "Round 2",
           "day": "Tuesday",
           "time_mt": "12:00 PM MT",
           "channels": [
-            "Golf Channel"
+            "Golf Channel",
+            "Peacock"
           ],
-          "note": "Continued play at Plantation Course"
+          "note": "Live coverage begins with early groups"
         },
         {
           "name": "Round 3",
           "day": "Wednesday",
           "time_mt": "12:00 PM MT",
           "channels": [
-            "Golf Channel"
+            "Golf Channel",
+            "Peacock"
           ],
-          "note": "Third round coverage"
+          "note": "Live coverage begins with early groups"
         },
         {
           "name": "Final Round",
           "day": "Thursday",
-          "time_mt": "11:00 AM MT",
+          "time_mt": "12:00 PM MT",
           "channels": [
             "CBS",
             "Peacock"
           ],
-          "note": "Championship finale on CBS"
+          "note": "Featured groups coverage"
         }
       ],
-      "watch_note": "Watch the Sentry Tournament of Champions on Golf Channel for early rounds, with the final round featured on CBS and available on Peacock."
+      "watch_note": "The Sentry Tournament of Champions is best watched on Golf Channel for early rounds and CBS for the final round, with Peacock offering streaming access throughout the tournament."
     }
   },
   {
@@ -8591,7 +8594,7 @@
             "Golf Channel",
             "ESPN+"
           ],
-          "note": "Live coverage begins with featured groups"
+          "note": "Early coverage on Golf Channel"
         },
         {
           "name": "Round 2",
@@ -8601,30 +8604,32 @@
             "Golf Channel",
             "ESPN+"
           ],
-          "note": "Live coverage continues"
+          "note": "Continues Friday afternoon"
         },
         {
           "name": "Round 3",
           "day": "Saturday",
-          "time_mt": "12:00 PM MT",
+          "time_mt": "11:00 AM MT",
           "channels": [
-            "CBS",
-            "ESPN+"
+            "Golf Channel",
+            "NBC",
+            "Peacock"
           ],
-          "note": "Main broadcast window on CBS"
+          "note": "Weekend coverage begins"
         },
         {
           "name": "Final Round",
           "day": "Sunday",
           "time_mt": "12:00 PM MT",
           "channels": [
-            "CBS",
-            "ESPN+"
+            "NBC",
+            "Golf Channel",
+            "Peacock"
           ],
-          "note": "Championship conclusion on CBS"
+          "note": "Championship conclusion"
         }
       ],
-      "watch_note": "The RSM Classic is best watched on CBS for weekend coverage or Golf Channel for early rounds, with ESPN+ streaming available throughout the tournament."
+      "watch_note": "The RSM Classic is best watched on NBC for Sunday's final round or through Peacock for streaming access throughout the week."
     }
   },
   {
@@ -8687,71 +8692,6 @@
         "b": "With playoff positioning still fluid heading into 2027, this championship serves as a <strong>crucial separator between Tour card contenders and upper-tier competitors</strong>, making it far more than a standard tournament—it's a career inflection point for dozens of players fighting for financial security and prestige."
       }
     ]
-  },
-  {
-    "id": "ufc-bjj-1",
-    "sport": "bjj",
-    "entityType": "championship",
-    "series": "UFC BJJ",
-    "icon": "🥋",
-    "title": "UFC BJJ 1",
-    "date": "2027-01-16",
-    "dateStart": "2027-01-16",
-    "dateEnd": "2027-01-16",
-    "location": "Las Vegas, Nevada, USA",
-    "status": "scheduled",
-    "classes": [
-      "Bantamweight",
-      "Lightweight",
-      "Middleweight",
-      "Featherweight"
-    ],
-    "points": [
-      {
-        "h": "UFC's Bold BJJ Expansion Move",
-        "b": "By launching a dedicated BJJ series in Las Vegas, the UFC is directly challenging IBJJF's monopoly on elite grappling competition. <strong>This signals a major shift toward legitimizing submission-only formats</strong> at the highest promotional level, potentially reshaping how combat sports organizations value pure Brazilian Jiu-Jitsu."
-      },
-      {
-        "h": "Vegas Venue Attracts Elite Grapplers",
-        "b": "Las Vegas's infrastructure and global reputation make it the ideal launchpad for UFC BJJ's inaugural event, likely drawing top competitors from both traditional BJJ and MMA backgrounds. <strong>The prestige of a Sin City debut</strong> will be crucial in establishing legitimacy and drawing international talent that might otherwise compete exclusively in IBJJF tournaments."
-      },
-      {
-        "h": "Bridging MMA and Pure Grappling Worlds",
-        "b": "UFC BJJ 1 represents an unprecedented opportunity to cross-pollinate audiences between MMA fans and the niche but passionate BJJ community. <strong>Prize money and UFC promotion leverage</strong> could elevate submission grappling's mainstream visibility in a way traditional BJJ promotions haven't achieved, potentially creating a new revenue stream for elite competitors."
-      }
-    ],
-    "watch": {
-      "sessions": [
-        {
-          "name": "Early Prelims",
-          "day": "Saturday",
-          "time_mt": "2:00 PM MT",
-          "channels": [
-            "UFC Fight Pass"
-          ],
-          "note": "Early preliminary matches"
-        },
-        {
-          "name": "Prelims",
-          "day": "Saturday",
-          "time_mt": "4:00 PM MT",
-          "channels": [
-            "ESPN+"
-          ],
-          "note": "Preliminary card"
-        },
-        {
-          "name": "Main Card",
-          "day": "Saturday",
-          "time_mt": "6:00 PM MT",
-          "channels": [
-            "Paramount+"
-          ],
-          "note": "Main card featuring top BJJ matchups"
-        }
-      ],
-      "watch_note": "The main card streams on Paramount+ at 6:00 PM MT, with prelims available on ESPN+ and early fights on UFC Fight Pass."
-    }
   },
   {
     "id": "ufc-fight-night-rodriguez-garcia-2027",
@@ -9408,6 +9348,71 @@
     ]
   },
   {
+    "id": "ufc-bjj-1",
+    "sport": "bjj",
+    "entityType": "championship",
+    "series": "UFC BJJ",
+    "icon": "🥋",
+    "title": "UFC BJJ 1",
+    "date": "2027-02-06",
+    "dateStart": "2027-02-06",
+    "dateEnd": "2027-02-06",
+    "location": "Las Vegas, Nevada, USA",
+    "status": "scheduled",
+    "classes": [
+      "Bantamweight",
+      "Lightweight",
+      "Middleweight",
+      "Featherweight"
+    ],
+    "points": [
+      {
+        "h": "UFC's Bold BJJ Expansion Move",
+        "b": "By launching a dedicated BJJ series in Las Vegas, the UFC is directly challenging IBJJF's monopoly on elite grappling competition. <strong>This signals a major shift toward legitimizing submission-only formats</strong> at the highest promotional level, potentially reshaping how combat sports organizations value pure Brazilian Jiu-Jitsu."
+      },
+      {
+        "h": "Vegas Venue Attracts Elite Grapplers",
+        "b": "Las Vegas's infrastructure and global reputation make it the ideal launchpad for UFC BJJ's inaugural event, likely drawing top competitors from both traditional BJJ and MMA backgrounds. <strong>The prestige of a Sin City debut</strong> will be crucial in establishing legitimacy and drawing international talent that might otherwise compete exclusively in IBJJF tournaments."
+      },
+      {
+        "h": "Bridging MMA and Pure Grappling Worlds",
+        "b": "UFC BJJ 1 represents an unprecedented opportunity to cross-pollinate audiences between MMA fans and the niche but passionate BJJ community. <strong>Prize money and UFC promotion leverage</strong> could elevate submission grappling's mainstream visibility in a way traditional BJJ promotions haven't achieved, potentially creating a new revenue stream for elite competitors."
+      }
+    ],
+    "watch": {
+      "sessions": [
+        {
+          "name": "Early Prelims",
+          "day": "Saturday",
+          "time_mt": "2:00 PM MT",
+          "channels": [
+            "UFC Fight Pass"
+          ],
+          "note": "Early preliminary matches"
+        },
+        {
+          "name": "Prelims",
+          "day": "Saturday",
+          "time_mt": "4:00 PM MT",
+          "channels": [
+            "ESPN+"
+          ],
+          "note": "Preliminary card"
+        },
+        {
+          "name": "Main Card",
+          "day": "Saturday",
+          "time_mt": "6:00 PM MT",
+          "channels": [
+            "Paramount+"
+          ],
+          "note": "Main card featuring top BJJ matchups"
+        }
+      ],
+      "watch_note": "The main card streams on Paramount+ at 6:00 PM MT, with prelims available on ESPN+ and early fights on UFC Fight Pass."
+    }
+  },
+  {
     "id": "ufc-fight-night-sydney",
     "sport": "ufc",
     "entityType": "championship",
@@ -9916,7 +9921,7 @@
     "date": "2027-02-21",
     "dateStart": "2027-02-19",
     "dateEnd": "2027-02-21",
-    "location": "Phillip Island Gran Prix Circuit, Phillip Island, Australia",
+    "location": "Phillip Island Gran Prix Circuit, Victoria, Australia",
     "status": "scheduled",
     "classes": [
       "WorldSBK",
@@ -9968,39 +9973,6 @@
       {
         "h": "Asian Circuit Favors Aggressive Riders",
         "b": "<strong>Buriram's high-speed corners and long straights reward fearless late braking</strong> over cautious, conservative lines, historically suiting riders with proven aggression and excellent mid-corner speed like those from Asian riding schools. Watch for unexpected breakout performances from less-heralded competitors comfortable with this track's demands."
-      }
-    ]
-  },
-  {
-    "id": "ufc-bjj-2",
-    "sport": "bjj",
-    "entityType": "championship",
-    "series": "UFC BJJ",
-    "icon": "🥋",
-    "title": "UFC BJJ 2",
-    "date": "2027-02-20",
-    "dateStart": "2027-02-20",
-    "dateEnd": "2027-02-20",
-    "location": "Las Vegas, Nevada, USA",
-    "status": "scheduled",
-    "classes": [
-      "Bantamweight",
-      "Lightweight",
-      "Middleweight",
-      "Featherweight"
-    ],
-    "points": [
-      {
-        "h": "Las Vegas legitimizes pure grappling",
-        "b": "By hosting UFC BJJ 2 in Sin City, the UFC is signaling that <strong>submission-only competition deserves arena-scale production</strong>, elevating Brazilian Jiu-Jitsu from niche mat rooms to mainstream fight venues. This strategic positioning could reshape how combat sports audiences perceive pure grappling's entertainment value."
-      },
-      {
-        "h": "Sequel momentum tests sustainable interest",
-        "b": "The inaugural UFC BJJ event's success now faces the critical test of whether <strong>repeat viewership and ticket sales validate the format</strong>, or if the novelty factor was the primary draw. A strong showing here determines if this becomes a permanent UFC franchise or a one-off experiment."
-      },
-      {
-        "h": "International talent convergence heats competition",
-        "b": "Las Vegas in 2026 will attract elite grapplers from Europe, Asia, and South America seeking the prestige and exposure that <strong>UFC branding brings to submission grappling</strong>, creating a genuinely world-class competitor pool that transcends traditional BJJ circuit limitations."
       }
     ]
   },
@@ -10192,39 +10164,6 @@
     ]
   },
   {
-    "id": "mgp-qatar-gp-2027",
-    "sport": "moto",
-    "entityType": "championship",
-    "series": "MotoGP World Championship",
-    "icon": "🏍️",
-    "title": "Qatar Grand Prix",
-    "date": "2027-02-28",
-    "dateStart": "2027-02-26",
-    "dateEnd": "2027-02-28",
-    "location": "Losail International Circuit, Doha, Qatar",
-    "status": "scheduled",
-    "classes": [
-      "MotoGP (Sprint + Race)",
-      "Moto2",
-      "Moto3",
-      "MotoE"
-    ],
-    "points": [
-      {
-        "h": "Lusail's High-Speed Demands Intensify",
-        "b": "The 5.4km circuit's flowing corners and 350km/h straights will expose any setup imbalances, making <strong>tire management and aerodynamic efficiency</strong> the decisive factors over raw horsepower in 2027's competitive field."
-      },
-      {
-        "h": "Night Racing Under Floodlights Returns",
-        "b": "Qatar's evening start time creates unique thermal challenges where <strong>tire temperature fluctuations between warm-up laps and race conditions</strong> will catch unprepared teams off-guard, rewarding those with superior data analysis."
-      },
-      {
-        "h": "Early Season Title Momentum Crucial",
-        "b": "As the second round of the championship, Lusail provides the first real gauge of winter development programs, with <strong>early points establishing psychological advantage</strong> for teams heading into the European leg of the season."
-      }
-    ]
-  },
-  {
     "id": "ufc-fight-night-fiziev-ribovics-2027",
     "sport": "ufc",
     "entityType": "championship",
@@ -10344,6 +10283,39 @@
       {
         "h": "International Field Navigates Spring Conditions",
         "b": "Playing in Japan during early March means <strong>soft greens and unpredictable wind</strong> patterns off the Pacific, requiring players to adjust their approach shots and reading strategies compared to typical U.S. Tour venues."
+      }
+    ]
+  },
+  {
+    "id": "mgp-qatar-gp-2027",
+    "sport": "moto",
+    "entityType": "championship",
+    "series": "MotoGP World Championship",
+    "icon": "🏍️",
+    "title": "Qatar Grand Prix",
+    "date": "2027-03-07",
+    "dateStart": "2027-03-05",
+    "dateEnd": "2027-03-07",
+    "location": "Losail International Circuit, Doha, Qatar",
+    "status": "scheduled",
+    "classes": [
+      "MotoGP (Sprint + Race)",
+      "Moto2",
+      "Moto3",
+      "MotoE"
+    ],
+    "points": [
+      {
+        "h": "Lusail's High-Speed Demands Intensify",
+        "b": "The 5.4km circuit's flowing corners and 350km/h straights will expose any setup imbalances, making <strong>tire management and aerodynamic efficiency</strong> the decisive factors over raw horsepower in 2027's competitive field."
+      },
+      {
+        "h": "Night Racing Under Floodlights Returns",
+        "b": "Qatar's evening start time creates unique thermal challenges where <strong>tire temperature fluctuations between warm-up laps and race conditions</strong> will catch unprepared teams off-guard, rewarding those with superior data analysis."
+      },
+      {
+        "h": "Early Season Title Momentum Crucial",
+        "b": "As the second round of the championship, Lusail provides the first real gauge of winter development programs, with <strong>early points establishing psychological advantage</strong> for teams heading into the European leg of the season."
       }
     ]
   },
@@ -10686,7 +10658,7 @@
     "date": "2027-03-13",
     "dateStart": "2027-03-11",
     "dateEnd": "2027-03-13",
-    "location": "Daytona International Speedway, Daytona Beach, FL, USA",
+    "location": "Daytona International Speedway, Daytona Beach, Florida, USA",
     "status": "scheduled",
     "classes": [
       "Supersport",
@@ -11043,7 +11015,7 @@
     "date": "2027-03-21",
     "dateStart": "2027-03-19",
     "dateEnd": "2027-03-21",
-    "location": "Autòdromo Internacional do Algarve, Portimão, Portugal",
+    "location": "Autódromo Internacional do Algarve, Portimão, Portugal",
     "status": "scheduled",
     "classes": [
       "WorldSBK",
@@ -11197,12 +11169,45 @@
     ]
   },
   {
-    "id": "ufc-bjj-3",
+    "id": "mgp-argentina-gp-2027",
+    "sport": "moto",
+    "entityType": "championship",
+    "series": "MotoGP World Championship",
+    "icon": "🏍️",
+    "title": "Argentina Grand Prix",
+    "date": "2027-03-21",
+    "dateStart": "2027-03-19",
+    "dateEnd": "2027-03-21",
+    "location": "Autódromo Termas de Río Hondo, Santiago del Estero, Argentina",
+    "status": "scheduled",
+    "classes": [
+      "MotoGP (Sprint + Race)",
+      "Moto2",
+      "Moto3",
+      "MotoE"
+    ],
+    "points": [
+      {
+        "h": "High altitude chaos awaits riders",
+        "b": "San Juan sits at 650 meters elevation, creating thinner air that reduces aerodynamic grip and forces teams into aggressive setup compromises. <strong>Braking zones become treacherous</strong> as bikes struggle for mechanical grip on what's already a technically demanding circuit."
+      },
+      {
+        "h": "Factory strategy splits on tire selection",
+        "b": "The abrasive asphalt and extreme temperature swings between day and night sessions at Villicum have historically punished tire choices—expect manufacturers to diverge sharply on compound strategies. <strong>Conservative teams risk losing pace while aggressive choices gamble on catastrophic wear mid-race.</strong>"
+      },
+      {
+        "h": "South American crowd fuels unpredictable outcomes",
+        "b": "Argentina's passionate fanbase and the circuit's unique characteristics have historically produced shock results that defy championship standings and pre-race expectations. <strong>Underdog performances thrive here</strong> more than at any European venue, making it impossible to predict grid position from recent form alone."
+      }
+    ]
+  },
+  {
+    "id": "ufc-bjj-2",
     "sport": "bjj",
     "entityType": "championship",
     "series": "UFC BJJ",
     "icon": "🥋",
-    "title": "UFC BJJ 3",
+    "title": "UFC BJJ 2",
     "date": "2027-03-20",
     "dateStart": "2027-03-20",
     "dateEnd": "2027-03-20",
@@ -11216,16 +11221,16 @@
     ],
     "points": [
       {
-        "h": "Vegas spotlight on pure grappling",
-        "b": "UFC BJJ 3 brings submission-only action to Sin City's premier combat venue, marking the third installment of a series designed to showcase <strong>technical Brazilian Jiu-Jitsu without MMA's striking component</strong>. This dedicated format continues gaining mainstream traction as fans and fighters embrace the strategic depth of pure grappling."
+        "h": "Las Vegas legitimizes pure grappling",
+        "b": "By hosting UFC BJJ 2 in Sin City, the UFC is signaling that <strong>submission-only competition deserves arena-scale production</strong>, elevating Brazilian Jiu-Jitsu from niche mat rooms to mainstream fight venues. This strategic positioning could reshape how combat sports audiences perceive pure grappling's entertainment value."
       },
       {
-        "h": "Elite roster testing submission hierarchy",
-        "b": "The January 2027 card will feature competitors operating under <strong>submission-only rulesets that reward positional dominance and finishing techniques</strong> over points, creating pressure situations where even world-class grapplers face different strategic calculations than traditional BJJ tournaments. Expect explosive pace and higher finishing rates throughout the event."
+        "h": "Sequel momentum tests sustainable interest",
+        "b": "The inaugural UFC BJJ event's success now faces the critical test of whether <strong>repeat viewership and ticket sales validate the format</strong>, or if the novelty factor was the primary draw. A strong showing here determines if this becomes a permanent UFC franchise or a one-off experiment."
       },
       {
-        "h": "Building UFC's grappling brand momentum",
-        "b": "UFC BJJ's Las Vegas placement signals <strong>the organization's investment in standalone grappling events as a distinct product category</strong>, separate from their mixed martial arts operations. This positioning could reshape how combat sports fans consume technical grappling content and establish a new revenue stream for the promotion."
+        "h": "International talent convergence heats competition",
+        "b": "Las Vegas in 2026 will attract elite grapplers from Europe, Asia, and South America seeking the prestige and exposure that <strong>UFC branding brings to submission grappling</strong>, creating a genuinely world-class competitor pool that transcends traditional BJJ circuit limitations."
       }
     ]
   },
@@ -11270,7 +11275,7 @@
     "date": "2027-03-27",
     "dateStart": "2027-03-26",
     "dateEnd": "2027-03-27",
-    "location": "Donington Park, Leicestershire, United Kingdom",
+    "location": "Donington Park, Leicestershire, England",
     "status": "scheduled",
     "classes": [
       "Superbike",
@@ -11617,7 +11622,7 @@
     "date": "2027-04-04",
     "dateStart": "2027-04-02",
     "dateEnd": "2027-04-04",
-    "location": "Circuit of The Americas, Austin, USA",
+    "location": "Circuit of The Americas, Austin, United States",
     "status": "scheduled",
     "classes": [
       "MotoGP (Sprint + Race)",
@@ -11797,39 +11802,6 @@
     ]
   },
   {
-    "id": "mgp-argentina-gp-2027",
-    "sport": "moto",
-    "entityType": "championship",
-    "series": "MotoGP World Championship",
-    "icon": "🏍️",
-    "title": "Argentina Grand Prix",
-    "date": "2027-04-18",
-    "dateStart": "2027-04-16",
-    "dateEnd": "2027-04-18",
-    "location": "Autódromo Termas de Río Hondo, Santiago del Estero, Argentina",
-    "status": "scheduled",
-    "classes": [
-      "MotoGP (Sprint + Race)",
-      "Moto2",
-      "Moto3",
-      "MotoE"
-    ],
-    "points": [
-      {
-        "h": "High altitude chaos awaits riders",
-        "b": "San Juan sits at 650 meters elevation, creating thinner air that reduces aerodynamic grip and forces teams into aggressive setup compromises. <strong>Braking zones become treacherous</strong> as bikes struggle for mechanical grip on what's already a technically demanding circuit."
-      },
-      {
-        "h": "Factory strategy splits on tire selection",
-        "b": "The abrasive asphalt and extreme temperature swings between day and night sessions at Villicum have historically punished tire choices—expect manufacturers to diverge sharply on compound strategies. <strong>Conservative teams risk losing pace while aggressive choices gamble on catastrophic wear mid-race.</strong>"
-      },
-      {
-        "h": "South American crowd fuels unpredictable outcomes",
-        "b": "Argentina's passionate fanbase and the circuit's unique characteristics have historically produced shock results that defy championship standings and pre-race expectations. <strong>Underdog performances thrive here</strong> more than at any European venue, making it impossible to predict grid position from recent form alone."
-      }
-    ]
-  },
-  {
     "id": "motoamerica-superbike-road-atlanta-2027",
     "sport": "moto",
     "entityType": "championship",
@@ -11839,7 +11811,7 @@
     "date": "2027-04-18",
     "dateStart": "2027-04-16",
     "dateEnd": "2027-04-18",
-    "location": "Michelin Raceway Road Atlanta, Braselton, GA, USA",
+    "location": "Michelin Raceway Road Atlanta, Braselton, Georgia, USA",
     "status": "scheduled",
     "classes": [
       "Superbike",
@@ -12027,39 +11999,6 @@
     ]
   },
   {
-    "id": "ufc-bjj-4",
-    "sport": "bjj",
-    "entityType": "championship",
-    "series": "UFC BJJ",
-    "icon": "🥋",
-    "title": "UFC BJJ 4",
-    "date": "2027-04-17",
-    "dateStart": "2027-04-17",
-    "dateEnd": "2027-04-17",
-    "location": "Las Vegas, Nevada, USA",
-    "status": "scheduled",
-    "classes": [
-      "Bantamweight",
-      "Featherweight",
-      "Lightweight",
-      "Middleweight"
-    ],
-    "points": [
-      {
-        "h": "Vegas hosting elite grappling showcase",
-        "b": "Las Vegas has become the epicenter for combat sports, and UFC BJJ 4 continues this trend by bringing <strong>pure submission wrestling to Sin City's premier venues</strong>. The desert location ensures maximum exposure for a sport rapidly gaining mainstream recognition."
-      },
-      {
-        "h": "Fourth installment builds crucial momentum",
-        "b": "With three successful events behind it, UFC BJJ 4 represents <strong>the critical inflection point where the series transitions from novelty to institutional legitimacy</strong>. This iteration will determine whether UFC can establish BJJ as a permanent pillar of their combat sports portfolio."
-      },
-      {
-        "h": "December timing targets holiday audiences",
-        "b": "The late-year December 19 date strategically positions UFC BJJ 4 to <strong>capture viewers seeking premium content during the competitive holiday sports calendar</strong>. This timing also allows the promotion to build off holiday promotional momentum from other combat sports events."
-      }
-    ]
-  },
-  {
     "id": "bsb-r&g-test-donington-apr-2027",
     "sport": "moto",
     "entityType": "championship",
@@ -12069,7 +12008,7 @@
     "date": "2027-04-21",
     "dateStart": "2027-04-20",
     "dateEnd": "2027-04-21",
-    "location": "Oulton Park, Cheshire, United Kingdom",
+    "location": "Oulton Park, Cheshire, England",
     "status": "scheduled",
     "classes": [
       "Superbike",
@@ -12263,7 +12202,7 @@
     "date": "2027-04-25",
     "dateStart": "2027-04-23",
     "dateEnd": "2027-04-25",
-    "location": "Circuito de Jerez, Jerez, Spain",
+    "location": "Circuit de Barcelona-Catalunya, Barcelona, Spain",
     "status": "scheduled",
     "classes": [
       "MotoGP (Sprint + Race)",
@@ -12349,6 +12288,39 @@
     ]
   },
   {
+    "id": "ufc-bjj-3",
+    "sport": "bjj",
+    "entityType": "championship",
+    "series": "UFC BJJ",
+    "icon": "🥋",
+    "title": "UFC BJJ 3",
+    "date": "2027-05-01",
+    "dateStart": "2027-05-01",
+    "dateEnd": "2027-05-01",
+    "location": "Las Vegas, Nevada, USA",
+    "status": "scheduled",
+    "classes": [
+      "Bantamweight",
+      "Lightweight",
+      "Middleweight",
+      "Featherweight"
+    ],
+    "points": [
+      {
+        "h": "Vegas spotlight on pure grappling",
+        "b": "UFC BJJ 3 brings submission-only action to Sin City's premier combat venue, marking the third installment of a series designed to showcase <strong>technical Brazilian Jiu-Jitsu without MMA's striking component</strong>. This dedicated format continues gaining mainstream traction as fans and fighters embrace the strategic depth of pure grappling."
+      },
+      {
+        "h": "Elite roster testing submission hierarchy",
+        "b": "The January 2027 card will feature competitors operating under <strong>submission-only rulesets that reward positional dominance and finishing techniques</strong> over points, creating pressure situations where even world-class grapplers face different strategic calculations than traditional BJJ tournaments. Expect explosive pace and higher finishing rates throughout the event."
+      },
+      {
+        "h": "Building UFC's grappling brand momentum",
+        "b": "UFC BJJ's Las Vegas placement signals <strong>the organization's investment in standalone grappling events as a distinct product category</strong>, separate from their mixed martial arts operations. This positioning could reshape how combat sports fans consume technical grappling content and establish a new revenue stream for the promotion."
+      }
+    ]
+  },
+  {
     "id": "wsbk-hungarian-round-2027",
     "sport": "moto",
     "entityType": "championship",
@@ -12422,7 +12394,7 @@
     "date": "2027-05-03",
     "dateStart": "2027-05-01",
     "dateEnd": "2027-05-03",
-    "location": "Oulton Park, Cheshire, United Kingdom",
+    "location": "Oulton Park, Cheshire, England",
     "status": "scheduled",
     "classes": [
       "Superbike",
@@ -12541,6 +12513,39 @@
     ]
   },
   {
+    "id": "mgp-french-gp-2027",
+    "sport": "moto",
+    "entityType": "championship",
+    "series": "MotoGP World Championship",
+    "icon": "🏍️",
+    "title": "French Grand Prix",
+    "date": "2027-05-09",
+    "dateStart": "2027-05-07",
+    "dateEnd": "2027-05-09",
+    "location": "Circuit Bugatti, Le Mans, France",
+    "status": "scheduled",
+    "classes": [
+      "MotoGP (Sprint + Race)",
+      "Moto2",
+      "Moto3",
+      "MotoE"
+    ],
+    "points": [
+      {
+        "h": "Le Mans' High-Speed Layout Challenge",
+        "b": "The Bugatti Circuit's ultra-long straights and 300+ km/h top speeds will separate engine performance from bike handling, making <strong>aerodynamic efficiency and engine power</strong> the deciding factors in qualifying and race pace."
+      },
+      {
+        "h": "Tire Degradation Over Distance",
+        "b": "With Le Mans' abrasive asphalt and demanding braking zones, riders must manage <strong>front tire wear during the opening laps</strong> while preserving rear grip for the crucial final stint where overtaking becomes nearly impossible on this narrow circuit."
+      },
+      {
+        "h": "Drafting Tactics on Mulsanne",
+        "b": "The iconic Mulsanne straight offers unprecedented slipstreaming opportunities in MotoGP, meaning <strong>qualifying position and mental racing strategy</strong> become as critical as raw speed, potentially allowing mid-grid riders to gain positions through intelligent tow management."
+      }
+    ]
+  },
+  {
     "id": "pga-pga-championship-2027",
     "sport": "golf",
     "entityType": "championship",
@@ -12568,39 +12573,6 @@
       {
         "h": "FedEx Cup Momentum Enters Championship Week",
         "b": "With the PGA Championship falling just weeks before the FedEx Cup begins, winners will arrive at playoff events as <strong>confidence-fueled confidence headliners with maximum equity in the season-long points race</strong>."
-      }
-    ]
-  },
-  {
-    "id": "mgp-french-gp-2027",
-    "sport": "moto",
-    "entityType": "championship",
-    "series": "MotoGP World Championship",
-    "icon": "🏍️",
-    "title": "French Grand Prix",
-    "date": "2027-05-16",
-    "dateStart": "2027-05-14",
-    "dateEnd": "2027-05-16",
-    "location": "Circuit Bugatti, Le Mans, France",
-    "status": "scheduled",
-    "classes": [
-      "MotoGP (Sprint + Race)",
-      "Moto2",
-      "Moto3",
-      "MotoE"
-    ],
-    "points": [
-      {
-        "h": "Le Mans' High-Speed Layout Challenge",
-        "b": "The Bugatti Circuit's ultra-long straights and 300+ km/h top speeds will separate engine performance from bike handling, making <strong>aerodynamic efficiency and engine power</strong> the deciding factors in qualifying and race pace."
-      },
-      {
-        "h": "Tire Degradation Over Distance",
-        "b": "With Le Mans' abrasive asphalt and demanding braking zones, riders must manage <strong>front tire wear during the opening laps</strong> while preserving rear grip for the crucial final stint where overtaking becomes nearly impossible on this narrow circuit."
-      },
-      {
-        "h": "Drafting Tactics on Mulsanne",
-        "b": "The iconic Mulsanne straight offers unprecedented slipstreaming opportunities in MotoGP, meaning <strong>qualifying position and mental racing strategy</strong> become as critical as raw speed, potentially allowing mid-grid riders to gain positions through intelligent tow management."
       }
     ]
   },
@@ -12711,7 +12683,7 @@
     "date": "2027-05-23",
     "dateStart": "2027-05-21",
     "dateEnd": "2027-05-23",
-    "location": "Donington Park, Leicestershire, United Kingdom",
+    "location": "Donington Park, Leicestershire, England",
     "status": "scheduled",
     "classes": [
       "Superbike",
@@ -12871,7 +12843,7 @@
     "date": "2027-05-30",
     "dateStart": "2027-05-28",
     "dateEnd": "2027-05-30",
-    "location": "Autodromo Internazionale del Mugello, Mugello, Italy",
+    "location": "Autodromo Nazionale di Monza, Monza, Italy",
     "status": "scheduled",
     "classes": [
       "MotoGP (Sprint + Race)",
@@ -13000,7 +12972,7 @@
     "date": "2027-06-06",
     "dateStart": "2027-06-04",
     "dateEnd": "2027-06-06",
-    "location": "Road America, Elkhart Lake, WI, USA",
+    "location": "Road America, Elkhart Lake, Wisconsin, USA",
     "status": "scheduled",
     "classes": [
       "Superbike",
@@ -13125,6 +13097,39 @@
     ]
   },
   {
+    "id": "ufc-bjj-4",
+    "sport": "bjj",
+    "entityType": "championship",
+    "series": "UFC BJJ",
+    "icon": "🥋",
+    "title": "UFC BJJ 4",
+    "date": "2027-06-12",
+    "dateStart": "2027-06-12",
+    "dateEnd": "2027-06-12",
+    "location": "Las Vegas, Nevada, USA",
+    "status": "scheduled",
+    "classes": [
+      "Bantamweight",
+      "Featherweight",
+      "Lightweight",
+      "Middleweight"
+    ],
+    "points": [
+      {
+        "h": "Vegas hosting elite grappling showcase",
+        "b": "Las Vegas has become the epicenter for combat sports, and UFC BJJ 4 continues this trend by bringing <strong>pure submission wrestling to Sin City's premier venues</strong>. The desert location ensures maximum exposure for a sport rapidly gaining mainstream recognition."
+      },
+      {
+        "h": "Fourth installment builds crucial momentum",
+        "b": "With three successful events behind it, UFC BJJ 4 represents <strong>the critical inflection point where the series transitions from novelty to institutional legitimacy</strong>. This iteration will determine whether UFC can establish BJJ as a permanent pillar of their combat sports portfolio."
+      },
+      {
+        "h": "December timing targets holiday audiences",
+        "b": "The late-year December 19 date strategically positions UFC BJJ 4 to <strong>capture viewers seeking premium content during the competitive holiday sports calendar</strong>. This timing also allows the promotion to build off holiday promotional momentum from other combat sports events."
+      }
+    ]
+  },
+  {
     "id": "mgp-german-gp-2027",
     "sport": "moto",
     "entityType": "championship",
@@ -13198,7 +13203,7 @@
     "date": "2027-06-20",
     "dateStart": "2027-06-18",
     "dateEnd": "2027-06-20",
-    "location": "Knockhill, Fife, United Kingdom",
+    "location": "Knockhill, Fife, Scotland",
     "status": "scheduled",
     "classes": [
       "Superbike",
@@ -13230,7 +13235,7 @@
     "date": "2027-06-20",
     "dateStart": "2027-06-18",
     "dateEnd": "2027-06-20",
-    "location": "Misano Circuit Sic 58, Misano, Italy",
+    "location": "Misano Circuit Sic 58, Misano Adriatico, Italy",
     "status": "scheduled",
     "classes": [
       "WorldSBK",
@@ -13413,6 +13418,38 @@
       {
         "h": "Wet Weather Wildcard at Norfolk",
         "b": "July conditions at Snetterton historically bring unpredictable showers that can completely shuffle grid positions and final standings. <strong>Teams with superior wet-weather setup and rider adaptability will exploit the chaos to gain crucial points</strong> over the season's leading contenders."
+      }
+    ]
+  },
+  {
+    "id": "bsb-round-4-snetterton-2027",
+    "sport": "moto",
+    "entityType": "championship",
+    "series": "British Superbike Championship (BSB)",
+    "icon": "🏍️",
+    "title": "Round 4 - Snetterton 300",
+    "date": "2027-07-04",
+    "dateStart": "2027-07-02",
+    "dateEnd": "2027-07-04",
+    "location": "Snetterton Circuit, Norfolk, England",
+    "status": "scheduled",
+    "classes": [
+      "Superbike",
+      "Supersport",
+      "Superstock"
+    ],
+    "points": [
+      {
+        "h": "Norfolk's High-Speed Thriller",
+        "b": "Snetterton's 1.97-mile layout demands aggressive braking into turns like Riches and a blistering pace through the fast sweepers, making <strong>tire management and bike setup absolutely critical</strong> in July heat. Expect qualifying to separate pretenders from contenders within milliseconds."
+      },
+      {
+        "h": "Championship Momentum Shifts Here",
+        "b": "Round 4 at midsummer is where early-season surprises either solidify into genuine title runs or evaporate, as <strong>consistency and racecraft trump one-lap speed</strong> over a full 22-lap BSB distance. Watch how the series leaders handle mid-field traffic and pressure from hungry challengers."
+      },
+      {
+        "h": "Wet Weather Wildcard Threat",
+        "b": "Norfolk's East Anglian location carries unpredictable July thunderstorm risk, and <strong>Snetterton's rapid configuration becomes genuinely treacherous in rain</strong> where a single mistake at turn entry can send riders sliding into gravel. Teams' weather preparation could determine podium spots."
       }
     ]
   }
